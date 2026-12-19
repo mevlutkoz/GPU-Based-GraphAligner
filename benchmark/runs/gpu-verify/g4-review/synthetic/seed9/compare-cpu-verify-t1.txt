@@ -1,0 +1,8 @@
+{
+  "reference_rows": 27,
+  "candidate_rows": 27,
+  "exact_common_rows": 27,
+  "reference_only_rows": 0,
+  "candidate_only_rows": 0,
+  "affected_read_ids": 0
+}

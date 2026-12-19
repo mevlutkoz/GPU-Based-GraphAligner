@@ -1,0 +1,4 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from cases/err_noseq.gfa
+GraphAligner.gpu: src/GfaGraph.cpp:117: static GfaGraph GfaGraph::LoadFromStream(std::istream&): Assertion `seq.size() >= 1' failed.

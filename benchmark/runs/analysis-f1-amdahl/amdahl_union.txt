@@ -1,0 +1,24 @@
+runs/cpu-profile-a0/full-339-all-t20-r01 wall=336.47
+  positions            union=  139.99 s f= 41.60%  ceil_zero=1.712x  ceil_2x=1.263x
+  sort_unique          union=   28.51 s f=  8.47%  ceil_zero=1.093x  ceil_2x=1.044x
+  bbhash               union=   13.52 s f=  4.02%  ceil_zero=1.042x  ceil_2x=1.021x
+  G2 union             union=  159.85 s f= 47.51%  ceil_zero=1.905x  ceil_2x=1.312x
+  G2+generate union    union=  207.22 s f= 61.59%  ceil_zero=2.603x  ceil_2x=1.445x
+  index all union      union=  217.83 s f= 64.74%  ceil_zero=2.836x  ceil_2x=1.479x
+  sum of per-phase unions (old method) = 182.02 s = 54.10%  ceil=2.178x
+runs/cpu-profile-a0-gaps/full-339-p-physical-t08-r01 wall=442.31
+  positions            union=  212.15 s f= 47.96%  ceil_zero=1.922x  ceil_2x=1.315x
+  sort_unique          union=   52.53 s f= 11.88%  ceil_zero=1.135x  ceil_2x=1.063x
+  bbhash               union=   25.03 s f=  5.66%  ceil_zero=1.060x  ceil_2x=1.029x
+  G2 union             union=  240.67 s f= 54.41%  ceil_zero=2.194x  ceil_2x=1.374x
+  G2+generate union    union=  302.24 s f= 68.33%  ceil_zero=3.158x  ceil_2x=1.519x
+  index all union      union=  312.94 s f= 70.75%  ceil_zero=3.419x  ceil_2x=1.547x
+  sum of per-phase unions (old method) = 289.71 s = 65.50%  ceil=2.898x
+runs/cpu-profile-a0-gaps/full-339-p-and-e-physical-t12-r01 wall=383.82
+  positions            union=  174.84 s f= 45.55%  ceil_zero=1.837x  ceil_2x=1.295x
+  sort_unique          union=   47.41 s f= 12.35%  ceil_zero=1.141x  ceil_2x=1.066x
+  bbhash               union=   18.47 s f=  4.81%  ceil_zero=1.051x  ceil_2x=1.025x
+  G2 union             union=  198.31 s f= 51.67%  ceil_zero=2.069x  ceil_2x=1.348x
+  G2+generate union    union=  249.93 s f= 65.12%  ceil_zero=2.867x  ceil_2x=1.483x
+  index all union      union=  260.55 s f= 67.88%  ceil_zero=3.114x  ceil_2x=1.514x
+  sum of per-phase unions (old method) = 240.72 s = 62.72%  ceil=2.682x

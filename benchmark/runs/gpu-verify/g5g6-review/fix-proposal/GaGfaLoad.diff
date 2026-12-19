@@ -1,0 +1,9 @@
+497a498
+> 				try {
+528a530,535
+> 				}
+> 				} catch (...) {
+> 					// reviewer fix: sequences of this chunk before the failing line were not encoded yet; encode them so that
+> 					// firstTaskError() sees an earlier invalid sequence (upstream file order). The chunk is still alive here.
+> 					for (auto& task : chunkTasks.tasks) encode(task);
+> 					throw;

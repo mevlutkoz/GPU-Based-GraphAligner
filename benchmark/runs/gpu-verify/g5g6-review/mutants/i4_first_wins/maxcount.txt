@@ -1,0 +1,13 @@
+case=no_buckets counts=0 large=0 done
+case=all_keys_0_or_1 counts=0 large=0 done
+case=single_count counts=1 large=0 done
+case=single_large counts=1 large=1 done
+case=all_large counts=34993 large=34993 done
+case=all_large_ties counts=20993 large=20993 done
+case=boundary_65535_65536 counts=20000 large=10040 done
+case=mostly_small_some_large counts=1821499 large=36239 done
+case=half_large counts=1061154 large=530557 done
+case=empty_buckets_mixed counts=477562 large=30478 done
+case=zeros_allowed counts=4995 large=0 done
+case=big_5M_heavy_tail counts=5000071 large=3585 done
+MAXCOUNTTEST result=OK cases=132 fail=0 large_branch_results=68

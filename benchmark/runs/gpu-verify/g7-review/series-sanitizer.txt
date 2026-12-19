@@ -1,0 +1,14 @@
+=== memcheck-chunks 22:10:43
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= LEAK SUMMARY: 0 bytes leaked in 0 allocations ========= ERROR SUMMARY: 0 errors  wall=25.27 GPUMIN chunks=17      20 batches=1 
+=== memcheck-multibatch 22:11:08
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= LEAK SUMMARY: 0 bytes leaked in 0 allocations ========= ERROR SUMMARY: 0 errors  wall=27.61 GPUMIN chunks=1       9 batches=3      10 batches=4       1 batches=5 
+=== initcheck-chunks 22:11:36
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= ERROR SUMMARY: 0 errors  wall=23.60 GPUMIN chunks=17      20 batches=1 
+=== initcheck-multibatch 22:12:00
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= ERROR SUMMARY: 0 errors  wall=25.55 GPUMIN chunks=1       9 batches=3      10 batches=4       1 batches=5 
+=== initcheck-cache0 22:12:25
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= ERROR SUMMARY: 0 errors  wall=23.59 GPUMIN chunks=17      20 batches=1 
+=== synccheck-chunks 22:12:49
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= ERROR SUMMARY: 0 errors  wall=14.61 GPUMIN chunks=17      20 batches=1 
+=== racecheck-chunks 22:13:03
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)  wall=369.05 GPUMIN chunks=17      20 batches=1 

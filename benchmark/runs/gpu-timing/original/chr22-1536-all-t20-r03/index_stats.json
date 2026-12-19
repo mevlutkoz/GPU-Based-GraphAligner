@@ -1,0 +1,9 @@
+{
+  "idxb": [],
+  "gpuidx": [],
+  "verify_ok": 0,
+  "verify_fail": [],
+  "mode_line": "GAINDEX mode=original verify=0 buckets=20",
+  "gpu_init": null,
+  "totals": {}
+}

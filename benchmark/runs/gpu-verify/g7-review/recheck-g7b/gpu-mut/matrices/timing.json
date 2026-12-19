@@ -1,0 +1,14 @@
+{
+  "chr22-1536": {
+    "graph": "chr22_graph",
+    "reads": "chr22_reads_1536",
+    "repetitions": 3,
+    "configurations": [["all", 20, "0-19"]]
+  },
+  "full-339": {
+    "graph": "full_graph",
+    "reads": "pilot_reads",
+    "repetitions": 3,
+    "configurations": [["all", 20, "0-19"], ["p-physical", 8, "0,2,4,6,8,10,12,14"]]
+  }
+}

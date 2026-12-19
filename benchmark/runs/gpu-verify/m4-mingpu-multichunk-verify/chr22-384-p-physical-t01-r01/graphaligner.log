@@ -1,0 +1,33 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz
+Build alignment graph
+Build minimizer seeder from the graph
+GAINDEX mode=gpu verify=1 buckets=1
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=411 pipeline=full init_ms=185.519
+MINSTREAM nodes=173300 positions=233351418 invalid=173300 slots=3741754 bytes=149968974 build_ms=143.0
+MINSTREAMCHECK positions=233178118 sequence_mismatch=0 mapping_mismatch=0 separator_mismatch=0 check_ms=2667.0 result=OK
+GPUMIN chunks=67 chunk_records=1000000 records=66391601 h2d_ms=14.9 count_ms=35.5 alloc_ms=125.0 plan_ms=2.1 gen_ms=40.5 partition_ms=4.9 pack_ms=5.6 d2h_ms=19.0 merge_ms=33.5 free_ms=5.0 total_ms=286.4 h2d_bytes=149968974 d2h_bytes=481340144 device_used_peak_mib=587
+MINORDER bucket=0 gpu=66391601 cpu=66391601 result=OK
+MINGEN mode=gpu buckets=1 records=66391601 stream_ms=143.0 generate_ms=286.4 total_ms=8747.9
+MINVERIFY bucket=0 upstream=66391601 candidate=66391601 first_difference=0 verify_ms=9022.8 result=OK
+IDXVERIFY bucket=0 n=66391601 unique=16531924 full=1 result=OK locator_bytes=7667020 startpos=16531925 kmercheck=16531924 positions=66391601
+IDXB bucket=0 mode=gpu full=1 n=66391601 unique=16531924 prepare_ms=56.746 register_ms=45.410 group_ms=314.399 bbhash_ms=3.272 lookup_ms=0.000 scatter_ms=0.000 verify_ms=21002.550 total_ms=21336.850
+GPUIDX bucket=0 n=66391601 unique=16531924 full=1 batches=1 capacity=448594442 wait_ms=0.000 plan_ms=1.071 hist_ms=0.000 h2d_ms=35.949 unpack_ms=4.402 sort_ms=20.941 rle_ms=1.407 mphf_ms=24.277 place_ms=31.954 pack_ms=3.055 d2h_ms=49.561 free_ms=31.928 gpu_total_ms=212.062 h2d_bytes=481339112 d2h_bytes=361723032 device_used_peak_mib=3005 final_hash_keys=0
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/m4-mingpu-multichunk-verify/chr22-384-p-physical-t01-r01/alignment.gaf
+Align
+Alignment finished
+Input reads: 384 (3182374bp)
+Seeds found: 15413041
+Seeds extended: 1920
+Reads with a seed: 384 (3182374bp)
+Reads with an alignment: 384 (3094456bp)
+Alignments: 2902 (4431275bp) (1643 additional alignments discarded)
+End-to-end alignments: 77 (497902bp)

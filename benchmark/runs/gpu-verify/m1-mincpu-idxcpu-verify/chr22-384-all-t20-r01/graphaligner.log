@@ -1,0 +1,86 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz
+Build alignment graph
+Build minimizer seeder from the graph
+GAINDEX mode=cpu verify=1 buckets=20
+MINSTREAM nodes=173300 positions=233351418 invalid=173300 slots=3741754 bytes=149968974 build_ms=80.2
+MINSTREAMCHECK positions=233178118 sequence_mismatch=0 mapping_mismatch=0 separator_mismatch=0 check_ms=302.1 result=OK
+MINGEN mode=cpu buckets=20 records=66391601 stream_ms=80.2 generate_ms=940.8 total_ms=1323.1
+MINVERIFY bucket=14 upstream=2691273 candidate=2691273 first_difference=0 verify_ms=583.7 result=OK
+MINVERIFY bucket=1 upstream=2727983 candidate=2727983 first_difference=0 verify_ms=608.0 result=OK
+MINVERIFY bucket=10 upstream=2753014 candidate=2753014 first_difference=0 verify_ms=607.2 result=OK
+MINVERIFY bucket=9 upstream=2678516 candidate=2678516 first_difference=0 verify_ms=610.9 result=OK
+MINVERIFY bucket=2 upstream=2790905 candidate=2790905 first_difference=0 verify_ms=628.0 result=OK
+MINVERIFY bucket=13 upstream=2877804 candidate=2877804 first_difference=0 verify_ms=628.4 result=OK
+MINVERIFY bucket=6 upstream=2791650 candidate=2791650 first_difference=0 verify_ms=653.2 result=OK
+MINVERIFY bucket=5 upstream=2876626 candidate=2876626 first_difference=0 verify_ms=662.0 result=OK
+MINVERIFY bucket=18 upstream=2710318 candidate=2710318 first_difference=0 verify_ms=674.0 result=OK
+MINVERIFY bucket=16 upstream=3686014 candidate=3686014 first_difference=0 verify_ms=765.4 result=OK
+MINVERIFY bucket=4 upstream=3622346 candidate=3622346 first_difference=0 verify_ms=766.9 result=OK
+MINVERIFY bucket=17 upstream=3438476 candidate=3438476 first_difference=0 verify_ms=794.7 result=OK
+MINVERIFY bucket=11 upstream=3782642 candidate=3782642 first_difference=0 verify_ms=839.7 result=OK
+MINVERIFY bucket=0 upstream=3691380 candidate=3691380 first_difference=0 verify_ms=841.4 result=OK
+MINVERIFY bucket=19 upstream=3762033 candidate=3762033 first_difference=0 verify_ms=868.2 result=OK
+MINVERIFY bucket=3 upstream=3874729 candidate=3874729 first_difference=0 verify_ms=901.1 result=OK
+MINVERIFY bucket=7 upstream=3906074 candidate=3906074 first_difference=0 verify_ms=936.2 result=OK
+MINVERIFY bucket=15 upstream=3676797 candidate=3676797 first_difference=0 verify_ms=937.0 result=OK
+MINVERIFY bucket=8 upstream=4399892 candidate=4399892 first_difference=0 verify_ms=996.7 result=OK
+MINVERIFY bucket=12 upstream=3653129 candidate=3653129 first_difference=0 verify_ms=1002.6 result=OK
+IDXVERIFY bucket=1 n=2727983 unique=778248 full=0 result=OK locator_bytes=0 startpos=778249 kmercheck=778248 positions=2727983
+IDXB bucket=1 mode=cpu full=0 n=2727983 unique=778248 prepare_ms=0.000 register_ms=0.000 group_ms=460.210 bbhash_ms=50.656 lookup_ms=46.418 scatter_ms=83.911 verify_ms=1374.898 total_ms=2024.011
+IDXVERIFY bucket=14 n=2691273 unique=773970 full=0 result=OK locator_bytes=0 startpos=773971 kmercheck=773970 positions=2691273
+IDXB bucket=14 mode=cpu full=0 n=2691273 unique=773970 prepare_ms=0.000 register_ms=0.000 group_ms=473.555 bbhash_ms=60.893 lookup_ms=48.793 scatter_ms=129.469 verify_ms=1478.497 total_ms=2196.120
+IDXVERIFY bucket=2 n=2790905 unique=773092 full=0 result=OK locator_bytes=0 startpos=773093 kmercheck=773092 positions=2790905
+IDXB bucket=2 mode=cpu full=0 n=2790905 unique=773092 prepare_ms=0.000 register_ms=0.000 group_ms=455.370 bbhash_ms=60.934 lookup_ms=79.088 scatter_ms=111.702 verify_ms=1456.992 total_ms=2170.572
+IDXVERIFY bucket=9 n=2678516 unique=779201 full=0 result=OK locator_bytes=0 startpos=779202 kmercheck=779201 positions=2678516
+IDXB bucket=9 mode=cpu full=0 n=2678516 unique=779201 prepare_ms=0.000 register_ms=0.000 group_ms=504.718 bbhash_ms=73.532 lookup_ms=81.578 scatter_ms=88.449 verify_ms=1481.737 total_ms=2235.146
+IDXVERIFY bucket=13 n=2877804 unique=780098 full=0 result=OK locator_bytes=0 startpos=780099 kmercheck=780098 positions=2877804
+IDXB bucket=13 mode=cpu full=0 n=2877804 unique=780098 prepare_ms=0.000 register_ms=0.000 group_ms=461.538 bbhash_ms=45.024 lookup_ms=91.739 scatter_ms=112.825 verify_ms=1523.675 total_ms=2240.043
+IDXVERIFY bucket=10 n=2753014 unique=774156 full=0 result=OK locator_bytes=0 startpos=774157 kmercheck=774156 positions=2753014
+IDXB bucket=10 mode=cpu full=0 n=2753014 unique=774156 prepare_ms=0.000 register_ms=0.000 group_ms=506.318 bbhash_ms=62.488 lookup_ms=113.776 scatter_ms=96.186 verify_ms=1487.137 total_ms=2270.209
+IDXVERIFY bucket=5 n=2876626 unique=780401 full=0 result=OK locator_bytes=0 startpos=780402 kmercheck=780401 positions=2876626
+IDXB bucket=5 mode=cpu full=0 n=2876626 unique=780401 prepare_ms=0.000 register_ms=0.000 group_ms=482.030 bbhash_ms=50.291 lookup_ms=105.011 scatter_ms=138.620 verify_ms=1521.670 total_ms=2302.585
+IDXVERIFY bucket=17 n=3438476 unique=778514 full=0 result=OK locator_bytes=0 startpos=778515 kmercheck=778514 positions=3438476
+IDXB bucket=17 mode=cpu full=0 n=3438476 unique=778514 prepare_ms=0.000 register_ms=0.000 group_ms=401.321 bbhash_ms=71.027 lookup_ms=82.559 scatter_ms=163.865 verify_ms=1518.377 total_ms=2243.507
+IDXVERIFY bucket=6 n=2791650 unique=774269 full=0 result=OK locator_bytes=0 startpos=774270 kmercheck=774269 positions=2791650
+IDXB bucket=6 mode=cpu full=0 n=2791650 unique=774269 prepare_ms=0.000 register_ms=0.000 group_ms=499.236 bbhash_ms=58.992 lookup_ms=115.904 scatter_ms=146.771 verify_ms=1584.689 total_ms=2412.536
+IDXVERIFY bucket=18 n=2710318 unique=773198 full=0 result=OK locator_bytes=0 startpos=773199 kmercheck=773198 positions=2710318
+IDXB bucket=18 mode=cpu full=0 n=2710318 unique=773198 prepare_ms=0.000 register_ms=0.000 group_ms=484.763 bbhash_ms=59.121 lookup_ms=229.417 scatter_ms=128.499 verify_ms=1560.174 total_ms=2467.559
+IDXVERIFY bucket=16 n=3686014 unique=866869 full=0 result=OK locator_bytes=0 startpos=866870 kmercheck=866869 positions=3686014
+IDXVERIFY bucket=11 n=3782642 unique=886263 full=0 result=OK locator_bytes=0 startpos=886264 kmercheck=886263 positions=3782642
+IDXB bucket=11 mode=cpu full=0 n=3782642 unique=886263 prepare_ms=0.000 register_ms=0.000 group_ms=444.741 bbhash_ms=82.349 lookup_ms=208.517 scatter_ms=249.509 verify_ms=1503.095 total_ms=2493.778
+IDXB bucket=16 mode=cpu full=0 n=3686014 unique=866869 prepare_ms=0.000 register_ms=0.000 group_ms=488.492 bbhash_ms=63.015 lookup_ms=155.028 scatter_ms=232.031 verify_ms=1631.521 total_ms=2579.739
+IDXVERIFY bucket=0 n=3691380 unique=867296 full=0 result=OK locator_bytes=0 startpos=867297 kmercheck=867296 positions=3691380
+IDXB bucket=0 mode=cpu full=0 n=3691380 unique=867296 prepare_ms=0.000 register_ms=0.000 group_ms=550.461 bbhash_ms=80.519 lookup_ms=224.498 scatter_ms=229.635 verify_ms=1411.439 total_ms=2503.390
+IDXVERIFY bucket=19 n=3762033 unique=885871 full=0 result=OK locator_bytes=0 startpos=885872 kmercheck=885871 positions=3762033
+IDXB bucket=19 mode=cpu full=0 n=3762033 unique=885871 prepare_ms=0.000 register_ms=0.000 group_ms=497.415 bbhash_ms=65.978 lookup_ms=237.658 scatter_ms=229.333 verify_ms=1453.732 total_ms=2491.411
+IDXVERIFY bucket=12 n=3653129 unique=866573 full=0 result=OK locator_bytes=0 startpos=866574 kmercheck=866573 positions=3653129
+IDXB bucket=12 mode=cpu full=0 n=3653129 unique=866573 prepare_ms=0.000 register_ms=0.000 group_ms=462.819 bbhash_ms=67.841 lookup_ms=189.684 scatter_ms=229.883 verify_ms=1441.941 total_ms=2400.626
+IDXVERIFY bucket=4 n=3622346 unique=867116 full=0 result=OK locator_bytes=0 startpos=867117 kmercheck=867116 positions=3622346
+IDXB bucket=4 mode=cpu full=0 n=3622346 unique=867116 prepare_ms=0.000 register_ms=0.000 group_ms=470.928 bbhash_ms=58.187 lookup_ms=139.389 scatter_ms=246.819 verify_ms=1730.495 total_ms=2651.644
+IDXVERIFY bucket=7 n=3906074 unique=886664 full=0 result=OK locator_bytes=0 startpos=886665 kmercheck=886664 positions=3906074
+IDXB bucket=7 mode=cpu full=0 n=3906074 unique=886664 prepare_ms=0.000 register_ms=0.000 group_ms=555.774 bbhash_ms=113.444 lookup_ms=226.670 scatter_ms=239.982 verify_ms=1355.522 total_ms=2500.055
+IDXVERIFY bucket=3 n=3874729 unique=886133 full=0 result=OK locator_bytes=0 startpos=886134 kmercheck=886133 positions=3874729
+IDXB bucket=3 mode=cpu full=0 n=3874729 unique=886133 prepare_ms=0.000 register_ms=0.000 group_ms=522.903 bbhash_ms=69.299 lookup_ms=228.750 scatter_ms=264.832 verify_ms=1465.056 total_ms=2569.013
+IDXVERIFY bucket=8 n=4399892 unique=867302 full=0 result=OK locator_bytes=0 startpos=867303 kmercheck=867302 positions=4399892
+IDXB bucket=8 mode=cpu full=0 n=4399892 unique=867302 prepare_ms=0.000 register_ms=0.000 group_ms=513.516 bbhash_ms=110.151 lookup_ms=302.170 scatter_ms=203.525 verify_ms=1367.572 total_ms=2503.768
+IDXVERIFY bucket=15 n=3676797 unique=886690 full=0 result=OK locator_bytes=0 startpos=886691 kmercheck=886690 positions=3676797
+IDXB bucket=15 mode=cpu full=0 n=3676797 unique=886690 prepare_ms=0.000 register_ms=0.000 group_ms=517.984 bbhash_ms=97.117 lookup_ms=207.237 scatter_ms=215.066 verify_ms=1546.084 total_ms=2591.764
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/m1-mincpu-idxcpu-verify/chr22-384-all-t20-r01/alignment.gaf
+Align
+Alignment finished
+Input reads: 384 (3182374bp)
+Seeds found: 15413041
+Seeds extended: 1920
+Reads with a seed: 384 (3182374bp)
+Reads with an alignment: 384 (3094456bp)
+Alignments: 2902 (4431275bp) (1643 additional alignments discarded)
+End-to-end alignments: 77 (497902bp)

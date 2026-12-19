@@ -1,0 +1,19 @@
+{
+  "chr22-384": {
+    "graph": "chr22_graph",
+    "reads": "chr22_reads_384",
+    "repetitions": 1,
+    "configurations": [
+      [
+        "p-physical",
+        1,
+        "0,2,4,6,8,10,12,14"
+      ],
+      [
+        "p-physical",
+        4,
+        "0,2,4,6,8,10,12,14"
+      ]
+    ]
+  }
+}

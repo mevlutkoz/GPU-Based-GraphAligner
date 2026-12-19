@@ -1,0 +1,252 @@
+seed=1 nodes=1500 edges=5714 ambiguous_nodes=1103 total_bp=445145 numeric=False
+  expected: bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100 bp=890290 allnum=False
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed1 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100 count_ms=1.3 size_ms=0.4 fill_ms=1.5 total_ms=3.1
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed1 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100 count_ms=3.0 size_ms=0.3 fill_ms=5.5 total_ms=8.8
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed1 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100 count_ms=1.1 size_ms=0.3 fill_ms=1.5 total_ms=2.9
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed1 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed1 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100 count_ms=1.2 size_ms=0.4 fill_ms=1.4 total_ms=3.1
+  gaf original vs cpu: exit=0 {"reference_rows":28,"candidate_rows":28,"exact_common_rows":28,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":28,"candidate_rows":28,"exact_common_rows":28,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":28,"candidate_rows":28,"exact_common_rows":28,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":28,"candidate_rows":28,"exact_common_rows":28,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=2 nodes=400 edges=1532 ambiguous_nodes=297 total_bp=122144 numeric=False
+  expected: bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744 bp=244288 allnum=False
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed2 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744 count_ms=0.9 size_ms=0.1 fill_ms=1.6 total_ms=2.7
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed2 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744 count_ms=0.9 size_ms=0.1 fill_ms=1.9 total_ms=2.9
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed2 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744 count_ms=0.8 size_ms=0.1 fill_ms=1.7 total_ms=2.6
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed2 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed2 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2789 normal_dinodes=3641 ambiguous_dinodes=1744 count_ms=0.7 size_ms=0.1 fill_ms=1.4 total_ms=2.2
+  gaf original vs cpu: exit=0 {"reference_rows":19,"candidate_rows":19,"exact_common_rows":19,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":19,"candidate_rows":19,"exact_common_rows":19,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":19,"candidate_rows":19,"exact_common_rows":19,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":19,"candidate_rows":19,"exact_common_rows":19,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=3 nodes=400 edges=1534 ambiguous_nodes=312 total_bp=114367 numeric=True
+  expected: bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668 bp=228734 allnum=True
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed3 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668 count_ms=0.9 size_ms=0.1 fill_ms=1.4 total_ms=2.4
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed3 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668 count_ms=1.4 size_ms=0.1 fill_ms=2.2 total_ms=3.7
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed3 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668 count_ms=0.9 size_ms=0.1 fill_ms=1.3 total_ms=2.3
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed3 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed3 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2788 normal_dinodes=3430 ambiguous_dinodes=1668 count_ms=0.9 size_ms=0.1 fill_ms=1.1 total_ms=2.1
+  gaf original vs cpu: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=4 nodes=400 edges=1505 ambiguous_nodes=292 total_bp=138873 numeric=False
+  expected: bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466 bp=277746 allnum=False
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed4 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466 count_ms=0.8 size_ms=0.1 fill_ms=1.4 total_ms=2.2
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed4 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466 count_ms=1.1 size_ms=0.1 fill_ms=2.4 total_ms=3.6
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed4 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466 count_ms=0.9 size_ms=0.1 fill_ms=1.1 total_ms=2.2
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed4 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed4 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2957 normal_dinodes=4454 ambiguous_dinodes=1466 count_ms=0.9 size_ms=0.1 fill_ms=1.4 total_ms=2.4
+  gaf original vs cpu: exit=0 {"reference_rows":29,"candidate_rows":29,"exact_common_rows":29,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":29,"candidate_rows":29,"exact_common_rows":29,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":29,"candidate_rows":29,"exact_common_rows":29,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":29,"candidate_rows":29,"exact_common_rows":29,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=5 nodes=1500 edges=5747 ambiguous_nodes=1097 total_bp=494799 numeric=False
+  expected: bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325 bp=989598 allnum=False
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed5 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325 count_ms=1.1 size_ms=0.4 fill_ms=1.3 total_ms=2.8
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed5 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325 count_ms=2.9 size_ms=0.3 fill_ms=8.0 total_ms=11.3
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed5 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325 count_ms=1.0 size_ms=0.3 fill_ms=1.5 total_ms=2.9
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed5 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed5 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10942 normal_dinodes=15087 ambiguous_dinodes=6325 count_ms=1.2 size_ms=0.3 fill_ms=1.5 total_ms=3.0
+  gaf original vs cpu: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=6 nodes=400 edges=1521 ambiguous_nodes=303 total_bp=115934 numeric=True
+  expected: bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600 bp=231868 allnum=True
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed6 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600 count_ms=0.9 size_ms=0.1 fill_ms=1.5 total_ms=2.5
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed6 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600 count_ms=0.9 size_ms=0.1 fill_ms=1.5 total_ms=2.5
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed6 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600 count_ms=0.8 size_ms=0.1 fill_ms=1.6 total_ms=2.5
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed6 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed6 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2800 normal_dinodes=3590 ambiguous_dinodes=1600 count_ms=0.8 size_ms=0.1 fill_ms=1.4 total_ms=2.3
+  gaf original vs cpu: exit=0 {"reference_rows":39,"candidate_rows":39,"exact_common_rows":39,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":39,"candidate_rows":39,"exact_common_rows":39,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":39,"candidate_rows":39,"exact_common_rows":39,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":39,"candidate_rows":39,"exact_common_rows":39,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=7 nodes=400 edges=1523 ambiguous_nodes=288 total_bp=118083 numeric=False
+  expected: bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660 bp=236166 allnum=False
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed7 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660 count_ms=0.7 size_ms=0.1 fill_ms=1.1 total_ms=1.9
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed7 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660 count_ms=0.9 size_ms=0.1 fill_ms=1.7 total_ms=2.7
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed7 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660 count_ms=0.8 size_ms=0.1 fill_ms=1.0 total_ms=1.9
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed7 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed7 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2975 normal_dinodes=3708 ambiguous_dinodes=1660 count_ms=0.7 size_ms=0.1 fill_ms=1.2 total_ms=2.0
+  gaf original vs cpu: exit=0 {"reference_rows":19,"candidate_rows":19,"exact_common_rows":19,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":19,"candidate_rows":19,"exact_common_rows":19,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":19,"candidate_rows":19,"exact_common_rows":19,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":19,"candidate_rows":19,"exact_common_rows":19,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=8 nodes=400 edges=1550 ambiguous_nodes=294 total_bp=135981 numeric=False
+  expected: bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750 bp=271962 allnum=False
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed8 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750 count_ms=0.8 size_ms=0.1 fill_ms=1.2 total_ms=2.1
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed8 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750 count_ms=0.9 size_ms=0.2 fill_ms=2.0 total_ms=3.1
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed8 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750 count_ms=0.9 size_ms=0.1 fill_ms=1.3 total_ms=2.3
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed8 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed8 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2817 normal_dinodes=4031 ambiguous_dinodes=1750 count_ms=0.7 size_ms=0.1 fill_ms=1.3 total_ms=2.1
+  gaf original vs cpu: exit=0 {"reference_rows":17,"candidate_rows":17,"exact_common_rows":17,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":17,"candidate_rows":17,"exact_common_rows":17,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":17,"candidate_rows":17,"exact_common_rows":17,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":17,"candidate_rows":17,"exact_common_rows":17,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=9 nodes=1500 edges=5707 ambiguous_nodes=1118 total_bp=481410 numeric=True
+  expected: bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386 bp=962820 allnum=True
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed9 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386 count_ms=1.1 size_ms=0.3 fill_ms=1.6 total_ms=3.0
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed9 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386 count_ms=2.9 size_ms=0.3 fill_ms=5.9 total_ms=9.1
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed9 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386 count_ms=1.0 size_ms=0.3 fill_ms=1.3 total_ms=2.7
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed9 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed9 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10765 normal_dinodes=14402 ambiguous_dinodes=6386 count_ms=1.0 size_ms=0.3 fill_ms=1.6 total_ms=2.9
+  gaf original vs cpu: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=10 nodes=400 edges=1542 ambiguous_nodes=281 total_bp=131950 numeric=False
+  expected: bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771 bp=263900 allnum=False
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed10 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771 count_ms=1.0 size_ms=0.1 fill_ms=1.6 total_ms=2.7
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed10 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771 count_ms=1.3 size_ms=0.1 fill_ms=2.1 total_ms=3.6
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed10 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771 count_ms=0.8 size_ms=0.1 fill_ms=1.6 total_ms=2.4
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed10 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed10 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=3042 normal_dinodes=3912 ambiguous_dinodes=1771 count_ms=1.0 size_ms=0.1 fill_ms=1.8 total_ms=2.9
+  gaf original vs cpu: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=11 nodes=400 edges=1517 ambiguous_nodes=302 total_bp=107784 numeric=False
+  expected: bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612 bp=215568 allnum=False
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed11 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612 count_ms=0.7 size_ms=0.1 fill_ms=1.0 total_ms=1.8
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed11 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612 count_ms=1.2 size_ms=0.1 fill_ms=1.5 total_ms=2.8
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed11 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612 count_ms=0.8 size_ms=0.1 fill_ms=1.4 total_ms=2.3
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed11 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed11 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2759 normal_dinodes=3271 ambiguous_dinodes=1612 count_ms=0.9 size_ms=0.1 fill_ms=1.2 total_ms=2.2
+  gaf original vs cpu: exit=0 {"reference_rows":17,"candidate_rows":17,"exact_common_rows":17,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":17,"candidate_rows":17,"exact_common_rows":17,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":17,"candidate_rows":17,"exact_common_rows":17,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":17,"candidate_rows":17,"exact_common_rows":17,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=12 nodes=400 edges=1512 ambiguous_nodes=298 total_bp=118084 numeric=True
+  expected: bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765 bp=236168 allnum=True
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed12 cpu-verify exit=0
+  cpu-verify: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765 count_ms=0.6 size_ms=0.1 fill_ms=1.2 total_ms=1.8
+  cpu-verify: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765
+  cpu-verify: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed12 cpu-verify-t1 exit=0
+  cpu-verify-t1: GBUILDFAST threads=1 bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765 count_ms=1.1 size_ms=0.1 fill_ms=1.8 total_ms=3.1
+  cpu-verify-t1: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765
+  cpu-verify-t1: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed12 cpu-verify-t20 exit=0
+  cpu-verify-t20: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765 count_ms=0.9 size_ms=0.1 fill_ms=1.3 total_ms=2.3
+  cpu-verify-t20: GBUILDVERIFY stage=nodes result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765
+  cpu-verify-t20: GBUILDVERIFY stage=finalize result=OK bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed12 original exit=0
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g4-review/synthetic/seed12 cpu exit=0
+  cpu: GBUILDFAST threads=20 bigraph_nodes=800 intermediates=2975 normal_dinodes=3575 ambiguous_dinodes=1765 count_ms=0.8 size_ms=0.1 fill_ms=1.3 total_ms=2.3
+  gaf original vs cpu: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t1: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf original vs cpu-verify-t20: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}

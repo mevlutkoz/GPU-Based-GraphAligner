@@ -1,0 +1,1 @@
+GA_INDEX_MODE=gpu GA_MINIMIZER_MODE=gpu threads=20 cpus=0-19

@@ -1,0 +1,11 @@
+alignment.gaf
+binary.sha256
+graphaligner.log
+profile.nsys-rep
+profile.sqlite
+settings.txt
+stats_cuda_api_sum.csv
+stats_cuda_gpu_kern_sum.csv
+stats_cuda_gpu_mem_size_sum.csv
+stats_cuda_gpu_mem_time_sum.csv
+stats_nvtx_sum.csv

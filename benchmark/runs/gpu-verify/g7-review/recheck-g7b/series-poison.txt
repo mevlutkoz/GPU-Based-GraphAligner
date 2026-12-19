@@ -1,0 +1,24 @@
+=== m1-poison-delays-chunk499979 22:41:38 env=[GA_REVIEW_POISON=1 GA_REVIEW_MERGE_DELAY_MS=2 GA_REVIEW_COPY_DELAY_US=1500] args=[--gpumin-pipeline overlap --gpuidx-cache 1 --max-chunk-records 499979]
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=133 chunk_records=499979 overlap=1 
+pipeline=full cache=1
+     20 batches=1 
+cache_hits=265 cache_misses=289
+gaf_exact_rc=0   "affected_read_ids": 0 } 
+=== m2-poison-maxrec1000003 22:42:07 env=[GA_REVIEW_POISON=1] args=[--gpumin-pipeline overlap --gpuidx-cache 1 --max-records 1000003]
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=1 chunk_records=66391601 overlap=1 
+pipeline=full cache=1
+      9 batches=3      10 batches=4       1 batches=5 
+cache_hits=228 cache_misses=12
+gaf_exact_rc=0   "affected_read_ids": 0 } 
+=== m3-poison-default 22:42:36 env=[GA_REVIEW_POISON=1] args=[--gpumin-pipeline overlap --gpuidx-cache 1]
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=1 chunk_records=66391601 overlap=1 
+pipeline=full cache=1
+     20 batches=1 
+cache_hits=192 cache_misses=338
+gaf_exact_rc=0   "affected_read_ids": 0 } 

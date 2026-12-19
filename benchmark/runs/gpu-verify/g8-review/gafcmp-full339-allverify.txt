@@ -1,0 +1,12 @@
+{
+  "reference_rows": 2647,
+  "candidate_rows": 2647,
+  "exact_common_rows": 2647,
+  "reference_only_rows": 0,
+  "candidate_only_rows": 0,
+  "affected_read_ids": 0
+}
+
+real	0m0,032s
+user	0m0,030s
+sys	0m0,002s

@@ -1,0 +1,206 @@
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16037 normal_dinodes=12982 ambiguous_dinodes=13085 count_ms=5.4 size_ms=0.5 fill_ms=12.2 total_ms=18.1
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16037 normal_dinodes=12982 ambiguous_dinodes=13085
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16037 normal_dinodes=12982 ambiguous_dinodes=13085
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15945 normal_dinodes=12981 ambiguous_dinodes=13122 count_ms=4.9 size_ms=0.1 fill_ms=9.6 total_ms=14.6
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15945 normal_dinodes=12981 ambiguous_dinodes=13122
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15945 normal_dinodes=12981 ambiguous_dinodes=13122
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16040 normal_dinodes=12976 ambiguous_dinodes=13141 count_ms=4.6 size_ms=0.1 fill_ms=11.4 total_ms=16.1
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16040 normal_dinodes=12976 ambiguous_dinodes=13141
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16040 normal_dinodes=12976 ambiguous_dinodes=13141
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15935 normal_dinodes=12984 ambiguous_dinodes=13083 count_ms=4.2 size_ms=0.1 fill_ms=10.0 total_ms=14.4
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15935 normal_dinodes=12984 ambiguous_dinodes=13083
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15935 normal_dinodes=12984 ambiguous_dinodes=13083
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16000 normal_dinodes=12964 ambiguous_dinodes=13096 count_ms=4.2 size_ms=0.1 fill_ms=8.8 total_ms=13.1
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16000 normal_dinodes=12964 ambiguous_dinodes=13096
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16000 normal_dinodes=12964 ambiguous_dinodes=13096
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16076 normal_dinodes=13036 ambiguous_dinodes=13088 count_ms=4.6 size_ms=0.1 fill_ms=8.6 total_ms=13.4
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16076 normal_dinodes=13036 ambiguous_dinodes=13088
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16076 normal_dinodes=13036 ambiguous_dinodes=13088
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16008 normal_dinodes=12960 ambiguous_dinodes=13125 count_ms=4.4 size_ms=0.1 fill_ms=11.3 total_ms=15.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16008 normal_dinodes=12960 ambiguous_dinodes=13125
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16008 normal_dinodes=12960 ambiguous_dinodes=13125
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16034 normal_dinodes=12983 ambiguous_dinodes=13099 count_ms=4.4 size_ms=0.1 fill_ms=10.6 total_ms=15.1
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16034 normal_dinodes=12983 ambiguous_dinodes=13099
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16034 normal_dinodes=12983 ambiguous_dinodes=13099
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16018 normal_dinodes=12983 ambiguous_dinodes=13105 count_ms=4.5 size_ms=0.1 fill_ms=10.7 total_ms=15.3
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16018 normal_dinodes=12983 ambiguous_dinodes=13105
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16018 normal_dinodes=12983 ambiguous_dinodes=13105
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15970 normal_dinodes=12983 ambiguous_dinodes=13071 count_ms=4.1 size_ms=0.1 fill_ms=11.0 total_ms=15.2
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15970 normal_dinodes=12983 ambiguous_dinodes=13071
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15970 normal_dinodes=12983 ambiguous_dinodes=13071
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16030 normal_dinodes=12957 ambiguous_dinodes=13170 count_ms=4.3 size_ms=0.1 fill_ms=8.9 total_ms=13.3
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16030 normal_dinodes=12957 ambiguous_dinodes=13170
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16030 normal_dinodes=12957 ambiguous_dinodes=13170
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16035 normal_dinodes=13055 ambiguous_dinodes=13084 count_ms=4.4 size_ms=0.1 fill_ms=12.3 total_ms=16.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16035 normal_dinodes=13055 ambiguous_dinodes=13084
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16035 normal_dinodes=13055 ambiguous_dinodes=13084
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15943 normal_dinodes=12988 ambiguous_dinodes=13092 count_ms=4.4 size_ms=0.1 fill_ms=11.6 total_ms=16.2
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15943 normal_dinodes=12988 ambiguous_dinodes=13092
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15943 normal_dinodes=12988 ambiguous_dinodes=13092
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16034 normal_dinodes=12950 ambiguous_dinodes=13143 count_ms=4.6 size_ms=0.1 fill_ms=9.9 total_ms=14.6
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16034 normal_dinodes=12950 ambiguous_dinodes=13143
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16034 normal_dinodes=12950 ambiguous_dinodes=13143
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16048 normal_dinodes=12989 ambiguous_dinodes=13145 count_ms=4.6 size_ms=0.1 fill_ms=8.7 total_ms=13.4
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16048 normal_dinodes=12989 ambiguous_dinodes=13145
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16048 normal_dinodes=12989 ambiguous_dinodes=13145
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16069 normal_dinodes=13110 ambiguous_dinodes=13058 count_ms=4.4 size_ms=0.1 fill_ms=11.3 total_ms=15.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16069 normal_dinodes=13110 ambiguous_dinodes=13058
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16069 normal_dinodes=13110 ambiguous_dinodes=13058
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16074 normal_dinodes=12936 ambiguous_dinodes=13154 count_ms=4.5 size_ms=0.1 fill_ms=9.0 total_ms=13.6
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16074 normal_dinodes=12936 ambiguous_dinodes=13154
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16074 normal_dinodes=12936 ambiguous_dinodes=13154
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16038 normal_dinodes=13095 ambiguous_dinodes=13012 count_ms=4.5 size_ms=0.1 fill_ms=11.2 total_ms=15.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16038 normal_dinodes=13095 ambiguous_dinodes=13012
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16038 normal_dinodes=13095 ambiguous_dinodes=13012
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16047 normal_dinodes=13127 ambiguous_dinodes=13033 count_ms=4.5 size_ms=0.1 fill_ms=9.3 total_ms=13.9
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16047 normal_dinodes=13127 ambiguous_dinodes=13033
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16047 normal_dinodes=13127 ambiguous_dinodes=13033
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16022 normal_dinodes=12935 ambiguous_dinodes=13158 count_ms=4.3 size_ms=0.1 fill_ms=12.2 total_ms=16.6
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16022 normal_dinodes=12935 ambiguous_dinodes=13158
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16022 normal_dinodes=12935 ambiguous_dinodes=13158
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16058 normal_dinodes=12992 ambiguous_dinodes=13150 count_ms=4.6 size_ms=0.1 fill_ms=11.1 total_ms=15.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16058 normal_dinodes=12992 ambiguous_dinodes=13150
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16058 normal_dinodes=12992 ambiguous_dinodes=13150
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16086 normal_dinodes=13007 ambiguous_dinodes=13091 count_ms=5.2 size_ms=0.1 fill_ms=10.8 total_ms=16.2
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16037 normal=12982 ambiguous=13085
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16037 normal=12982 ambiguous=13085
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15945 normal=12981 ambiguous=13122
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15945 normal=12981 ambiguous=13122
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16040 normal=12976 ambiguous=13141
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16040 normal=12976 ambiguous=13141
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15935 normal=12984 ambiguous=13083
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15935 normal=12984 ambiguous=13083
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16000 normal=12964 ambiguous=13096
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16000 normal=12964 ambiguous=13096
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16076 normal=13036 ambiguous=13088
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16076 normal=13036 ambiguous=13088
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16008 normal=12960 ambiguous=13125
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16008 normal=12960 ambiguous=13125
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16034 normal=12983 ambiguous=13099
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16034 normal=12983 ambiguous=13099
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16018 normal=12983 ambiguous=13105
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16018 normal=12983 ambiguous=13105
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15970 normal=12983 ambiguous=13071
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15970 normal=12983 ambiguous=13071
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16030 normal=12957 ambiguous=13170
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16030 normal=12957 ambiguous=13170
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16035 normal=13055 ambiguous=13084
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16035 normal=13055 ambiguous=13084
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15943 normal=12988 ambiguous=13092
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15943 normal=12988 ambiguous=13092
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16034 normal=12950 ambiguous=13143
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16034 normal=12950 ambiguous=13143
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16048 normal=12989 ambiguous=13145
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16048 normal=12989 ambiguous=13145
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16069 normal=13110 ambiguous=13058
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16069 normal=13110 ambiguous=13058
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16074 normal=12936 ambiguous=13154
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16074 normal=12936 ambiguous=13154
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16038 normal=13095 ambiguous=13012
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16038 normal=13095 ambiguous=13012
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16047 normal=13127 ambiguous=13033
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16047 normal=13127 ambiguous=13033
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16022 normal=12935 ambiguous=13158
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16022 normal=12935 ambiguous=13158
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16058 normal=12992 ambiguous=13150
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16058 normal=12992 ambiguous=13150
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16086 normal=13007 ambiguoGBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16086 normal_dinodes=13007 ambiguous_dinodes=13091
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16086 normal_dinodes=13007 ambiguous_dinodes=13091
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15860 normal_dinodes=12899 ambiguous_dinodes=13092 count_ms=5.0 size_ms=0.1 fill_ms=12.2 total_ms=17.3
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15860 normal_dinodes=12899 ambiguous_dinodes=13092
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15860 normal_dinodes=12899 ambiguous_dinodes=13092
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16067 normal_dinodes=13030 ambiguous_dinodes=13092 count_ms=4.5 size_ms=0.1 fill_ms=9.6 total_ms=14.2
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16067 normal_dinodes=13030 ambiguous_dinodes=13092
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16067 normal_dinodes=13030 ambiguous_dinodes=13092
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15994 normal_dinodes=13017 ambiguous_dinodes=13088 count_ms=4.5 size_ms=0.1 fill_ms=10.0 total_ms=14.6
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15994 normal_dinodes=13017 ambiguous_dinodes=13088
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15994 normal_dinodes=13017 ambiguous_dinodes=13088
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15966 normal_dinodes=12940 ambiguous_dinodes=13144 count_ms=4.5 size_ms=0.1 fill_ms=10.8 total_ms=15.4
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15966 normal_dinodes=12940 ambiguous_dinodes=13144
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15966 normal_dinodes=12940 ambiguous_dinodes=13144
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16099 normal_dinodes=13087 ambiguous_dinodes=13108 count_ms=5.9 size_ms=0.1 fill_ms=10.3 total_ms=16.3
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16099 normal_dinodes=13087 ambiguous_dinodes=13108
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16099 normal_dinodes=13087 ambiguous_dinodes=13108
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15988 normal_dinodes=12913 ambiguous_dinodes=13204 count_ms=4.7 size_ms=0.1 fill_ms=8.8 total_ms=13.6
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15988 normal_dinodes=12913 ambiguous_dinodes=13204
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15988 normal_dinodes=12913 ambiguous_dinodes=13204
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16142 normal_dinodes=12993 ambiguous_dinodes=13176 count_ms=4.7 size_ms=0.1 fill_ms=12.2 total_ms=17.0
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16142 normal_dinodes=12993 ambiguous_dinodes=13176
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16142 normal_dinodes=12993 ambiguous_dinodes=13176
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16116 normal_dinodes=13085 ambiguous_dinodes=13063 count_ms=4.5 size_ms=0.1 fill_ms=10.1 total_ms=14.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16116 normal_dinodes=13085 ambiguous_dinodes=13063
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16116 normal_dinodes=13085 ambiguous_dinodes=13063
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15766 normal_dinodes=12901 ambiguous_dinodes=13165 count_ms=4.4 size_ms=0.1 fill_ms=9.8 total_ms=14.4
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15766 normal_dinodes=12901 ambiguous_dinodes=13165
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15766 normal_dinodes=12901 ambiguous_dinodes=13165
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15874 normal_dinodes=12981 ambiguous_dinodes=12923 count_ms=4.5 size_ms=0.1 fill_ms=10.8 total_ms=15.4
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15874 normal_dinodes=12981 ambiguous_dinodes=12923
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15874 normal_dinodes=12981 ambiguous_dinodes=12923
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15848 normal_dinodes=12930 ambiguous_dinodes=13081 count_ms=4.3 size_ms=0.1 fill_ms=12.2 total_ms=16.6
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15848 normal_dinodes=12930 ambiguous_dinodes=13081
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15848 normal_dinodes=12930 ambiguous_dinodes=13081
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15999 normal_dinodes=13016 ambiguous_dinodes=13052 count_ms=4.3 size_ms=0.1 fill_ms=10.3 total_ms=14.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15999 normal_dinodes=13016 ambiguous_dinodes=13052
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15999 normal_dinodes=13016 ambiguous_dinodes=13052
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=15854 normal_dinodes=12910 ambiguous_dinodes=13050 count_ms=4.6 size_ms=0.1 fill_ms=12.1 total_ms=16.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=15854 normal_dinodes=12910 ambiguous_dinodes=13050
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=15854 normal_dinodes=12910 ambiguous_dinodes=13050
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16014 normal_dinodes=13002 ambiguous_dinodes=13134 count_ms=4.6 size_ms=0.1 fill_ms=8.8 total_ms=13.6
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16014 normal_dinodes=13002 ambiguous_dinodes=13134
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16014 normal_dinodes=13002 ambiguous_dinodes=13134
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16036 normal_dinodes=12945 ambiguous_dinodes=13156 count_ms=4.6 size_ms=0.1 fill_ms=11.4 total_ms=16.1
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16036 normal_dinodes=12945 ambiguous_dinodes=13156
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16036 normal_dinodes=12945 ambiguous_dinodes=13156
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16102 normal_dinodes=13047 ambiguous_dinodes=13127 count_ms=4.4 size_ms=0.1 fill_ms=8.6 total_ms=13.1
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16102 normal_dinodes=13047 ambiguous_dinodes=13127
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16102 normal_dinodes=13047 ambiguous_dinodes=13127
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16205 normal_dinodes=13070 ambiguous_dinodes=13132 count_ms=4.3 size_ms=0.1 fill_ms=12.2 total_ms=16.6
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16205 normal_dinodes=13070 ambiguous_dinodes=13132
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16205 normal_dinodes=13070 ambiguous_dinodes=13132
+GBUILDFAST threads=1 bigraph_nodes=6100 intermediates=16028 normal_dinodes=13025 ambiguous_dinodes=13120 count_ms=4.5 size_ms=0.1 fill_ms=9.3 total_ms=13.9
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=6100 intermediates=16028 normal_dinodes=13025 ambiguous_dinodes=13120
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=6100 intermediates=16028 normal_dinodes=13025 ambiguous_dinodes=13120
+GBUILDFAST threads=1 bigraph_nodes=400 intermediates=559 normal_dinodes=303 ambiguous_dinodes=529 count_ms=0.4 size_ms=0.0 fill_ms=0.6 total_ms=0.9
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=400 intermediates=559 normal_dinodes=303 ambiguous_dinodes=529
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=400 intermediates=559 normal_dinodes=303 ambiguous_dinodes=529
+us=13091
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16086 normal=13007 ambiguous=13091
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15860 normal=12899 ambiguous=13092
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15860 normal=12899 ambiguous=13092
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16067 normal=13030 ambiguous=13092
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16067 normal=13030 ambiguous=13092
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15994 normal=13017 ambiguous=13088
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15994 normal=13017 ambiguous=13088
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15966 normal=12940 ambiguous=13144
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15966 normal=12940 ambiguous=13144
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16099 normal=13087 ambiguous=13108
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16099 normal=13087 ambiguous=13108
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15988 normal=12913 ambiguous=13204
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15988 normal=12913 ambiguous=13204
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16142 normal=12993 ambiguous=13176
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16142 normal=12993 ambiguous=13176
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16116 normal=13085 ambiguous=13063
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16116 normal=13085 ambiguous=13063
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15766 normal=12901 ambiguous=13165
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15766 normal=12901 ambiguous=13165
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15874 normal=12981 ambiguous=12923
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15874 normal=12981 ambiguous=12923
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15848 normal=12930 ambiguous=13081
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15848 normal=12930 ambiguous=13081
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15999 normal=13016 ambiguous=13052
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15999 normal=13016 ambiguous=13052
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=15854 normal=12910 ambiguous=13050
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=15854 normal=12910 ambiguous=13050
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16014 normal=13002 ambiguous=13134
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16014 normal=13002 ambiguous=13134
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16036 normal=12945 ambiguous=13156
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16036 normal=12945 ambiguous=13156
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16102 normal=13047 ambiguous=13127
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16102 normal=13047 ambiguous=13127
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16205 normal=13070 ambiguous=13132
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16205 normal=13070 ambiguous=13132
+REVIEWCMP stage=nodes result=OK bigraph=6100 intermediates=16028 normal=13025 ambiguous=13120
+REVIEWCMP stage=finalize result=OK bigraph=6100 intermediates=16028 normal=13025 ambiguous=13120
+REVIEWCMP stage=nodes result=OK bigraph=400 intermediates=559 normal=303 ambiguous=529
+REVIEWCMP stage=finalize result=OK bigraph=400 intermediates=559 normal=303 ambiguous=529
+REVIEW total_mismatches=0

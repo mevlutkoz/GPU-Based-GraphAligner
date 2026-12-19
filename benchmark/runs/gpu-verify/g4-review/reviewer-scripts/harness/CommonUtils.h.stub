@@ -1,0 +1,7 @@
+// reviewer stub: only the exception type that DNAString/GfaGraph/AlignmentGraph use
+#ifndef CommonUtils_h
+#define CommonUtils_h
+#include <stdexcept>
+#include <string>
+namespace CommonUtils { struct InvalidGraphException : std::runtime_error { InvalidGraphException(const char* c) : std::runtime_error(c) {} InvalidGraphException(std::string c) : std::runtime_error(c) {} }; }
+#endif

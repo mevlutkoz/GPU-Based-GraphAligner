@@ -1,0 +1,129 @@
+diff -u "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/gpu/src/GpuIndex.cu" "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/runs/gpu-verify/g7-review/gpu-mut/src/GpuIndex.cu"
+--- "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/gpu/src/GpuIndex.cu"	2026-12-18 20:51:20.568230822 +0300
++++ "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/runs/gpu-verify/g7-review/gpu-mut/src/GpuIndex.cu"	2026-12-18 22:04:27.910677240 +0300
+@@ -14,6 +14,14 @@
+ #include <cstdlib>
+ #include <cstring>
+ #include <mutex>
++
++#include <thread>
++#include <chrono>
++namespace ReviewHook {
++	inline bool mut(const char* name) { const char* m = std::getenv("GA_REVIEW_MUT"); return m != nullptr && std::strstr(m, name) != nullptr; }
++	inline long num(const char* name) { const char* v = std::getenv(name); return v ? std::atol(v) : 0; }
++	inline bool poison() { return num("GA_REVIEW_POISON") != 0; }
++}
+ #include <string>
+ #include <unordered_map>
+ #include <vector>
+@@ -282,6 +290,7 @@
+ 		size_t idleBytes = 0, liveBytes = 0;
+ 		uint64_t hits = 0, misses = 0;
+ 		uint64_t mallocBytes = 0, freedBytes = 0; // cumulative, for the device-use statistic without cudaMemGetInfo
++		size_t idleSizeOf(void* p) { return sizes.at(p); }
+ 		void flush()
+ 		{
+ 			for (auto& block : idle) { CK(cudaFree(block.second)); sizes.erase(block.second); freedBytes += block.first; }
+@@ -305,6 +314,7 @@
+ 					liveBytes += idle[best].first;
+ 					idle.erase(idle.begin() + best);
+ 					hits++;
++					if (ReviewHook::poison()) { CK(cudaMemset(pointer, 0x5A, idleSizeOf(pointer))); CK(cudaDeviceSynchronize()); }
+ 					return pointer;
+ 				}
+ 			}
+@@ -325,6 +335,7 @@
+ 			sizes[pointer] = bytes;
+ 			liveBytes += bytes;
+ 			mallocBytes += bytes;
++			if (ReviewHook::poison()) { CK(cudaMemset(pointer, 0xA5, bytes)); CK(cudaDeviceSynchronize()); }
+ 			return pointer;
+ 		}
+ 		void put(void* pointer)
+@@ -393,6 +404,7 @@
+ 				CK(cudaMallocHost(&slot->data, grown * sizeof(uint64_t)));
+ 				slot->words = grown;
+ 			}
++			if (ReviewHook::poison()) std::memset(slot->data, 0xC3, slot->words * sizeof(uint64_t));
+ 			return slot;
+ 		}
+ 		void release(Slot* slot)
+@@ -997,10 +1009,11 @@
+ 		{
+ 			// Outside the lock: allocate the sink arrays (first touch) and copy out of the pinned slot.
+ 			step = Clock::now();
++			if (ReviewHook::mut("earlyrelease")) { pinnedPool.release(slot); std::this_thread::sleep_for(std::chrono::milliseconds(ReviewHook::num("GA_REVIEW_COPYOUT_DELAY_MS"))); }
+ 			sink.allocate(unique, &startHost, &kmerHost);
+ 			std::memcpy(startHost, slot->data, startWords * sizeof(uint64_t));
+ 			std::memcpy(kmerHost, slot->data + startWords, kmerWords * sizeof(uint64_t));
+-			pinnedPool.release(slot);
++			if (!ReviewHook::mut("earlyrelease")) pinnedPool.release(slot);
+ 			stats.copyOutMs = msSince(step);
+ 		}
+ 
+diff -u "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/gpu/src/GpuMinimizer.cu" "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/runs/gpu-verify/g7-review/gpu-mut/src/GpuMinimizer.cu"
+--- "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/gpu/src/GpuMinimizer.cu"	2026-12-18 20:49:32.450038720 +0300
++++ "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/runs/gpu-verify/g7-review/gpu-mut/src/GpuMinimizer.cu"	2026-12-18 22:04:27.909677192 +0300
+@@ -9,6 +9,16 @@
+ #include <condition_variable>
+ #include <deque>
+ #include <mutex>
++#include <cstring>
++#include <cstdlib>
++
++#include <thread>
++#include <chrono>
++namespace ReviewHook {
++	inline bool mut(const char* name) { const char* m = std::getenv("GA_REVIEW_MUT"); return m != nullptr && std::strstr(m, name) != nullptr; }
++	inline long num(const char* name) { const char* v = std::getenv(name); return v ? std::atol(v) : 0; }
++	inline bool poison() { return num("GA_REVIEW_POISON") != 0; }
++}
+ #include <chrono>
+ #include <cstdio>
+ #include <cstdlib>
+@@ -219,11 +229,14 @@
+ 		}
+ 	}
+ 
++	__global__ void reviewSpinKernel(long long cycles) { const long long start = clock64(); while (clock64() - start < cycles) { } }
++
+ 	template <typename T>
+ 	T* deviceAlloc(size_t count)
+ 	{
+ 		T* pointer = nullptr;
+ 		MCK(cudaMalloc(&pointer, std::max<size_t>(1, count) * sizeof(T)));
++		if (ReviewHook::poison()) { MCK(cudaMemset(pointer, 0xA5, std::max<size_t>(1, count) * sizeof(T))); MCK(cudaDeviceSynchronize()); }
+ 		return pointer;
+ 	}
+ 
+@@ -440,6 +453,7 @@
+ 						pending.pop_front();
+ 					}
+ 					MCK(cudaEventSynchronize(copyDone[p.chunk % 2]));
++					if (long d = ReviewHook::num("GA_REVIEW_MERGE_DELAY_MS")) std::this_thread::sleep_for(std::chrono::milliseconds(d));
+ 					const auto mergeStart = Clock::now();
+ 					const uint64_t* base = stage[p.chunk % 2];
+ 					parallelFor(hostThreads, buckets, [&](size_t b)
+@@ -508,7 +522,7 @@
+ 				MCK(cudaMemcpy(table, hostTable.data(), hostTable.size() * sizeof(PackEntry), cudaMemcpyHostToDevice));
+ 				const unsigned packGrid = static_cast<unsigned>(std::min<uint64_t>(65535, (std::max(keyWords, posWords) + kBlock - 1) / kBlock + 1));
+ 				// packedK/P[slot] were last read by the D2H of chunk c-2 (no-op for c < 2: the event was never recorded).
+-				MCK(cudaStreamWaitEvent(0, copyDone[slot], 0));
++				if (!ReviewHook::mut("noevent")) MCK(cudaStreamWaitEvent(0, copyDone[slot], 0));
+ 				if (keyWords > 0) packRunsKernel<<<packGrid, kBlock>>>(values.Current(), table, static_cast<unsigned>(buckets), keyWords, posWidth, keyWidth, packedK[slot]);
+ 				if (posWords > 0) packRunsKernel<<<packGrid, kBlock>>>(values.Current(), table + buckets, static_cast<unsigned>(buckets), posWords, 0, posWidth, packedP[slot]);
+ 				MCK(cudaGetLastError());
+@@ -519,10 +533,11 @@
+ 				step = Clock::now();
+ 				{
+ 					std::unique_lock<std::mutex> lock(mergeMutex);
+-					mergeChanged.wait(lock, [&]() { return mergedChunks + 1 >= c; });
++					if (!ReviewHook::mut("nomergewait")) mergeChanged.wait(lock, [&]() { return mergedChunks + 1 >= c; });
+ 				}
+ 				stallMs += msSince(step);
+-				MCK(cudaStreamWaitEvent(copyStream, packDone[slot], 0));
++				if (!ReviewHook::mut("nopackwait")) MCK(cudaStreamWaitEvent(copyStream, packDone[slot], 0));
++				if (long us = ReviewHook::num("GA_REVIEW_COPY_DELAY_US")) { reviewSpinKernel<<<1, 1, 0, copyStream>>>((long long)us * 1700); MCK(cudaGetLastError()); }
+ 				MCK(cudaMemcpyAsync(stage[slot], packedK[slot], keyWords * sizeof(uint64_t), cudaMemcpyDeviceToHost, copyStream));
+ 				MCK(cudaMemcpyAsync(stage[slot] + keyWords, packedP[slot], posWords * sizeof(uint64_t), cudaMemcpyDeviceToHost, copyStream));
+ 				MCK(cudaEventRecord(copyDone[slot], copyStream));

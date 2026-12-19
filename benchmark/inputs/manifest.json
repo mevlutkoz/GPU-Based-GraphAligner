@@ -1,0 +1,42 @@
+{
+  "chr22_graph": {
+    "file": "benchmark/inputs/hprc-chm13-chr22.gfa.gz",
+    "sha256": "ef595cd7e49335eca0ec08dd7612af0d0183dffd219948882e025ee6d100eb1e",
+    "nodes": 86650,
+    "reference_nodes": 24321,
+    "links": 127681,
+    "sequence_bases": 116589059
+  },
+  "read_selection": {
+    "sample": "HG00096",
+    "interval": "chr22:18000001-24000000",
+    "exclude_sam_flags": 2308,
+    "candidate_reads": 18101,
+    "reference_md5": "0068189b6b7c95e860cce0815662293f",
+    "ranking": "ascending sha256 of salt + read name",
+    "salt_hex": "484730303039362d6772617068616c69676e65722d62656e63686d61726b2d763100",
+    "samtools_version": "samtools 1.6"
+  },
+  "chr22_reads_384": {
+    "file": "benchmark/inputs/HG00096-chr22-384.fa.gz",
+    "sha256": "7f0bee5e46d217908381284e343a5ae9d5f8032d94008f2b6e157561258d55b8",
+    "reads": 384,
+    "bases": 3182374
+  },
+  "chr22_reads_1536": {
+    "file": "benchmark/inputs/HG00096-chr22-1536.fa.gz",
+    "sha256": "93236a8b6ae637fb9dc5d21b1b1938a7d93b86575696ef79f683ce7c4285a26f",
+    "reads": 1536,
+    "bases": 12060469
+  },
+  "full_graph": {
+    "file": "hprc-v2.0-mc-chm13.sv.gfa.gz",
+    "sha256": "550ee634e1ae70c8345e7fea35601b6a1b25a99d319ebab413d82ad6c533f092"
+  },
+  "pilot_reads": {
+    "file": "data/HG00096/HG00096.chr22-20000001-20100000.fa.gz",
+    "sha256": "5c811194e22dc1f7bf8e3e97605613b4ceb52ca7e3fd67c60e7e4a55a620b30c",
+    "reads": 339,
+    "bases": 3063371
+  }
+}

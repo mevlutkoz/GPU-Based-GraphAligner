@@ -1,0 +1,59 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz
+GBUILD gg_load_gfa ms=18185.5
+Build alignment graph
+GBUILD gb_breakpoints ms=162.4
+GBUILDFAST threads=8 bigraph_nodes=2700128 intermediates=2700136 normal_dinodes=121229790 ambiguous_dinodes=87366 count_ms=58.1 size_ms=520.7 fill_ms=200.9 total_ms=794.3
+GBUILD gb_add_nodes ms=797.6
+GBUILD gb_add_edges ms=348.6
+GBUILD fin_asserts_pre ms=68.9
+GBUILD fin_renumber_ambiguous ms=300.7
+GBUILD fin_dinode_mapping ms=10.9
+GBUILD fin_component_order ms=185.8
+GBUILD fin_find_chains ms=1737.3
+GBUILD fin_sparsen_components ms=258.0
+GBUILD fin_replace_edges ms=464.2
+GBUILD fin_asserts_post ms=2073.9
+GBUILD gb_finalize ms=5099.7
+GBUILD gg_build_from_gfa ms=6431.9
+GBUILD gg_get_graph_total ms=24682.0
+Build minimizer seeder from the graph
+GAINDEX mode=gpu verify=0 buckets=8
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=569 pipeline=full init_ms=194.350
+MINSTREAM nodes=2700128 positions=7670395074 invalid=8291210 slots=121317156 bytes=4921183064 build_ms=1962.4
+GPUMIN chunks=33 chunk_records=67108837 records=2195162877 h2d_ms=454.7 count_ms=1082.2 alloc_ms=976.7 plan_ms=99.9 gen_ms=1193.7 partition_ms=132.0 pack_ms=164.3 d2h_ms=658.0 merge_ms=1060.2 free_ms=51.2 total_ms=5873.3 h2d_bytes=4921183064 d2h_bytes=17286911712 device_used_peak_mib=6963
+MINGEN mode=gpu buckets=8 records=2195162877 stream_ms=1962.4 generate_ms=5874.2 total_ms=7836.6
+IDXB bucket=6 mode=gpu full=1 n=189426760 unique=27740178 prepare_ms=292.229 register_ms=151.405 group_ms=1359.177 bbhash_ms=8.578 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=1395.027
+GPUIDX bucket=6 n=189426760 unique=27740178 full=1 batches=1 capacity=440623626 wait_ms=0.000 plan_ms=515.750 hist_ms=0.000 h2d_ms=61.117 unpack_ms=12.194 sort_ms=59.593 rle_ms=3.366 mphf_ms=48.022 place_ms=62.592 pack_ms=8.336 d2h_ms=96.466 free_ms=34.936 gpu_total_ms=914.834 h2d_bytes=1491735744 d2h_bytes=1005370240 device_used_peak_mib=6625 final_hash_keys=0
+IDXB bucket=1 mode=gpu full=1 n=197006841 unique=32901305 prepare_ms=311.312 register_ms=275.365 group_ms=1936.301 bbhash_ms=12.076 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=1978.273
+GPUIDX bucket=1 n=197006841 unique=32901305 full=1 batches=1 capacity=438701236 wait_ms=811.745 plan_ms=14.727 hist_ms=0.000 h2d_ms=144.918 unpack_ms=13.171 sort_ms=62.250 rle_ms=3.571 mphf_ms=59.805 place_ms=71.335 pack_ms=8.818 d2h_ms=109.725 free_ms=33.887 gpu_total_ms=1348.861 h2d_bytes=1551428880 d2h_bytes=1078310880 device_used_peak_mib=7043 final_hash_keys=0
+IDXB bucket=2 mode=gpu full=1 n=261712537 unique=36885389 prepare_ms=409.801 register_ms=285.998 group_ms=2634.218 bbhash_ms=12.877 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=2690.761
+GPUIDX bucket=2 n=261712537 unique=36885389 full=1 batches=1 capacity=438788618 wait_ms=1264.453 plan_ms=122.613 hist_ms=0.000 h2d_ms=102.568 unpack_ms=15.866 sort_ms=82.218 rle_ms=4.613 mphf_ms=69.021 place_ms=84.534 pack_ms=11.379 d2h_ms=128.590 free_ms=34.963 gpu_total_ms=1937.442 h2d_bytes=2060986232 d2h_bytes=1377390808 device_used_peak_mib=8747 final_hash_keys=0
+IDXB bucket=3 mode=gpu full=1 n=288774909 unique=36183956 prepare_ms=447.613 register_ms=345.679 group_ms=3387.974 bbhash_ms=12.911 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=3450.418
+GPUIDX bucket=3 n=288774909 unique=36183956 full=1 batches=1 capacity=438788618 wait_ms=1853.756 plan_ms=171.461 hist_ms=0.000 h2d_ms=104.047 unpack_ms=17.473 sort_ms=90.732 rle_ms=5.027 mphf_ms=67.424 place_ms=86.392 pack_ms=12.383 d2h_ms=132.778 free_ms=36.027 gpu_total_ms=2593.794 h2d_bytes=2274102416 d2h_bytes=1487882440 device_used_peak_mib=9341 final_hash_keys=0
+IDXB bucket=0 mode=gpu full=1 n=352420231 unique=37966343 prepare_ms=520.650 register_ms=340.187 group_ms=4192.973 bbhash_ms=12.144 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=4267.421
+GPUIDX bucket=0 n=352420231 unique=37966343 full=1 batches=1 capacity=438963380 wait_ms=2494.803 plan_ms=165.755 hist_ms=0.000 h2d_ms=147.289 unpack_ms=21.331 sort_ms=110.742 rle_ms=5.976 mphf_ms=71.606 place_ms=96.078 pack_ms=14.797 d2h_ms=149.077 free_ms=36.057 gpu_total_ms=3331.035 h2d_bytes=2775309328 d2h_bytes=1765033856 device_used_peak_mib=10873 final_hash_keys=0
+IDXB bucket=4 mode=gpu full=1 n=287981481 unique=38565402 prepare_ms=444.277 register_ms=474.211 group_ms=4949.116 bbhash_ms=13.803 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=5010.981
+GPUIDX bucket=4 n=287981481 unique=38565402 full=1 batches=1 capacity=439312906 wait_ms=3248.304 plan_ms=199.322 hist_ms=0.000 h2d_ms=97.086 unpack_ms=17.396 sort_ms=90.587 rle_ms=5.055 mphf_ms=73.125 place_ms=89.818 pack_ms=12.478 d2h_ms=141.873 free_ms=37.082 gpu_total_ms=4029.678 h2d_bytes=2267854176 d2h_bytes=1504135952 device_used_peak_mib=9411 final_hash_keys=8
+IDXB bucket=7 mode=gpu full=1 n=355240980 unique=41384953 prepare_ms=521.599 register_ms=542.988 group_ms=5850.531 bbhash_ms=14.477 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=5922.372
+GPUIDX bucket=7 n=355240980 unique=41384953 full=1 batches=1 capacity=439837194 wait_ms=3932.853 plan_ms=190.692 hist_ms=0.000 h2d_ms=114.572 unpack_ms=21.411 sort_ms=111.703 rle_ms=6.068 mphf_ms=79.669 place_ms=101.892 pack_ms=15.083 d2h_ms=157.231 free_ms=35.023 gpu_total_ms=4784.811 h2d_bytes=2797522728 d2h_bytes=1804699872 device_used_peak_mib=11073 final_hash_keys=0
+IDXB bucket=5 mode=gpu full=1 n=262599138 unique=36744820 prepare_ms=410.766 register_ms=524.143 group_ms=6421.085 bbhash_ms=9.725 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=6467.254
+GPUIDX bucket=5 n=262599138 unique=36744820 full=1 batches=1 capacity=440011956 wait_ms=4705.815 plan_ms=204.329 hist_ms=0.000 h2d_ms=126.572 unpack_ms=15.819 sort_ms=82.487 rle_ms=4.603 mphf_ms=68.699 place_ms=84.324 pack_ms=11.395 d2h_ms=130.058 free_ms=34.961 gpu_total_ms=5485.320 h2d_bytes=2067968216 d2h_bytes=1379913040 device_used_peak_mib=8727 final_hash_keys=0
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-timing-g4/g4-cpu/full-339-p-physical-t08-r02/alignment.gaf
+Align
+Alignment finished
+Input reads: 339 (3063371bp)
+Seeds found: 25499500
+Seeds extended: 1695
+Reads with a seed: 339 (3063371bp)
+Reads with an alignment: 339 (3009750bp)
+Alignments: 2647 (3039852bp) (3118 additional alignments discarded)
+End-to-end alignments: 30 (200696bp)

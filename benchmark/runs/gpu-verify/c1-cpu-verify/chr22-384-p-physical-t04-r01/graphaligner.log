@@ -1,0 +1,31 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz
+Build alignment graph
+Build minimizer seeder from the graph
+GAINDEX mode=cpu verify=1 buckets=4
+IDXVERIFY bucket=2 n=13737160 unique=3868685 full=0 result=OK locator_bytes=0 startpos=3868686 kmercheck=3868685 positions=13737160
+IDXB bucket=2 mode=cpu full=0 n=13737160 unique=3868685 prepare_ms=0.000 register_ms=0.000 group_ms=1187.092 bbhash_ms=164.521 lookup_ms=313.226 scatter_ms=330.563 verify_ms=4442.107 total_ms=6453.514
+IDXVERIFY bucket=1 n=14599405 unique=3896462 full=0 result=OK locator_bytes=0 startpos=3896463 kmercheck=3896462 positions=14599405
+IDXB bucket=1 mode=cpu full=0 n=14599405 unique=3896462 prepare_ms=0.000 register_ms=0.000 group_ms=1249.645 bbhash_ms=165.400 lookup_ms=352.031 scatter_ms=312.685 verify_ms=4621.881 total_ms=6717.733
+IDXVERIFY bucket=0 n=19052761 unique=4335156 full=0 result=OK locator_bytes=0 startpos=4335157 kmercheck=4335156 positions=19052761
+IDXB bucket=0 mode=cpu full=0 n=19052761 unique=4335156 prepare_ms=0.000 register_ms=0.000 group_ms=1665.246 bbhash_ms=191.787 lookup_ms=449.467 scatter_ms=450.156 verify_ms=5657.779 total_ms=8433.419
+IDXVERIFY bucket=3 n=19002275 unique=4431621 full=0 result=OK locator_bytes=0 startpos=4431622 kmercheck=4431621 positions=19002275
+IDXB bucket=3 mode=cpu full=0 n=19002275 unique=4431621 prepare_ms=0.000 register_ms=0.000 group_ms=1665.047 bbhash_ms=199.204 lookup_ms=478.340 scatter_ms=456.975 verify_ms=5691.745 total_ms=8510.549
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/c1-cpu-verify/chr22-384-p-physical-t04-r01/alignment.gaf
+Align
+Alignment finished
+Input reads: 384 (3182374bp)
+Seeds found: 15413041
+Seeds extended: 1920
+Reads with a seed: 384 (3182374bp)
+Reads with an alignment: 384 (3094456bp)
+Alignments: 2902 (4431275bp) (1643 additional alignments discarded)
+End-to-end alignments: 77 (497902bp)

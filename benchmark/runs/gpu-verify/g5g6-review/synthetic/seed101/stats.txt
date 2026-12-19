@@ -1,0 +1,1 @@
+seed=101 nodes=1500 edges=5697 ambiguous_nodes=1097 total_bp=462711 numeric=False

@@ -1,0 +1,12 @@
+scan_exclusive mode=full rc=134 ok_lines=4 fail_lines=0 check_abort=[] last=[timeout: izlenen komut çekirdeği dökümledi] s=1
+no_error_check mode=full rc=0 ok_lines=66 fail_lines=0 check_abort=[] last=[PASSED: 0 failure(s)] s=55
+cas_nocheck mode=full rc=0 ok_lines=68 fail_lines=0 check_abort=[] last=[PASSED: 0 failure(s)] s=56
+no_rank_guard mode=full rc=0 ok_lines=70 fail_lines=0 check_abort=[] last=[PASSED: 0 failure(s)] s=46
+no_scatter_range mode=full rc=0 ok_lines=70 fail_lines=0 check_abort=[] last=[PASSED: 0 failure(s)] s=38
+corrupt_dup mode=--quick rc=134 ok_lines=4 fail_lines=0 check_abort=[mphf/placement check failed: error=8 total=999 n=1000] last=[timeout: izlenen komut çekirdeği dökümledi] s=1
+corrupt_dup+cas_nocheck mode=--quick rc=134 ok_lines=4 fail_lines=0 check_abort=[mphf/placement check failed: error=0 total=999 n=1000] last=[timeout: izlenen komut çekirdeği dökümledi] s=0
+corrupt_dup+cas_nocheck+no_error_check mode=--quick rc=1 ok_lines=26 fail_lines=21 check_abort=[] last=[FAILED: 19 failure(s)] s=2
+corrupt_rank mode=--quick rc=134 ok_lines=0 fail_lines=0 check_abort=[mphf/placement check failed: error=5 total=0 n=1] last=[timeout: izlenen komut çekirdeği dökümledi] s=0
+corrupt_rank+no_rank_guard mode=--quick rc=134 ok_lines=0 fail_lines=0 check_abort=[mphf/placement check failed: error=4 total=0 n=1] last=[timeout: izlenen komut çekirdeği dökümledi] s=0
+corrupt_rank+no_rank_guard+no_scatter_range mode=--quick rc=134 ok_lines=0 fail_lines=0 check_abort=[mphf/placement check failed: error=0 total=0 n=1] last=[timeout: izlenen komut çekirdeği dökümledi] s=0
+corrupt_rank+no_rank_guard+no_scatter_range+no_error_check mode=--quick rc=134 ok_lines=5 fail_lines=4 check_abort=[] last=[timeout: izlenen komut çekirdeği dökümledi] s=1

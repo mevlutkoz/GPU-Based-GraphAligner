@@ -1,0 +1,57 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from benchmark/inputs/hprc-chm13-chr22.gfa.gz
+Build alignment graph
+Build minimizer seeder from the graph
+GAINDEX mode=cpu verify=0 buckets=4
+MINSTREAM nodes=173300 positions=233351418 invalid=173300 slots=3741754 bytes=149968974 build_ms=85.4
+MINSTREAMCHECK positions=233178118 sequence_mismatch=0 mapping_mismatch=0 separator_mismatch=0 check_ms=731.8 result=OK
+MINGEN mode=cpu buckets=4 records=66391601 stream_ms=85.4 generate_ms=1637.2 total_ms=2454.5
+MINVERIFY bucket=2 upstream=13737160 candidate=13737160 first_difference=0 verify_ms=1832.2 result=OK
+MINVERIFY bucket=1 upstream=14599405 candidate=14599405 first_difference=0 verify_ms=1943.8 result=OK
+MINVERIFY bucket=0 upstream=19052761 candidate=19052761 first_difference=0 verify_ms=2573.1 result=OK
+MINVERIFY bucket=3 upstream=19002275 candidate=19002275 first_difference=0 verify_ms=2589.0 result=OK
+IDXB bucket=2 mode=cpu full=0 n=13737160 unique=3868685 prepare_ms=0.000 register_ms=0.000 group_ms=1164.564 bbhash_ms=182.372 lookup_ms=388.523 scatter_ms=414.185 verify_ms=0.000 total_ms=2165.182
+IDXB bucket=1 mode=cpu full=0 n=14599405 unique=3896462 prepare_ms=0.000 register_ms=0.000 group_ms=1234.526 bbhash_ms=179.253 lookup_ms=406.701 scatter_ms=485.733 verify_ms=0.000 total_ms=2320.426
+IDXB bucket=0 mode=cpu full=0 n=19052761 unique=4335156 prepare_ms=0.000 register_ms=0.000 group_ms=1729.617 bbhash_ms=196.014 lookup_ms=421.107 scatter_ms=425.556 verify_ms=0.000 total_ms=2791.057
+IDXB bucket=3 mode=cpu full=0 n=19002275 unique=4431621 prepare_ms=0.000 register_ms=0.000 group_ms=1755.527 bbhash_ms=209.249 lookup_ms=431.899 scatter_ms=423.461 verify_ms=0.000 total_ms=2838.458
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to benchmark/runs/gpu-dev/g3-m2/cpu-verify-t4.gaf
+Align
+Alignment finished
+Input reads: 384 (3182374bp)
+Seeds found: 15413041
+Seeds extended: 1920
+Reads with a seed: 384 (3182374bp)
+Reads with an alignment: 384 (3094456bp)
+Alignments: 2902 (4431275bp) (1643 additional alignments discarded)
+End-to-end alignments: 77 (497902bp)
+	Command being timed: "benchmark/runs/gpu-build-g3/GraphAligner.gpu -g benchmark/inputs/hprc-chm13-chr22.gfa.gz -f benchmark/inputs/HG00096-chr22-384.fa.gz -a benchmark/runs/gpu-dev/g3-m2/cpu-verify-t4.gaf -x vg -t 4"
+	User time (seconds): 104.08
+	System time (seconds): 3.68
+	Percent of CPU this job got: 353%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2206796
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3101356
+	Voluntary context switches: 2423
+	Involuntary context switches: 3605
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,4 @@
+GFALOADFAST file=/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz gzip=1 threads=20 encoders=18 bytes=4027036900 chunks=61 s_lines=1350064 l_lines=1987038 nodes=1350064 edges=3974076 inflate_ms=2694.8 parse_ms=1615.3 queue_wait_ms=1907.8 encode_tail_ms=0.0 move_ms=22.6 finish_ms=451.8 total_ms=3998.1
+ONE graph nodes=1350064 edges=3974076 bp=3833847473 digest=94e9093603120bca
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.95
+	Maximum resident set size (kbytes): 2278548

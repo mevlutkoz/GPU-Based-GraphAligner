@@ -1,0 +1,30 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/s4-w05-gpu/w05.gfa
+Build alignment graph
+Build minimizer seeder from the graph
+GAINDEX mode=gpu verify=1 buckets=2
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=386 pipeline=full init_ms=296.788
+IDXVERIFY bucket=0 n=939 unique=758 full=1 result=OK locator_bytes=1556 startpos=759 kmercheck=758 positions=939
+IDXB bucket=0 mode=gpu full=1 n=939 unique=758 prepare_ms=0.000 register_ms=2.574 group_ms=7.125 bbhash_ms=0.009 lookup_ms=0.000 scatter_ms=0.000 verify_ms=3.555 total_ms=10.708
+GPUIDX bucket=0 n=939 unique=758 full=1 batches=1 capacity=452381876 wait_ms=0.000 plan_ms=1.268 hist_ms=0.000 h2d_ms=0.023 unpack_ms=0.029 sort_ms=0.030 rle_ms=0.056 mphf_ms=0.749 place_ms=0.094 pack_ms=0.026 d2h_ms=0.028 free_ms=2.232 gpu_total_ms=4.541 h2d_bytes=5056 d2h_bytes=6704 device_used_peak_mib=566 final_hash_keys=0
+IDXVERIFY bucket=1 n=913 unique=737 full=1 result=OK locator_bytes=1556 startpos=738 kmercheck=737 positions=913
+IDXB bucket=1 mode=gpu full=1 n=913 unique=737 prepare_ms=0.001 register_ms=2.565 group_ms=6.250 bbhash_ms=0.007 lookup_ms=0.000 scatter_ms=0.000 verify_ms=2.979 total_ms=9.248
+GPUIDX bucket=1 n=913 unique=737 full=1 batches=1 capacity=452294495 wait_ms=0.000 plan_ms=0.432 hist_ms=0.000 h2d_ms=0.107 unpack_ms=0.018 sort_ms=0.019 rle_ms=0.023 mphf_ms=0.626 place_ms=0.060 pack_ms=0.013 d2h_ms=0.042 free_ms=2.312 gpu_total_ms=3.668 h2d_bytes=4912 d2h_bytes=6560 device_used_peak_mib=566 final_hash_keys=0
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/s4-w05-gpu/alignment.gaf
+Align
+Alignment finished
+Input reads: 4 (6528bp)
+Seeds found: 2003
+Seeds extended: 4
+Reads with a seed: 4 (6528bp)
+Reads with an alignment: 4 (6528bp)
+Alignments: 4 (6528bp)
+End-to-end alignments: 4 (6528bp)

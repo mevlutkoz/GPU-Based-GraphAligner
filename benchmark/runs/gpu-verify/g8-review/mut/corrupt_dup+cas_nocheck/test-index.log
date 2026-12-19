@@ -1,0 +1,7 @@
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=1728 pipeline=full cache=1 init_ms=86.378
+single record [full]               n=1         u=1         full=1 batches=1 final_hash=0 hits=0 misses=29 OK
+single record [group]              n=1         u=1         full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+two records same key [full]        n=2         u=1         full=1 batches=1 final_hash=0 hits=20 misses=9 OK
+two records same key [group]       n=2         u=1         full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+GPUIDX mphf/placement check failed: error=0 total=999 n=1000 (1 rank, 2 final rank, 4 index range, 8 duplicate, 16 zero count)
+timeout: izlenen komut çekirdeği dökümledi

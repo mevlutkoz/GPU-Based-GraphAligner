@@ -1,0 +1,3 @@
+g1_no_cr_space: 
+g2_drop_last_line_no_nl: 
+g3_dup_first_wins: GFALOADVERIFY result=FAIL nodes=2 edges=2 bp=10 first=node 0

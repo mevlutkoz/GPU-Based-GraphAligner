@@ -1,0 +1,12 @@
+uniform                            k=15 w=20 buckets= 20 positions=    606195 records=   123872 chunks=   1 retries=0 busy_ms=0.52 result=FAIL
+uniform multi-chunk                k=15 w=20 buckets= 20 positions=    606195 records=   123872 chunks= 136 retries=0 busy_ms=4.72 result=FAIL
+low entropy (ties)                 k=15 w=20 buckets= 20 positions=    227689 records=    77815 chunks=   1 retries=0 busy_ms=0.49 result=FAIL
+low entropy multi-chunk            k=15 w=20 buckets=  7 positions=    227689 records=    77815 chunks=  42 retries=0 busy_ms=1.43 result=FAIL
+ambiguous N/R                      k=15 w=20 buckets= 20 positions=    396732 records=    43192 chunks=   1 retries=0 busy_ms=0.42 result=FAIL
+short nodes (< W, = W)             k=15 w=20 buckets= 20 positions=     41544 records=     1089 chunks=   1 retries=0 busy_ms=0.16 result=OK
+long node                          k=15 w=20 buckets= 20 positions=    208001 records=    63093 chunks=  14 retries=0 busy_ms=0.75 result=FAIL
+one bucket                         k=15 w=20 buckets=  1 positions=    606195 records=   123872 chunks=   1 retries=0 busy_ms=0.36 result=FAIL
+256 buckets                        k=15 w=20 buckets=256 positions=    396732 records=    43192 chunks=   1 retries=0 busy_ms=0.51 result=FAIL
+k=16 w=32                          k=16 w=32 buckets= 20 positions=    396732 records=    12629 chunks=   1 retries=0 busy_ms=0.36 result=FAIL
+GPUMIN bucket 0: counting pass 48008 records, emit pass 48045
+timeout: izlenen komut çekirdeği dökümledi

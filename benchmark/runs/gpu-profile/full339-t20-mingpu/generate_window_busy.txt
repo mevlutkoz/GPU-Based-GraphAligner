@@ -1,0 +1,1 @@
+gpu_minimizer_generate window 5.789 s; GPU busy (kernel+memcpy+memset union) 3.683 s; kernels 2.578 s; memcpy 1.105 s

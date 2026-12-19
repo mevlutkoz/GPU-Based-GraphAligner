@@ -1,0 +1,4 @@
+S  a   ACGTACGTAC  extra
+S		b 	 GGGTTTAAACCC	
+L a + b - 3M
+L	b	+	a	+	0M   

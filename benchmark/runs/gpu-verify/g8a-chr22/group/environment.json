@@ -1,0 +1,481 @@
+{
+  "binary": "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/runs/gpu-build-g8a/GraphAligner.gpu",
+  "binary_sha256": "74ae3e2829792e49c0b99a5bb4a081d87afe32500cabf51e33290f7f356e2fda",
+  "version": "GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300\nVersion Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300",
+  "source_commit": "3c048f29519e9818640332dc5d93b721b4e8547b",
+  "submodules": [
+    " 618b39f1849023677f70b3928075bddb642a8406 BBHash (v1.0.0-23-g618b39f)",
+    " 237307abfad5e435e7c881ea356a1d08434d0055 MEMfinder (237307a)",
+    " 3b2d7c06ffed815ae541d2b9184a0cf827398710 MEMfinder/PartSortBWT (heads/master)",
+    " bca1eb2699eaf251e049f90ad3209044b7919ae7 MEMfinder/libsais (v2.3.0-7-gbca1eb2)",
+    " 8f65a8734d77c3cc00d74c0532efca872931d3ce concurrentqueue (v1.0.0-beta-27-g8f65a87)",
+    " 18ccb45aa15f3fa26e428709a0fc064b6307adf4 cxxopts (remotes/origin/multitoken)",
+    " 7684faf186806e2c88554a78188c18185b21f127 parallel-hashmap (1.33)",
+    " 93cfe0a8cead9cdebe06ecff602baca5bd043abe zstr (v1.0.5)"
+  ],
+  "kernel": "6.8.0-149-generic",
+  "architecture": "x86_64",
+  "cpu_topology": "CPU CORE SOCKET    MAXMHZ\n  0    0      0 4800,0000\n  1    0      0 4800,0000\n  2    1      0 4800,0000\n  3    1      0 4800,0000\n  4    2      0 4800,0000\n  5    2      0 4800,0000\n  6    3      0 4800,0000\n  7    3      0 4800,0000\n  8    4      0 4900,0000\n  9    4      0 4900,0000\n 10    5      0 4900,0000\n 11    5      0 4900,0000\n 12    6      0 4800,0000\n 13    6      0 4800,0000\n 14    7      0 4800,0000\n 15    7      0 4800,0000\n 16    8      0 3600,0000\n 17    9      0 3600,0000\n 18   10      0 3600,0000\n 19   11      0 3600,0000\n",
+  "cpu_model": "12th Gen Intel(R) Core(TM) i7-12700F",
+  "cpu_governors": [
+    "performance"
+  ],
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "build_packages": [
+    {
+      "name": "_libgcc_mutex",
+      "version": "0.1",
+      "build": "conda_forge",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/_libgcc_mutex-0.1-conda_forge.tar.bz2"
+    },
+    {
+      "name": "_openmp_mutex",
+      "version": "4.5",
+      "build": "2_gnu",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-2_gnu.tar.bz2"
+    },
+    {
+      "name": "_sysroot_linux-64_curr_repodata_hack",
+      "version": "3",
+      "build": "h69a702a_16",
+      "url": "https://conda.anaconda.org/conda-forge/noarch/_sysroot_linux-64_curr_repodata_hack-3-h69a702a_16.conda"
+    },
+    {
+      "name": "abseil-cpp",
+      "version": "20220623.0",
+      "build": "h8cdb687_6",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/abseil-cpp-20220623.0-h8cdb687_6.conda"
+    },
+    {
+      "name": "bamtools",
+      "version": "2.5.2",
+      "build": "hdcf5f25_5",
+      "url": "https://conda.anaconda.org/bioconda/linux-64/bamtools-2.5.2-hdcf5f25_5.tar.bz2"
+    },
+    {
+      "name": "binutils_impl_linux-64",
+      "version": "2.40",
+      "build": "ha1999f0_7",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/binutils_impl_linux-64-2.40-ha1999f0_7.conda"
+    },
+    {
+      "name": "binutils_linux-64",
+      "version": "2.40",
+      "build": "hb3c18ed_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/binutils_linux-64-2.40-hb3c18ed_0.conda"
+    },
+    {
+      "name": "bzip2",
+      "version": "1.0.8",
+      "build": "h4bc722e_7",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/bzip2-1.0.8-h4bc722e_7.conda"
+    },
+    {
+      "name": "ca-certificates",
+      "version": "2024.7.4",
+      "build": "hbcca054_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/ca-certificates-2024.7.4-hbcca054_0.conda"
+    },
+    {
+      "name": "gcc_impl_linux-64",
+      "version": "14.1.0",
+      "build": "h3c94d91_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/gcc_impl_linux-64-14.1.0-h3c94d91_0.conda"
+    },
+    {
+      "name": "gcc_linux-64",
+      "version": "14.1.0",
+      "build": "h3f71edc_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/gcc_linux-64-14.1.0-h3f71edc_0.conda"
+    },
+    {
+      "name": "gxx_impl_linux-64",
+      "version": "14.1.0",
+      "build": "h8d00ecb_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/gxx_impl_linux-64-14.1.0-h8d00ecb_0.conda"
+    },
+    {
+      "name": "gxx_linux-64",
+      "version": "14.1.0",
+      "build": "hc55ae77_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/gxx_linux-64-14.1.0-hc55ae77_0.conda"
+    },
+    {
+      "name": "jemalloc",
+      "version": "5.3.0",
+      "build": "hcb278e6_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/jemalloc-5.3.0-hcb278e6_0.conda"
+    },
+    {
+      "name": "kernel-headers_linux-64",
+      "version": "3.10.0",
+      "build": "h4a8ded7_16",
+      "url": "https://conda.anaconda.org/conda-forge/noarch/kernel-headers_linux-64-3.10.0-h4a8ded7_16.conda"
+    },
+    {
+      "name": "ld_impl_linux-64",
+      "version": "2.40",
+      "build": "hf3520f5_7",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/ld_impl_linux-64-2.40-hf3520f5_7.conda"
+    },
+    {
+      "name": "libabseil",
+      "version": "20220623.0",
+      "build": "cxx17_h05df665_6",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libabseil-20220623.0-cxx17_h05df665_6.conda"
+    },
+    {
+      "name": "libexpat",
+      "version": "2.6.2",
+      "build": "h59595ed_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.6.2-h59595ed_0.conda"
+    },
+    {
+      "name": "libffi",
+      "version": "3.4.2",
+      "build": "h7f98852_5",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libffi-3.4.2-h7f98852_5.tar.bz2"
+    },
+    {
+      "name": "libgcc-devel_linux-64",
+      "version": "14.1.0",
+      "build": "h5d3d1c9_100",
+      "url": "https://conda.anaconda.org/conda-forge/noarch/libgcc-devel_linux-64-14.1.0-h5d3d1c9_100.conda"
+    },
+    {
+      "name": "libgcc-ng",
+      "version": "14.1.0",
+      "build": "h77fa898_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libgcc-ng-14.1.0-h77fa898_0.conda"
+    },
+    {
+      "name": "libgomp",
+      "version": "14.1.0",
+      "build": "h77fa898_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libgomp-14.1.0-h77fa898_0.conda"
+    },
+    {
+      "name": "libjemalloc",
+      "version": "5.3.0",
+      "build": "hcb278e6_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libjemalloc-5.3.0-hcb278e6_0.conda"
+    },
+    {
+      "name": "libnsl",
+      "version": "2.0.1",
+      "build": "hd590300_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libnsl-2.0.1-hd590300_0.conda"
+    },
+    {
+      "name": "libprotobuf",
+      "version": "3.21.12",
+      "build": "hfc55251_2",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libprotobuf-3.21.12-hfc55251_2.conda"
+    },
+    {
+      "name": "libprotobuf-static",
+      "version": "3.21.12",
+      "build": "hfc55251_2",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libprotobuf-static-3.21.12-hfc55251_2.conda"
+    },
+    {
+      "name": "libsanitizer",
+      "version": "14.1.0",
+      "build": "hcba0ae0_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libsanitizer-14.1.0-hcba0ae0_0.conda"
+    },
+    {
+      "name": "libsqlite",
+      "version": "3.46.0",
+      "build": "hde9e2c9_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libsqlite-3.46.0-hde9e2c9_0.conda"
+    },
+    {
+      "name": "libstdcxx-devel_linux-64",
+      "version": "14.1.0",
+      "build": "h5d3d1c9_100",
+      "url": "https://conda.anaconda.org/conda-forge/noarch/libstdcxx-devel_linux-64-14.1.0-h5d3d1c9_100.conda"
+    },
+    {
+      "name": "libstdcxx-ng",
+      "version": "14.1.0",
+      "build": "hc0a3c3a_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libstdcxx-ng-14.1.0-hc0a3c3a_0.conda"
+    },
+    {
+      "name": "libuuid",
+      "version": "2.38.1",
+      "build": "h0b41bf4_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libuuid-2.38.1-h0b41bf4_0.conda"
+    },
+    {
+      "name": "libxcrypt",
+      "version": "4.4.36",
+      "build": "hd590300_1",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libxcrypt-4.4.36-hd590300_1.conda"
+    },
+    {
+      "name": "libzlib",
+      "version": "1.3.1",
+      "build": "h4ab18f5_1",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/libzlib-1.3.1-h4ab18f5_1.conda"
+    },
+    {
+      "name": "make",
+      "version": "4.4.1",
+      "build": "hb9d3cd8_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/make-4.4.1-hb9d3cd8_0.conda"
+    },
+    {
+      "name": "ncurses",
+      "version": "6.5",
+      "build": "he02047a_1",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/ncurses-6.5-he02047a_1.conda"
+    },
+    {
+      "name": "openssl",
+      "version": "3.3.1",
+      "build": "hb9d3cd8_3",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/openssl-3.3.1-hb9d3cd8_3.conda"
+    },
+    {
+      "name": "pip",
+      "version": "24.2",
+      "build": "pyhd8ed1ab_0",
+      "url": "https://conda.anaconda.org/conda-forge/noarch/pip-24.2-pyhd8ed1ab_0.conda"
+    },
+    {
+      "name": "pkg-config",
+      "version": "0.29.2",
+      "build": "h4bc722e_1009",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/pkg-config-0.29.2-h4bc722e_1009.conda"
+    },
+    {
+      "name": "protobuf",
+      "version": "4.21.12",
+      "build": "py311hcafe171_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/protobuf-4.21.12-py311hcafe171_0.conda"
+    },
+    {
+      "name": "python",
+      "version": "3.11.9",
+      "build": "hb806964_0_cpython",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/python-3.11.9-hb806964_0_cpython.conda"
+    },
+    {
+      "name": "python_abi",
+      "version": "3.11",
+      "build": "5_cp311",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/python_abi-3.11-5_cp311.conda"
+    },
+    {
+      "name": "readline",
+      "version": "8.2",
+      "build": "h8228510_1",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/readline-8.2-h8228510_1.conda"
+    },
+    {
+      "name": "sdsl-lite",
+      "version": "2.1.1",
+      "build": "h00ab1b0_1002",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/sdsl-lite-2.1.1-h00ab1b0_1002.conda"
+    },
+    {
+      "name": "setuptools",
+      "version": "72.2.0",
+      "build": "pyhd8ed1ab_0",
+      "url": "https://conda.anaconda.org/conda-forge/noarch/setuptools-72.2.0-pyhd8ed1ab_0.conda"
+    },
+    {
+      "name": "sparsehash",
+      "version": "2.0.4",
+      "build": "hcb278e6_1",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/sparsehash-2.0.4-hcb278e6_1.conda"
+    },
+    {
+      "name": "sysroot_linux-64",
+      "version": "2.17",
+      "build": "h4a8ded7_16",
+      "url": "https://conda.anaconda.org/conda-forge/noarch/sysroot_linux-64-2.17-h4a8ded7_16.conda"
+    },
+    {
+      "name": "tk",
+      "version": "8.6.13",
+      "build": "noxft_h4845f30_101",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/tk-8.6.13-noxft_h4845f30_101.conda"
+    },
+    {
+      "name": "tzdata",
+      "version": "2024a",
+      "build": "h8827d51_1",
+      "url": "https://conda.anaconda.org/conda-forge/noarch/tzdata-2024a-h8827d51_1.conda"
+    },
+    {
+      "name": "wheel",
+      "version": "0.44.0",
+      "build": "pyhd8ed1ab_0",
+      "url": "https://conda.anaconda.org/conda-forge/noarch/wheel-0.44.0-pyhd8ed1ab_0.conda"
+    },
+    {
+      "name": "xz",
+      "version": "5.2.6",
+      "build": "h166bdaf_0",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/xz-5.2.6-h166bdaf_0.tar.bz2"
+    },
+    {
+      "name": "zlib",
+      "version": "1.3.1",
+      "build": "h4ab18f5_1",
+      "url": "https://conda.anaconda.org/conda-forge/linux-64/zlib-1.3.1-h4ab18f5_1.conda"
+    }
+  ],
+  "matrix": {
+    "chr22-1536": {
+      "graph": "chr22_graph",
+      "reads": "chr22_reads_1536",
+      "repetitions": 1,
+      "configurations": [
+        [
+          "all",
+          20,
+          "0-19"
+        ]
+      ]
+    }
+  },
+  "inputs": {
+    "chr22_graph": {
+      "file": "benchmark/inputs/hprc-chm13-chr22.gfa.gz",
+      "sha256": "ef595cd7e49335eca0ec08dd7612af0d0183dffd219948882e025ee6d100eb1e",
+      "nodes": 86650,
+      "reference_nodes": 24321,
+      "links": 127681,
+      "sequence_bases": 116589059
+    },
+    "read_selection": {
+      "sample": "HG00096",
+      "interval": "chr22:18000001-24000000",
+      "exclude_sam_flags": 2308,
+      "candidate_reads": 18101,
+      "reference_md5": "0068189b6b7c95e860cce0815662293f",
+      "ranking": "ascending sha256 of salt + read name",
+      "salt_hex": "484730303039362d6772617068616c69676e65722d62656e63686d61726b2d763100",
+      "samtools_version": "samtools 1.6"
+    },
+    "chr22_reads_384": {
+      "file": "benchmark/inputs/HG00096-chr22-384.fa.gz",
+      "sha256": "7f0bee5e46d217908381284e343a5ae9d5f8032d94008f2b6e157561258d55b8",
+      "reads": 384,
+      "bases": 3182374
+    },
+    "chr22_reads_1536": {
+      "file": "benchmark/inputs/HG00096-chr22-1536.fa.gz",
+      "sha256": "93236a8b6ae637fb9dc5d21b1b1938a7d93b86575696ef79f683ce7c4285a26f",
+      "reads": 1536,
+      "bases": 12060469
+    },
+    "full_graph": {
+      "file": "hprc-v2.0-mc-chm13.sv.gfa.gz",
+      "sha256": "550ee634e1ae70c8345e7fea35601b6a1b25a99d319ebab413d82ad6c533f092"
+    },
+    "pilot_reads": {
+      "file": "data/HG00096/HG00096.chr22-20000001-20100000.fa.gz",
+      "sha256": "5c811194e22dc1f7bf8e3e97605613b4ceb52ca7e3fd67c60e7e4a55a620b30c",
+      "reads": 339,
+      "bases": 3063371
+    }
+  },
+  "sampling_s": 0.1,
+  "ga_environment": {
+    "GA_GFALOAD_MODE": "fast",
+    "GA_GFALOAD_VERIFY": "1",
+    "GA_GPUIDX_CACHE": "1",
+    "GA_GPUMIN_PIPELINE": "overlap",
+    "GA_GPU_PIPELINE": "group",
+    "GA_GRAPHBUILD_MODE": "cpu",
+    "GA_GRAPHBUILD_VERIFY": "1",
+    "GA_INDEXEXTRA_MODE": "fast",
+    "GA_INDEXEXTRA_VERIFY": "1",
+    "GA_INDEX_MODE": "gpu",
+    "GA_INDEX_VERIFY": "1",
+    "GA_MINIMIZER_MODE": "gpu",
+    "GA_MINIMIZER_VERIFY": "1"
+  },
+  "build_buildinfo": [
+    "date 2026-12-18T23:33:09+03:00",
+    "upstream_commit 3c048f29519e9818640332dc5d93b721b4e8547b",
+    "upstream_status_lines 0",
+    "cxx x86_64-conda-linux-gnu-c++ (conda-forge gcc 14.1.0-0) 14.1.0",
+    "nvcc Build cuda_12.9.r12.9/compiler.36037853_0",
+    "nvcc_flags -O3 -std=c++17 -arch=sm_86 -lineinfo -ccbin /home/ubuntu/Masa\u00fcst\u00fc/moolut/.graphaligner-cuda-env/bin/x86_64-conda-linux-gnu-g++",
+    "cxx_flags CPPFLAGS=-Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include",
+    "no_jemalloc 0",
+    "make_extra ",
+    "host 6.8.0-149-generic",
+    "driver 595.112.07"
+  ],
+  "build_sha256sums": [
+    "74ae3e2829792e49c0b99a5bb4a081d87afe32500cabf51e33290f7f356e2fda  GraphAligner.gpu",
+    "1f4d703632861dcd968ad2fc0ef5adcbe3b01596387569062c7580d7741a83e7  source/Aligner.cpp",
+    "841e5b3de33391a10fc8c8ac5f2748e1be0e84b8fb50b6039c935228495b821a  source/AlignmentGraph.cpp",
+    "0e76ddca0917602c135c73ca630bd15f9fb4a816f5251bdaf7da16bf435b0ba3  source/AlignmentGraph.h",
+    "0d41755cec2ba12463f3d0f6e487e65e79d5925d7f60a7fa86ae539dd8691ba5  source/BigraphToDigraph.cpp",
+    "d7c26cf15079384e203f701e9080ca62e097aa81b4890b9daab90040e463436d  source/DNAString.h",
+    "9645bdd88b2bdc98cf880ab0840fad72c522285c24f97289dea0781a6fcd6daf  source/GaGfaLoad.h",
+    "1a5c499b1222f20be8c7d67327afeb91bc9abf698758d1adc5b42002d8fb4060  source/GaGraphBuild.h",
+    "80b8b58ea543cc34983f7f460ff6a61dd6addc79d6b02c0610a8be57628dc55a  source/GaIndexAlt.h",
+    "02f869cf54dccb6939c495785e2534ae34f3660de207ed499ab645408597357f  source/GaIndexExtra.h",
+    "a8bc6e81679274ac19b35e95687b7b240ed2d53f3f11e83f8d1021f7121f59ef  source/GaMinimizer.h",
+    "f0c7ef5203cf12b77e38dcee812fa0bba21b14b5b9cd11aa6fcef42628b954a6  source/GaNvtx.h",
+    "173b0af4f8780d9580602f42f0b552f0ac7c79c4a06817cad7ad540bae561844  source/GaTiming.h",
+    "50f35b651870f4c1e82d9acdf13cb27812791d6462270fa3720334cb932148a8  source/GpuIndex.cu",
+    "07686a0627a3c979287e3edf09f4a46451c1871f135cb0108819da4e9fb834c8  source/GpuIndex.h",
+    "6481546d88c02442f9c9a279247cbf0baf5e588b7346251dfce28c04f3d913ee  source/GpuMinimizer.cu",
+    "d0d7edcbd00ee7d7494f8f097565c42e5cc74d5e9d82e9384ad911907066e3a2  source/GpuMinimizer.h",
+    "3ffe95c8125d090897e89aae356a40f6a71049e4d18b8b41bd3bb00fdad4996e  source/makefile",
+    "ced1f5e1863d27d7e26dcdee2731323cbccf0b7965477ec3992e341cd60c30e5  source/MinimizerSeeder.cpp",
+    "704626f42fa572501bafdee21210294da74372f9ddccc574847b52f7205d30da  scripts/build_gpu.sh",
+    "1c488651f9caf0bea486aec51d7b1eaf8c0e0ea54a7a3f39ad75e6422dc55041  scripts/patch_gfaload.py",
+    "dd78df0f2b046dea5fe678d623b47cddb10a2e7ce9e76ddf86455e98149e01b4  scripts/patch_graphbuild.py",
+    "319a848bfb5b8426bae527a03de549cb4ba148301d4ecd1976fcc1359e021e68  scripts/patch_indexextra.py",
+    "631b68e3b518b4f9db96e7443426a3d915e0c666341fad52d7c5bb31057ed695  scripts/patch_minimizer.py",
+    "687515f66b247d935f38fb545ec4dd6975f9e6d855d7b3d06fcde3ef01c631a7  patched-src.tar.gz",
+    "84cfab3d29ceb5b550063fb3adcae98a3ca99a940df557364c4ec25e068ceab5  BUILDINFO.txt"
+  ],
+  "index_mode": {
+    "GA_INDEX_MODE": "gpu",
+    "GA_INDEX_VERIFY": "1",
+    "GA_GPU_PIPELINE": "group",
+    "GA_MINIMIZER_MODE": "gpu",
+    "GA_MINIMIZER_VERIFY": "1",
+    "GA_GRAPHBUILD_MODE": "cpu",
+    "GA_GRAPHBUILD_VERIFY": "1",
+    "GA_GFALOAD_MODE": "fast",
+    "GA_GFALOAD_VERIFY": "1",
+    "GA_INDEXEXTRA_MODE": "fast",
+    "GA_INDEXEXTRA_VERIFY": "1",
+    "GA_GPUMIN_PIPELINE": "overlap",
+    "GA_GPUIDX_CACHE": "1"
+  }
+}

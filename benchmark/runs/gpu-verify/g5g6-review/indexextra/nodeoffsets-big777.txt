@@ -1,0 +1,6 @@
+NODEOFFSETS threads=1 result=OK keys=80000 ref_keys=80000 nonzero=70008 multi_entry_nodes=48358 differing=0 dinodes=543830
+NODEOFFSETS threads=2 result=OK keys=80000 ref_keys=80000 nonzero=70008 multi_entry_nodes=48358 differing=0 dinodes=543830
+NODEOFFSETS threads=3 result=OK keys=80000 ref_keys=80000 nonzero=70008 multi_entry_nodes=48358 differing=0 dinodes=543830
+NODEOFFSETS threads=8 result=OK keys=80000 ref_keys=80000 nonzero=70008 multi_entry_nodes=48358 differing=0 dinodes=543830
+NODEOFFSETS threads=20 result=OK keys=80000 ref_keys=80000 nonzero=70008 multi_entry_nodes=48358 differing=0 dinodes=543830
+NODEOFFSETS threads=64 result=OK keys=80000 ref_keys=80000 nonzero=70008 multi_entry_nodes=48358 differing=0 dinodes=543830

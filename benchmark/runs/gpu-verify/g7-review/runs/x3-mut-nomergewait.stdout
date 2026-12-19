@@ -1,0 +1,14 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r01
+Traceback (most recent call last):
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 267, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 188, in main
+    run_cpu.run_trial(output, binary, inputs, label, specification, repetition, configuration, env=env)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/run_cpu.py", line 219, in run_trial
+    result = measure(command, log, observer=observer, env=env)
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/run_cpu.py", line 95, in measure
+    raise RuntimeError(f"GraphAligner failed or lacked phase markers. See {log_path}")
+RuntimeError: GraphAligner failed or lacked phase markers. See /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g7-review/runs/x3-mut-nomergewait/chr22-1536-all-t20-r01/graphaligner.log

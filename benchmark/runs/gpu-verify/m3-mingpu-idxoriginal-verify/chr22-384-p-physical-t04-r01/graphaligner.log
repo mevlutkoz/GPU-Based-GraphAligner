@@ -1,0 +1,35 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz
+Build alignment graph
+Build minimizer seeder from the graph
+GAINDEX mode=original verify=0 buckets=4
+MINSTREAM nodes=173300 positions=233351418 invalid=173300 slots=3741754 bytes=149968974 build_ms=85.7
+MINSTREAMCHECK positions=233178118 sequence_mismatch=0 mapping_mismatch=0 separator_mismatch=0 check_ms=727.0 result=OK
+GPUMIN chunks=1 chunk_records=66391601 records=66391601 h2d_ms=281.5 count_ms=37.2 alloc_ms=44.2 plan_ms=96.8 gen_ms=41.7 partition_ms=4.0 pack_ms=5.1 d2h_ms=18.4 merge_ms=30.8 free_ms=41.5 total_ms=601.7 h2d_bytes=149968974 d2h_bytes=481339136 device_used_peak_mib=2167
+MINORDER bucket=0 gpu=19052761 cpu=19052761 result=OK
+MINORDER bucket=1 gpu=14599405 cpu=14599405 result=OK
+MINORDER bucket=2 gpu=13737160 cpu=13737160 result=OK
+MINORDER bucket=3 gpu=19002275 cpu=19002275 result=OK
+MINGEN mode=gpu buckets=4 records=66391601 stream_ms=85.7 generate_ms=601.7 total_ms=3159.2
+MINVERIFY bucket=2 upstream=13737160 candidate=13737160 first_difference=0 verify_ms=1881.4 result=OK
+MINVERIFY bucket=1 upstream=14599405 candidate=14599405 first_difference=0 verify_ms=2000.1 result=OK
+MINVERIFY bucket=0 upstream=19052761 candidate=19052761 first_difference=0 verify_ms=2615.9 result=OK
+MINVERIFY bucket=3 upstream=19002275 candidate=19002275 first_difference=0 verify_ms=2643.3 result=OK
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/m3-mingpu-idxoriginal-verify/chr22-384-p-physical-t04-r01/alignment.gaf
+Align
+Alignment finished
+Input reads: 384 (3182374bp)
+Seeds found: 15413041
+Seeds extended: 1920
+Reads with a seed: 384 (3182374bp)
+Reads with an alignment: 384 (3094456bp)
+Alignments: 2902 (4431275bp) (1643 additional alignments discarded)
+End-to-end alignments: 77 (497902bp)

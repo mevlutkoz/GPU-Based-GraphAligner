@@ -1,0 +1,68 @@
+{
+  "idxb": [
+    {
+      "bucket": 0,
+      "mode": "cpu",
+      "full": 0,
+      "n": 66391601,
+      "unique": 16531924,
+      "prepare_ms": 0.0,
+      "register_ms": 0.0,
+      "group_ms": 5874.14,
+      "bbhash_ms": 916.041,
+      "lookup_ms": 1734.778,
+      "scatter_ms": 1628.297,
+      "verify_ms": 22794.349,
+      "total_ms": 33022.559
+    }
+  ],
+  "gpuidx": [],
+  "verify_ok": 1,
+  "verify_fail": [],
+  "mode_line": "GAINDEX mode=cpu verify=1 buckets=1",
+  "gpu_init": null,
+  "minimizer": {
+    "stream": {
+      "nodes": 173300,
+      "positions": 233351418,
+      "invalid": 173300,
+      "slots": 3741754,
+      "bytes": 149968974,
+      "build_ms": 153.2
+    },
+    "stream_check": {
+      "positions": 233178118,
+      "sequence_mismatch": 0,
+      "mapping_mismatch": 0,
+      "separator_mismatch": 0,
+      "check_ms": 2785.4,
+      "result": "OK"
+    },
+    "gen": {
+      "mode": "cpu",
+      "buckets": 1,
+      "records": 66391601,
+      "stream_ms": 153.2,
+      "generate_ms": 5889.4,
+      "total_ms": 8828.0
+    },
+    "gpu": null,
+    "verify_ok": 1,
+    "order_ok": 0,
+    "fail": []
+  },
+  "totals": {
+    "idxb_full_sum": 0,
+    "idxb_n_sum": 66391601,
+    "idxb_unique_sum": 16531924,
+    "idxb_prepare_ms_sum": 0.0,
+    "idxb_register_ms_sum": 0.0,
+    "idxb_group_ms_sum": 5874.14,
+    "idxb_bbhash_ms_sum": 916.041,
+    "idxb_lookup_ms_sum": 1734.778,
+    "idxb_scatter_ms_sum": 1628.297,
+    "idxb_verify_ms_sum": 22794.349,
+    "idxb_total_ms_sum": 33022.559,
+    "idxb_total_ms_max": 33022.559
+  }
+}

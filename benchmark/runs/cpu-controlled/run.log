@@ -1,0 +1,138 @@
+Random seed = repetition index (run_cpu.py)
+python3 -B benchmark/run_cpu.py --binary benchmark/runs/cpu-baseline/GraphAligner.cpu --matrix benchmark/cpu_controlled_matrix.json --output benchmark/runs/cpu-controlled
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-384-all-t08-r01
+Finished chr22-384-all-t08-r01: 16.1 s, 1.01 GiB
+Starting chr22-384-all-t20-r01
+Finished chr22-384-all-t20-r01: 12.1 s, 1.49 GiB
+Starting chr22-384-p-physical-t01-r01
+Finished chr22-384-p-physical-t01-r01: 89.5 s, 0.98 GiB
+Starting chr22-384-p-and-e-physical-t12-r01
+Finished chr22-384-p-and-e-physical-t12-r01: 13.5 s, 1.09 GiB
+Starting chr22-384-p-physical-t08-r01
+Finished chr22-384-p-physical-t08-r01: 16.1 s, 1.02 GiB
+Starting chr22-384-p4-smt-t08-r01
+Finished chr22-384-p4-smt-t08-r01: 22.0 s, 0.99 GiB
+Starting chr22-384-p4-physical-t04-r01
+Finished chr22-384-p4-physical-t04-r01: 27.4 s, 0.94 GiB
+Starting chr22-384-p-smt-t16-r01
+Finished chr22-384-p-smt-t16-r01: 13.5 s, 1.30 GiB
+Starting chr22-384-e4-physical-t04-r01
+Finished chr22-384-e4-physical-t04-r01: 48.2 s, 0.94 GiB
+Starting chr22-384-p-physical-t02-r01
+Finished chr22-384-p-physical-t02-r01: 48.7 s, 0.97 GiB
+Starting chr22-384-p6-smt-t12-r01
+Finished chr22-384-p6-smt-t12-r01: 16.2 s, 1.13 GiB
+Starting chr22-384-p-physical-t04-r01
+Finished chr22-384-p-physical-t04-r01: 27.4 s, 0.94 GiB
+Starting chr22-384-p6-smt-t12-r02
+Finished chr22-384-p6-smt-t12-r02: 16.3 s, 1.09 GiB
+Starting chr22-384-all-t20-r02
+Finished chr22-384-all-t20-r02: 12.2 s, 1.48 GiB
+Starting chr22-384-p4-physical-t04-r02
+Finished chr22-384-p4-physical-t04-r02: 27.2 s, 0.94 GiB
+Starting chr22-384-e4-physical-t04-r02
+Finished chr22-384-e4-physical-t04-r02: 48.0 s, 0.93 GiB
+Starting chr22-384-all-t08-r02
+Finished chr22-384-all-t08-r02: 16.2 s, 1.01 GiB
+Starting chr22-384-p4-smt-t08-r02
+Finished chr22-384-p4-smt-t08-r02: 21.9 s, 1.00 GiB
+Starting chr22-384-p-and-e-physical-t12-r02
+Finished chr22-384-p-and-e-physical-t12-r02: 13.5 s, 1.17 GiB
+Starting chr22-384-p-physical-t04-r02
+Finished chr22-384-p-physical-t04-r02: 27.4 s, 0.94 GiB
+Starting chr22-384-p-physical-t08-r02
+Finished chr22-384-p-physical-t08-r02: 16.1 s, 1.01 GiB
+Starting chr22-384-p-smt-t16-r02
+Finished chr22-384-p-smt-t16-r02: 13.7 s, 1.30 GiB
+Starting chr22-384-p-physical-t02-r02
+Finished chr22-384-p-physical-t02-r02: 48.2 s, 0.97 GiB
+Starting chr22-384-p-physical-t01-r02
+Finished chr22-384-p-physical-t01-r02: 89.2 s, 0.98 GiB
+Starting chr22-384-p-physical-t02-r03
+Finished chr22-384-p-physical-t02-r03: 48.1 s, 0.99 GiB
+Starting chr22-384-all-t08-r03
+Finished chr22-384-all-t08-r03: 16.1 s, 1.01 GiB
+Starting chr22-384-p-smt-t16-r03
+Finished chr22-384-p-smt-t16-r03: 13.4 s, 1.28 GiB
+Starting chr22-384-p-physical-t01-r03
+Finished chr22-384-p-physical-t01-r03: 86.8 s, 0.97 GiB
+Starting chr22-384-p4-smt-t08-r03
+Finished chr22-384-p4-smt-t08-r03: 21.5 s, 0.99 GiB
+Starting chr22-384-all-t20-r03
+Finished chr22-384-all-t20-r03: 12.1 s, 1.51 GiB
+Starting chr22-384-e4-physical-t04-r03
+Finished chr22-384-e4-physical-t04-r03: 48.3 s, 0.93 GiB
+Starting chr22-384-p-physical-t08-r03
+Finished chr22-384-p-physical-t08-r03: 16.0 s, 1.02 GiB
+Starting chr22-384-p-physical-t04-r03
+Finished chr22-384-p-physical-t04-r03: 27.2 s, 0.94 GiB
+Starting chr22-384-p-and-e-physical-t12-r03
+Finished chr22-384-p-and-e-physical-t12-r03: 13.4 s, 1.15 GiB
+Starting chr22-384-p6-smt-t12-r03
+Finished chr22-384-p6-smt-t12-r03: 16.1 s, 1.09 GiB
+Starting chr22-384-p4-physical-t04-r03
+Finished chr22-384-p4-physical-t04-r03: 27.0 s, 0.94 GiB
+Starting chr22-384-all-t20-r04
+Finished chr22-384-all-t20-r04: 12.0 s, 1.48 GiB
+Starting chr22-384-p-physical-t04-r04
+Finished chr22-384-p-physical-t04-r04: 27.0 s, 0.94 GiB
+Starting chr22-384-p-and-e-physical-t12-r04
+Finished chr22-384-p-and-e-physical-t12-r04: 13.4 s, 1.15 GiB
+Starting chr22-384-p-smt-t16-r04
+Finished chr22-384-p-smt-t16-r04: 13.6 s, 1.28 GiB
+Starting chr22-384-p-physical-t08-r04
+Finished chr22-384-p-physical-t08-r04: 15.9 s, 1.02 GiB
+Starting chr22-384-p-physical-t01-r04
+Finished chr22-384-p-physical-t01-r04: 86.9 s, 0.98 GiB
+Starting chr22-384-p6-smt-t12-r04
+Finished chr22-384-p6-smt-t12-r04: 16.0 s, 1.11 GiB
+Starting chr22-384-all-t08-r04
+Finished chr22-384-all-t08-r04: 15.9 s, 1.01 GiB
+Starting chr22-384-p4-smt-t08-r04
+Finished chr22-384-p4-smt-t08-r04: 21.5 s, 0.99 GiB
+Starting chr22-384-p-physical-t02-r04
+Finished chr22-384-p-physical-t02-r04: 47.5 s, 0.98 GiB
+Starting chr22-384-e4-physical-t04-r04
+Finished chr22-384-e4-physical-t04-r04: 48.2 s, 0.93 GiB
+Starting chr22-384-p4-physical-t04-r04
+Finished chr22-384-p4-physical-t04-r04: 27.0 s, 0.94 GiB
+Starting chr22-384-p-smt-t16-r05
+Finished chr22-384-p-smt-t16-r05: 13.5 s, 1.32 GiB
+Starting chr22-384-p-physical-t04-r05
+Finished chr22-384-p-physical-t04-r05: 27.0 s, 0.94 GiB
+Starting chr22-384-all-t20-r05
+Finished chr22-384-all-t20-r05: 11.9 s, 1.49 GiB
+Starting chr22-384-all-t08-r05
+Finished chr22-384-all-t08-r05: 16.0 s, 1.02 GiB
+Starting chr22-384-p-physical-t02-r05
+Finished chr22-384-p-physical-t02-r05: 47.4 s, 0.98 GiB
+Starting chr22-384-p4-physical-t04-r05
+Finished chr22-384-p4-physical-t04-r05: 27.1 s, 0.94 GiB
+Starting chr22-384-p4-smt-t08-r05
+Finished chr22-384-p4-smt-t08-r05: 21.6 s, 0.99 GiB
+Starting chr22-384-p-physical-t01-r05
+Finished chr22-384-p-physical-t01-r05: 87.3 s, 0.98 GiB
+Starting chr22-384-p-and-e-physical-t12-r05
+Finished chr22-384-p-and-e-physical-t12-r05: 13.3 s, 1.12 GiB
+Starting chr22-384-p-physical-t08-r05
+Finished chr22-384-p-physical-t08-r05: 15.9 s, 1.02 GiB
+Starting chr22-384-e4-physical-t04-r05
+Finished chr22-384-e4-physical-t04-r05: 48.0 s, 0.93 GiB
+Starting chr22-384-p6-smt-t12-r05
+Finished chr22-384-p6-smt-t12-r05: 16.1 s, 1.11 GiB
+Starting chr22-339-all-t20-r01
+Finished chr22-339-all-t20-r01: 12.3 s, 1.51 GiB
+Starting chr22-339-p-physical-t08-r01
+Finished chr22-339-p-physical-t08-r01: 16.6 s, 1.02 GiB
+Starting chr22-339-all-t20-r02
+Finished chr22-339-all-t20-r02: 12.4 s, 1.51 GiB
+Starting chr22-339-p-physical-t08-r02
+Finished chr22-339-p-physical-t08-r02: 16.6 s, 1.01 GiB
+Starting chr22-339-all-t20-r03
+Finished chr22-339-all-t20-r03: 12.5 s, 1.54 GiB
+Starting chr22-339-p-physical-t08-r03
+Finished chr22-339-p-physical-t08-r03: 16.6 s, 1.01 GiB
+Starting full-1536-all-t20-r01
+Finished full-1536-all-t20-r01: 384.9 s, 30.18 GiB
+Benchmark exit status: 0

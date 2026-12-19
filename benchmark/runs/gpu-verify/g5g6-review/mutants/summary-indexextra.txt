@@ -1,0 +1,7 @@
+i1_quantile_plus1 maxcount[rc=1 MAXCOUNTTEST result=FAIL cases=132 fail=7 large_branch_results=68] nodeoffsets_FAIL seed101=0/6 big777=0/6
+i2_large_k_minus1 maxcount[rc=1 MAXCOUNTTEST result=FAIL cases=132 fail=12 large_branch_results=68] nodeoffsets_FAIL seed101=0/6 big777=0/6
+i3_no_clamp_large_guard maxcount[rc=139 ] nodeoffsets_FAIL seed101=0/6 big777=0/6
+i7_histogram_mid_bucket_off maxcount[rc=1 MAXCOUNTTEST result=FAIL cases=132 fail=30 large_branch_results=68] nodeoffsets_FAIL seed101=0/6 big777=0/6
+i4_first_wins maxcount[rc=0 MAXCOUNTTEST result=OK cases=132 fail=0 large_branch_results=68] nodeoffsets_FAIL seed101=6/6 big777=6/6
+i5_no_skipstart maxcount[rc=0 MAXCOUNTTEST result=OK cases=132 fail=0 large_branch_results=68] nodeoffsets_FAIL seed101=6/6 big777=6/6
+i6_plain_store_no_max maxcount[rc=0 MAXCOUNTTEST result=OK cases=132 fail=0 large_branch_results=68] nodeoffsets_FAIL seed101=6/6 big777=6/6

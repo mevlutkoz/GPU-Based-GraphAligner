@@ -1,0 +1,6 @@
+GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100 count_ms=1.1 size_ms=0.4 fill_ms=1.6 total_ms=3.0
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=10778 normal_dinodes=13756 ambiguous_dinodes=6100
+REVIEWCMP stage=nodes result=OK bigraph=3000 intermediates=10778 normal=13756 ambiguous=6100
+REVIEWCMP stage=finalize result=OK bigraph=3000 intermediates=10778 normal=13756 ambiguous=6100
+REVIEW total_mismatches=0

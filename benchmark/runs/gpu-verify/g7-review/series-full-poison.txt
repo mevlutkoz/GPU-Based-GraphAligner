@@ -1,0 +1,12 @@
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 ALL_OK=61 FAIL=0
+GPUMIN chunks=33
+     20 full=1
+      2 device_used_peak_mib=6881
+      2 device_used_peak_mib=6877
+      2 device_used_peak_mib=6775
+      2 cache_hits=499 cache_misses=81
+gaf_exact_rc=0
+  "candidate_only_rows": 0,
+  "affected_read_ids": 0
+}

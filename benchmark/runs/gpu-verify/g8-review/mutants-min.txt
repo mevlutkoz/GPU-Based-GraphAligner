@@ -1,0 +1,21 @@
+ballot_index kernel=g7 rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=2
+ballot_index kernel=striped rc=1 ok=11 fail=20 last=[FAILED (20 failures)] s=2
+ballot_index kernel=bitmap rc=1 ok=11 fail=20 last=[FAILED (20 failures)] s=2
+bitmap_read_index kernel=g7 rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=2
+bitmap_read_index kernel=striped rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=2
+bitmap_read_index kernel=bitmap rc=134 ok=0 fail=0 last=[timeout: izlenen komut çekirdeği dökümledi] s=1
+striped_inclusive kernel=g7 rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=2
+striped_inclusive kernel=striped rc=1 ok=11 fail=20 last=[FAILED (20 failures)] s=2
+striped_inclusive kernel=bitmap rc=1 ok=29 fail=2 last=[FAILED (2 failures)] s=2
+bitmap_inclusive kernel=g7 rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=3
+bitmap_inclusive kernel=striped rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=2
+bitmap_inclusive kernel=bitmap rc=1 ok=13 fail=18 last=[FAILED (18 failures)] s=2
+lane_mask_inclusive kernel=g7 rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=2
+lane_mask_inclusive kernel=striped rc=1 ok=11 fail=20 last=[FAILED (20 failures)] s=2
+lane_mask_inclusive kernel=bitmap rc=1 ok=11 fail=20 last=[FAILED (20 failures)] s=2
+halo_short kernel=g7 rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=3
+halo_short kernel=striped rc=134 ok=3 fail=10 last=[timeout: izlenen komut çekirdeği dökümledi] s=0
+halo_short kernel=bitmap rc=134 ok=1 fail=9 last=[timeout: izlenen komut çekirdeği dökümledi] s=1
+no_flags_fallback_reset kernel=g7 rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=3
+no_flags_fallback_reset kernel=striped rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=2
+no_flags_fallback_reset kernel=bitmap rc=0 ok=31 fail=0 last=[PASSED (0 failures)] s=3

@@ -1,0 +1,43 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz
+Build alignment graph
+Build minimizer seeder from the graph
+GAINDEX mode=cpu verify=0 buckets=20
+IDXB bucket=10 mode=cpu full=0 n=2753014 unique=774156 prepare_ms=0.000 register_ms=0.000 group_ms=492.274 bbhash_ms=61.347 lookup_ms=178.238 scatter_ms=143.370 verify_ms=0.000 total_ms=879.510
+IDXB bucket=1 mode=cpu full=0 n=2727983 unique=778248 prepare_ms=0.000 register_ms=0.000 group_ms=479.388 bbhash_ms=77.554 lookup_ms=189.385 scatter_ms=138.986 verify_ms=0.000 total_ms=893.073
+IDXB bucket=9 mode=cpu full=0 n=2678516 unique=779201 prepare_ms=0.000 register_ms=0.000 group_ms=438.718 bbhash_ms=68.138 lookup_ms=218.931 scatter_ms=233.568 verify_ms=0.000 total_ms=965.611
+IDXB bucket=18 mode=cpu full=0 n=2710318 unique=773198 prepare_ms=0.000 register_ms=0.000 group_ms=479.659 bbhash_ms=66.427 lookup_ms=184.261 scatter_ms=225.495 verify_ms=0.000 total_ms=961.540
+IDXB bucket=14 mode=cpu full=0 n=2691273 unique=773970 prepare_ms=0.000 register_ms=0.000 group_ms=447.753 bbhash_ms=62.709 lookup_ms=204.963 scatter_ms=250.374 verify_ms=0.000 total_ms=971.309
+IDXB bucket=2 mode=cpu full=0 n=2790905 unique=773092 prepare_ms=0.000 register_ms=0.000 group_ms=474.432 bbhash_ms=78.089 lookup_ms=216.049 scatter_ms=206.520 verify_ms=0.000 total_ms=982.186
+IDXB bucket=6 mode=cpu full=0 n=2791650 unique=774269 prepare_ms=0.000 register_ms=0.000 group_ms=487.869 bbhash_ms=70.747 lookup_ms=202.003 scatter_ms=242.564 verify_ms=0.000 total_ms=1012.161
+IDXB bucket=13 mode=cpu full=0 n=2877804 unique=780098 prepare_ms=0.000 register_ms=0.000 group_ms=471.476 bbhash_ms=65.830 lookup_ms=266.845 scatter_ms=204.579 verify_ms=0.000 total_ms=1014.288
+IDXB bucket=17 mode=cpu full=0 n=3438476 unique=778514 prepare_ms=0.000 register_ms=0.000 group_ms=545.703 bbhash_ms=57.809 lookup_ms=207.789 scatter_ms=207.446 verify_ms=0.000 total_ms=1023.697
+IDXB bucket=5 mode=cpu full=0 n=2876626 unique=780401 prepare_ms=0.000 register_ms=0.000 group_ms=508.010 bbhash_ms=64.698 lookup_ms=244.466 scatter_ms=203.984 verify_ms=0.000 total_ms=1026.880
+IDXB bucket=4 mode=cpu full=0 n=3622346 unique=867116 prepare_ms=0.000 register_ms=0.000 group_ms=587.070 bbhash_ms=75.561 lookup_ms=301.319 scatter_ms=146.080 verify_ms=0.000 total_ms=1116.224
+IDXB bucket=3 mode=cpu full=0 n=3874729 unique=886133 prepare_ms=0.000 register_ms=0.000 group_ms=649.641 bbhash_ms=81.406 lookup_ms=246.437 scatter_ms=142.182 verify_ms=0.000 total_ms=1127.457
+IDXB bucket=0 mode=cpu full=0 n=3691380 unique=867296 prepare_ms=0.000 register_ms=0.000 group_ms=628.446 bbhash_ms=71.658 lookup_ms=261.969 scatter_ms=158.961 verify_ms=0.000 total_ms=1126.309
+IDXB bucket=11 mode=cpu full=0 n=3782642 unique=886263 prepare_ms=0.000 register_ms=0.000 group_ms=608.241 bbhash_ms=71.920 lookup_ms=266.396 scatter_ms=178.091 verify_ms=0.000 total_ms=1130.983
+IDXB bucket=12 mode=cpu full=0 n=3653129 unique=866573 prepare_ms=0.000 register_ms=0.000 group_ms=651.314 bbhash_ms=76.849 lookup_ms=262.321 scatter_ms=134.284 verify_ms=0.000 total_ms=1131.990
+IDXB bucket=19 mode=cpu full=0 n=3762033 unique=885871 prepare_ms=0.000 register_ms=0.000 group_ms=651.261 bbhash_ms=78.512 lookup_ms=255.780 scatter_ms=144.086 verify_ms=0.000 total_ms=1134.664
+IDXB bucket=15 mode=cpu full=0 n=3676797 unique=886690 prepare_ms=0.000 register_ms=0.000 group_ms=641.090 bbhash_ms=78.890 lookup_ms=298.971 scatter_ms=122.315 verify_ms=0.000 total_ms=1147.256
+IDXB bucket=16 mode=cpu full=0 n=3686014 unique=866869 prepare_ms=0.000 register_ms=0.000 group_ms=671.466 bbhash_ms=79.320 lookup_ms=215.152 scatter_ms=175.246 verify_ms=0.000 total_ms=1149.170
+IDXB bucket=7 mode=cpu full=0 n=3906074 unique=886664 prepare_ms=0.000 register_ms=0.000 group_ms=673.604 bbhash_ms=71.003 lookup_ms=292.948 scatter_ms=108.729 verify_ms=0.000 total_ms=1153.262
+IDXB bucket=8 mode=cpu full=0 n=4399892 unique=867302 prepare_ms=0.000 register_ms=0.000 group_ms=759.258 bbhash_ms=66.882 lookup_ms=270.999 scatter_ms=66.159 verify_ms=0.000 total_ms=1172.303
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-timing/cpu/chr22-1536-all-t20-r02/alignment.gaf
+Align
+Alignment finished
+Input reads: 1536 (12060469bp)
+Seeds found: 58852555
+Seeds extended: 7680
+Reads with a seed: 1536 (12060469bp)
+Reads with an alignment: 1536 (11614815bp)
+Alignments: 13099 (18563108bp) (6827 additional alignments discarded)
+End-to-end alignments: 390 (2151794bp)

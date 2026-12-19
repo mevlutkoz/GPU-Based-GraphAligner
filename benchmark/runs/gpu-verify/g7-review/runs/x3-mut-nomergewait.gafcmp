@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/compare_gaf.py", line 129, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/compare_gaf.py", line 104, in main
+    candidate = gaf_rows(args.candidate)
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/compare_gaf.py", line 18, in gaf_rows
+    with path.open("rb") as stream:
+         ~~~~~~~~~^^^^^^
+  File "/home/ubuntu/miniconda3/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g7-review/runs/x3-mut-nomergewait/*/alignment.gaf'

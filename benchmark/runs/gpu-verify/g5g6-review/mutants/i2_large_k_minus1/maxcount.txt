@@ -1,0 +1,25 @@
+case=no_buckets counts=0 large=0 done
+case=all_keys_0_or_1 counts=0 large=0 done
+case=single_count counts=1 large=0 done
+case=single_large counts=1 large=1 done
+case=all_large counts=34993 large=34993 done
+case=all_large_ties counts=20993 large=20993 done
+case=boundary_65535_65536 counts=20000 large=10040 done
+MAXCOUNT FAIL case=mostly_small_some_large fraction=0.998 counts=1821499 large=36239 upstream=4569861 fast=4569712
+MAXCOUNT FAIL case=mostly_small_some_large fraction=0.9998 counts=1821499 large=36239 upstream=5014612 fast=5014533
+MAXCOUNT FAIL case=mostly_small_some_large fraction=0.99999 counts=1821499 large=36239 upstream=5062909 fast=5062801
+MAXCOUNT FAIL case=mostly_small_some_large fraction=0.999999 counts=1821499 large=36239 upstream=5065072 fast=5064586
+MAXCOUNT FAIL case=mostly_small_some_large fraction=0.999999999999 counts=1821499 large=36239 upstream=5065516 fast=5065072
+MAXCOUNT FAIL case=mostly_small_some_large fraction=1 counts=1821499 large=36239 upstream=5065516 fast=5065072
+case=mostly_small_some_large counts=1821499 large=36239 done
+case=half_large counts=1061154 large=530557 done
+MAXCOUNT FAIL case=empty_buckets_mixed fraction=0.9998 counts=477562 large=30478 upstream=69987 fast=69986
+case=empty_buckets_mixed counts=477562 large=30478 done
+case=zeros_allowed counts=4995 large=0 done
+MAXCOUNT FAIL case=big_5M_heavy_tail fraction=0.9998 counts=5000071 large=3585 upstream=75971 fast=75968
+MAXCOUNT FAIL case=big_5M_heavy_tail fraction=0.99999 counts=5000071 large=3585 upstream=79818 fast=79817
+MAXCOUNT FAIL case=big_5M_heavy_tail fraction=0.999999 counts=5000071 large=3585 upstream=79979 fast=79978
+MAXCOUNT FAIL case=big_5M_heavy_tail fraction=0.999999999999 counts=5000071 large=3585 upstream=79999 fast=79996
+MAXCOUNT FAIL case=big_5M_heavy_tail fraction=1 counts=5000071 large=3585 upstream=79999 fast=79996
+case=big_5M_heavy_tail counts=5000071 large=3585 done
+MAXCOUNTTEST result=FAIL cases=132 fail=12 large_branch_results=68

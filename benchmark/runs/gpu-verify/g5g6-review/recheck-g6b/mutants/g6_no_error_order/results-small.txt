@@ -1,0 +1,60 @@
+t=default SAME basic.gfa | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34
+t=default SAME bgzf_plain.gfa | upstream: graph nodes=2000 edges=4000 bp=3000260 digest=97192d91a96367e9 | fast: graph nodes=2000 edges=4000 bp=3000260 digest=97192d91a96367e9
+t=default SAME crlf.gfa | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34
+t=default SAME dup_s.gfa | upstream: graph nodes=2 edges=2 bp=10 digest=f0d4ac2a3db03b2d | fast: graph nodes=2 edges=2 bp=10 digest=f0d4ac2a3db03b2d
+t=default SAME empty.gfa | upstream: graph nodes=0 edges=0 bp=0 digest=14650fb0739d0383 | fast: graph nodes=0 edges=0 bp=0 digest=14650fb0739d0383
+t=default DIFF err_bad_orient.gfa | upstream: crash rc=134 | fast: error AssertionFailure
+t=default SAME err_invalid_char.gfa | upstream: error CommonUtils::InvalidGraphException: terOffset < 64 | fast: error CommonUtils::InvalidGraphException: terOffset < 64
+t=default DIFF err_invalid_then_assert.gfa | upstream: error CommonUtils::InvalidGraphException: terOffset < 64 | fast: error AssertionFailure
+t=default DIFF err_invalid_then_lstar.gfa | upstream: error CommonUtils::InvalidGraphException: terOffset < 64 | fast: error CommonUtils::InvalidGraphException: Unspecified edge overlaps (*) are not supported
+t=default DIFF err_invalid_then_snostar.gfa | upstream: error CommonUtils::InvalidGraphException: CharOffset <= 31 | fast: error CommonUtils::InvalidGraphException: Nodes without sequence (*) are not currently supported (nodeid b)
+t=default DIFF err_invalid_then_stol.gfa | upstream: error CommonUtils::InvalidGraphException: terOffset < 64 | fast: error std::invalid_argument: stol
+t=default SAME err_lstar_then_invalid.gfa | upstream: error CommonUtils::InvalidGraphException: Unspecified edge overlaps (*) are not supported | fast: error CommonUtils::InvalidGraphException: Unspecified edge overlaps (*) are not supported
+t=default DIFF err_l_token.gfa | upstream: crash rc=134 | fast: error AssertionFailure
+t=default SAME err_missing_node.gfa | upstream: error CommonUtils::InvalidGraphException: Node q is present in edges but missing in nodes | fast: error CommonUtils::InvalidGraphException: Node q is present in edges but missing in nodes
+t=default SAME err_missing_overlap.gfa | upstream: error CommonUtils::InvalidGraphException: Edge overlap missing between edges a and b | fast: error CommonUtils::InvalidGraphException: Edge overlap missing between edges a and b
+t=default DIFF err_noseq.gfa | upstream: crash rc=134 | fast: error AssertionFailure
+t=default DIFF err_noseq_ws.gfa | upstream: crash rc=134 | fast: error AssertionFailure
+t=default SAME err_overlap_alpha.gfa | upstream: error std::invalid_argument: stol | fast: error std::invalid_argument: stol
+t=default SAME err_overlap_huge.gfa | upstream: error std::out_of_range: stol | fast: error std::out_of_range: stol
+t=default SAME err_overlap_I.gfa | upstream: error CommonUtils::InvalidGraphException: Edge overlaps other than exact match are not supported (non supported overlap: 2I) | fast: error CommonUtils::InvalidGraphException: Edge overlaps other than exact match are not supported (non supported overlap: 2I)
+t=default SAME err_overlap_neg.gfa | upstream: error CommonUtils::InvalidGraphException: Edge overlap between nodes 0 and 1 is negative | fast: error CommonUtils::InvalidGraphException: Edge overlap between nodes 0 and 1 is negative
+t=default SAME err_overlap_too_big.gfa | upstream: error CommonUtils::InvalidGraphException: Overlap between nodes a and b fully contains one of the nodes. Fix the overlap to be strictly smaller than both nodes | fast: error CommonUtils::InvalidGraphException: Overlap between nodes a and b fully contains one of the nodes. Fix the overlap to be strictly smaller than both nodes
+t=default SAME err_star_prefix.gfa | upstream: error CommonUtils::InvalidGraphException: t <= 31 | fast: error CommonUtils::InvalidGraphException: t <= 31
+t=default SAME err_star_seq.gfa | upstream: error CommonUtils::InvalidGraphException: Nodes without sequence (*) are not currently supported (nodeid a) | fast: error CommonUtils::InvalidGraphException: Nodes without sequence (*) are not currently supported (nodeid a)
+t=default DIFF err_s_token.gfa | upstream: crash rc=134 | fast: error AssertionFailure
+t=default SAME err_two_invalid.gfa | upstream: error CommonUtils::InvalidGraphException: terOffset < 64 | fast: error CommonUtils::InvalidGraphException: terOffset < 64
+t=default SAME highbytes.gfa | upstream: graph nodes=2 edges=2 bp=6 digest=91f40a3aa19b9978 | fast: graph nodes=2 edges=2 bp=6 digest=91f40a3aa19b9978
+t=default SAME iupac.gfa | upstream: graph nodes=1 edges=0 bp=1000 digest=888c28c92b0a09f5 | fast: graph nodes=1 edges=0 bp=1000 digest=888c28c92b0a09f5
+t=default SAME leading_ws.gfa | upstream: graph nodes=2 edges=2 bp=8 digest=abffbe65f90ab612 | fast: graph nodes=2 edges=2 bp=8 digest=abffbe65f90ab612
+t=default SAME long_nodes.gfa | upstream: graph nodes=300 edges=0 bp=766032 digest=bf5d25cabbeebb1c | fast: graph nodes=300 edges=0 bp=766032 digest=bf5d25cabbeebb1c
+t=default SAME names_in_l_first.gfa | upstream: graph nodes=3 edges=4 bp=17 digest=ced5ca865dac7372 | fast: graph nodes=3 edges=4 bp=17 digest=ced5ca865dac7372
+t=default SAME no_trailing_nl_cr.gfa | upstream: graph nodes=2 edges=0 bp=10 digest=229b555d0c8b97fd | fast: graph nodes=2 edges=0 bp=10 digest=229b555d0c8b97fd
+t=default SAME no_trailing_nl_l.gfa | upstream: graph nodes=2 edges=2 bp=10 digest=64c557e08351b32d | fast: graph nodes=2 edges=2 bp=10 digest=64c557e08351b32d
+t=default SAME no_trailing_nl_s.gfa | upstream: graph nodes=2 edges=2 bp=10 digest=39ab7ca4eac00405 | fast: graph nodes=2 edges=2 bp=10 digest=39ab7ca4eac00405
+t=default SAME nul_bytes.gfa | upstream: error CommonUtils::InvalidGraphException: Invalid sequence character:  | fast: error CommonUtils::InvalidGraphException: Invalid sequence character: 
+t=default SAME nul_in_name.gfa | upstream: graph nodes=2 edges=0 bp=6 digest=416ad7d47f74bc18 | fast: graph nodes=2 edges=0 bp=6 digest=416ad7d47f74bc18
+t=default SAME only_newlines.gfa | upstream: graph nodes=0 edges=0 bp=0 digest=14650fb0739d0383 | fast: graph nodes=0 edges=0 bp=0 digest=14650fb0739d0383
+t=default SAME other_lines.gfa | upstream: graph nodes=2 edges=2 bp=6 digest=8fb36e27aea81396 | fast: graph nodes=2 edges=2 bp=6 digest=8fb36e27aea81396
+t=default SAME seq_extra_fields.gfa | upstream: graph nodes=2 edges=0 bp=6 digest=18df5f8489ae2c06 | fast: graph nodes=2 edges=0 bp=6 digest=18df5f8489ae2c06
+t=default SAME spaces.gfa | upstream: graph nodes=2 edges=4 bp=22 digest=c8c63e9796e792b6 | fast: graph nodes=2 edges=4 bp=22 digest=c8c63e9796e792b6
+t=default SAME vtff.gfa | upstream: graph nodes=2 edges=2 bp=16 digest=9e424a6f32c5217e | fast: graph nodes=2 edges=2 bp=16 digest=9e424a6f32c5217e
+t=default DIFF gz_bad_crc.gfa.gz | upstream: error zstr::Exception: zlib: Z_DATA_ERROR: incorrect data check : iostream error | fast: error std::runtime_error: ISA-L inflate error -6
+t=default SAME gz_basic.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34
+t=default SAME gz_bgzf.gfa.gz | upstream: graph nodes=2000 edges=4000 bp=3000260 digest=97192d91a96367e9 | fast: graph nodes=2000 edges=4000 bp=3000260 digest=97192d91a96367e9
+t=default SAME gz_empty_member_first.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34
+t=default SAME gz_empty_only.gfa.gz | upstream: graph nodes=0 edges=0 bp=0 digest=14650fb0739d0383 | fast: graph nodes=0 edges=0 bp=0 digest=14650fb0739d0383
+t=default SAME gz_fname_header.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34
+t=default SAME gz_level0_stored.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34
+t=default SAME gz_level1.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=bcb42fd90eb29a6c | fast: graph nodes=3 edges=6 bp=32 digest=bcb42fd90eb29a6c
+t=default SAME gz_members_per_line.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34
+t=default SAME gz_members_split_midline.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34
+t=default DIFF gz_one_byte.gfa.gz | upstream: crash rc=134 | fast: error AssertionFailure
+t=default SAME gz_text_content.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34
+t=default DIFF gz_then_zlib.gfa.gz | upstream: graph nodes=4 edges=6 bp=36 digest=686b8899fae60189 | fast: error std::runtime_error: ISA-L inflate error -4
+t=default DIFF gz_trailing_garbage.gfa.gz | upstream: error zstr::Exception: zlib: Z_DATA_ERROR: incorrect header check : iostream error | fast: error std::runtime_error: truncated gzip input
+t=default DIFF gz_trailing_zeros.gfa.gz | upstream: error zstr::Exception: zlib: Z_DATA_ERROR: unknown compression method : iostream error | fast: error std::runtime_error: ISA-L inflate error -4
+t=default DIFF gz_truncated_mid.gfa.gz | upstream: crash rc=134 | fast: error std::runtime_error: truncated gzip input
+t=default DIFF gz_truncated_trailer.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=8de7c5fcb4759838 | fast: error std::runtime_error: truncated gzip input
+t=default SAME gz_zero_bytes.gfa.gz | upstream: graph nodes=0 edges=0 bp=0 digest=14650fb0739d0383 | fast: graph nodes=0 edges=0 bp=0 digest=14650fb0739d0383
+t=default SAME gz_zlib_wrapped.gfa.gz | upstream: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34 | fast: graph nodes=3 edges=6 bp=32 digest=cf62a9147a844d34

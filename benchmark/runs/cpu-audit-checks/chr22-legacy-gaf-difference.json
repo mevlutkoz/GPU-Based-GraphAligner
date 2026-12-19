@@ -1,0 +1,10 @@
+{
+  "reference_rows": 13099,
+  "candidate_rows": 13099,
+  "exact_common_rows": 13098,
+  "reference_only_rows": 1,
+  "candidate_only_rows": 1,
+  "affected_read_ids": 1,
+  "sequence_equivalent_changed_rows": 1,
+  "validated_oriented_paths": 5010
+}

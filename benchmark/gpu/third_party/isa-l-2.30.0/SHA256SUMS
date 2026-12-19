@@ -1,0 +1,14 @@
+7d21fffac6de9f349403961c095f9ba46adee2a1e06eaeccaf16f3a84ec8f266  ./conda-index.json
+0ad0d836aefb3763e22b929713d71296a01abc5509d6f997e50d39748a9f8180  ./include/isa-l/crc64.h
+a0943df0f24bab52401ed7e38375bcf06a3148bc98845d70f08df4a4c84e3a43  ./include/isa-l/crc.h
+96bbb32f5cd418da01137caf905f6ee0a4709d32db083235969df2bb20c6c3ad  ./include/isa-l/erasure_code.h
+b52587c78fa52d25d7b8279c9b6c0f35d44aa5d32f33e2f06d60d59121e1ea67  ./include/isa-l/gf_vect_mul.h
+2dd8bc0bb5d21b93832f7326b33f39a893ee98c7ded47978c0d6f4cf7d0d893b  ./include/isa-l.h
+a530a15b04b0745d406289d3448b0e7ee8313ab00d6582711a7285368be20af5  ./include/isa-l/igzip_lib.h
+7105bac455e229e091d459927c1f1bd02d7b36277bfc999e57b9bd4d4ed12b1c  ./include/isa-l/mem_routines.h
+1b0228594aaef78af6b2bf9dfb394515c38c6657d6648af5af9c13fede2774f2  ./include/isa-l/raid.h
+7d7b28ed4f71407b3cf2f1e818905a2c3dabccb8b09d597dadc39a5fccd50dce  ./include/isa-l/test.h
+f5ddc6ac0bc8005ad3a52648441c948e50b9f44fd46b5d5bf3bd95c0c44af937  ./include/isa-l/types.h
+772c9d3932032dcf76bf1dd78a1d708f8841b46b9cf14847101dd1701430af9e  ./lib/libisal.so.2.0.30
+054cd5fb2ac94c050c11920ba242a8b65298de654ede890597217954cde1393c  ./licenses/LICENSE
+ccded464b9077c4d0addb155741606d562012e49f14c243e0a6e5dc1641a8e76  ./README.md

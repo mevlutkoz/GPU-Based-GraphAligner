@@ -1,0 +1,13 @@
+Waiting for A0 to finish before running independent checks.
+Traceback (most recent call last):
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/validate_synthetic.py", line 79, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/validate_synthetic.py", line 73, in main
+    "expected_paths": cases, "validated_oriented_paths": validated_paths, "observed_exact_paths": validate(gaf, cases, reads)}
+                                                                                                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/validate_synthetic.py", line 54, in validate
+    raise ValueError(f"No full-length exact alignment for {case}")
+ValueError: No full-length exact alignment for forward
+W05 CPU exit status: 1
+GNU time exit status: 0

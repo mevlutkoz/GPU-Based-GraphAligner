@@ -1,0 +1,36 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz
+Build alignment graph
+Build minimizer seeder from the graph
+GAINDEX mode=gpu verify=1 buckets=4
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=404 pipeline=group init_ms=244.505
+IDXVERIFY bucket=2 n=13737160 unique=3868685 full=0 result=OK locator_bytes=0 startpos=3868686 kmercheck=3868685 positions=13737160
+IDXB bucket=2 mode=gpu full=0 n=13737160 unique=3868685 prepare_ms=12.570 register_ms=11.643 group_ms=102.271 bbhash_ms=161.668 lookup_ms=312.358 scatter_ms=317.716 verify_ms=4568.326 total_ms=5477.745
+GPUIDX bucket=2 n=13737160 unique=3868685 full=0 batches=1 capacity=448984927 wait_ms=0.000 plan_ms=1.137 hist_ms=0.000 h2d_ms=5.183 unpack_ms=0.841 sort_ms=4.371 rle_ms=14.144 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=42.741 free_ms=9.627 gpu_total_ms=78.046 h2d_bytes=99594416 d2h_bytes=140846760 device_used_peak_mib=968 final_hash_keys=0
+IDXVERIFY bucket=1 n=14599405 unique=3896462 full=0 result=OK locator_bytes=0 startpos=3896463 kmercheck=3896462 positions=14599405
+IDXB bucket=1 mode=gpu full=0 n=14599405 unique=3896462 prepare_ms=17.162 register_ms=12.145 group_ms=168.408 bbhash_ms=163.296 lookup_ms=345.610 scatter_ms=318.778 verify_ms=4670.333 total_ms=5681.563
+GPUIDX bucket=1 n=14599405 unique=3896462 full=0 batches=1 capacity=448897546 wait_ms=63.466 plan_ms=6.683 hist_ms=0.000 h2d_ms=4.279 unpack_ms=0.946 sort_ms=4.613 rle_ms=0.326 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=49.127 free_ms=9.630 gpu_total_ms=139.071 h2d_bytes=105845696 d2h_bytes=147966936 device_used_peak_mib=984 final_hash_keys=0
+IDXVERIFY bucket=0 n=19052761 unique=4335156 full=0 result=OK locator_bytes=0 startpos=4335157 kmercheck=4335156 positions=19052761
+IDXB bucket=0 mode=gpu full=0 n=19052761 unique=4335156 prepare_ms=22.012 register_ms=19.045 group_ms=355.879 bbhash_ms=190.079 lookup_ms=429.946 scatter_ms=452.443 verify_ms=5759.204 total_ms=7206.615
+GPUIDX bucket=0 n=19052761 unique=4335156 full=0 batches=1 capacity=448897546 wait_ms=218.954 plan_ms=9.715 hist_ms=0.000 h2d_ms=5.583 unpack_ms=1.203 sort_ms=6.338 rle_ms=0.405 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=62.814 free_ms=9.615 gpu_total_ms=314.629 h2d_bytes=138132520 d2h_bytes=187103336 device_used_peak_mib=1090 final_hash_keys=0
+IDXVERIFY bucket=3 n=19002275 unique=4431621 full=0 result=OK locator_bytes=0 startpos=4431622 kmercheck=4431621 positions=19002275
+IDXB bucket=3 mode=gpu full=0 n=19002275 unique=4431621 prepare_ms=21.812 register_ms=15.608 group_ms=261.671 bbhash_ms=193.178 lookup_ms=439.771 scatter_ms=455.019 verify_ms=5849.775 total_ms=7218.939
+GPUIDX bucket=3 n=19002275 unique=4431621 full=0 batches=1 capacity=448897546 wait_ms=133.663 plan_ms=7.242 hist_ms=0.000 h2d_ms=5.566 unpack_ms=1.201 sort_ms=5.984 rle_ms=0.403 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=60.557 free_ms=9.623 gpu_total_ms=224.240 h2d_bytes=137766504 d2h_bytes=187471168 device_used_peak_mib=1090 final_hash_keys=0
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/c3-gpu-group-verify/chr22-384-p-physical-t04-r01/alignment.gaf
+Align
+Alignment finished
+Input reads: 384 (3182374bp)
+Seeds found: 15413041
+Seeds extended: 1920
+Reads with a seed: 384 (3182374bp)
+Reads with an alignment: 384 (3094456bp)
+Alignments: 2902 (4431275bp) (1643 additional alignments discarded)
+End-to-end alignments: 77 (497902bp)

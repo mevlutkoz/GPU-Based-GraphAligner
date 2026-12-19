@@ -1,0 +1,12 @@
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=1984 pipeline=full cache=1 init_ms=91.351
+single record [full]               n=1         u=1         full=1 batches=1 final_hash=0 hits=0 misses=29   FAIL: startPos[1] 0 != 1
+single record [group]              n=1         u=1         full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+two records same key [full]        n=2         u=1         full=1 batches=1 final_hash=0 hits=20 misses=9   FAIL: startPos[1] 0 != 2
+two records same key [group]       n=2         u=1         full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+all distinct (u = n) [full]        n=1000      u=1000      full=1 batches=1 final_hash=0 hits=2 misses=27   FAIL: startPos[959] 958 != 959
+all distinct (u = n) [group]       n=1000      u=1000      full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+all distinct (u = n) [multi-batch] n=1000      u=1000      full=0 batches=7 final_hash=0 hits=7 misses=5 OK
+one key repeated [full]            n=5000      u=1         full=1 batches=1 final_hash=0 hits=4 misses=25   FAIL: startPos[1] 0 != 5000
+one key repeated [group]           n=5000      u=1         full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+GPUIDX CUDA error cudaDeviceSynchronize() at /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g8-review/mut/corrupt_rank+no_rank_guard+no_scatter_range+no_error_check/gpu/src/GpuIndex.cu:1255: an illegal memory access was encountered
+timeout: izlenen komut çekirdeği dökümledi

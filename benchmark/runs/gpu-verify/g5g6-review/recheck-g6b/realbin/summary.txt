@@ -1,0 +1,10 @@
+err_invalid_then_lstar original rc=1 :: Error in the graph: h format with:
+err_invalid_then_lstar fast rc=1 :: Error in the graph: h format with:
+err_invalid_then_snostar original rc=1 :: Error in the graph: .overlap() == 0
+err_invalid_then_snostar fast rc=1 :: Error in the graph: .overlap() == 0
+err_invalid_then_stol original rc=1 :: Error in the graph: h format with:
+err_invalid_then_stol fast rc=1 :: Error in the graph: h format with:
+err_invalid_then_assert original rc=1 :: Error in the graph: h format with:
+err_invalid_then_assert fast rc=1 :: 
+err_lstar_then_invalid original rc=1 :: Error in the graph: Unspecified edge overlaps (*) are not supported
+err_lstar_then_invalid fast rc=1 :: Error in the graph: Unspecified edge overlaps (*) are not supported

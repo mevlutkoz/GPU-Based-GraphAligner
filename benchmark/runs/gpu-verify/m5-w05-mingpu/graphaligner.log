@@ -1,0 +1,38 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/m5-w05-mingpu/w05.gfa
+Build alignment graph
+Build minimizer seeder from the graph
+GAINDEX mode=gpu verify=1 buckets=2
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=411 pipeline=full init_ms=188.463
+MINSTREAM nodes=12 positions=6668 invalid=12 slots=104 bytes=4320 build_ms=0.2
+MINSTREAMCHECK positions=6656 sequence_mismatch=0 mapping_mismatch=0 separator_mismatch=0 check_ms=0.2 result=OK
+GPUMIN chunks=1 chunk_records=1852 records=1852 h2d_ms=0.1 count_ms=0.1 alloc_ms=0.2 plan_ms=0.5 gen_ms=0.1 partition_ms=0.0 pack_ms=0.0 d2h_ms=0.0 merge_ms=0.1 free_ms=0.2 total_ms=1.8 h2d_bytes=4320 d2h_bytes=9968 device_used_peak_mib=415
+MINORDER bucket=0 gpu=939 cpu=939 result=OK
+MINORDER bucket=1 gpu=913 cpu=913 result=OK
+MINGEN mode=gpu buckets=2 records=1852 stream_ms=0.2 generate_ms=1.8 total_ms=2.7
+MINVERIFY bucket=1 upstream=913 candidate=913 first_difference=0 verify_ms=0.1 result=OK
+IDXVERIFY bucket=1 n=913 unique=737 full=1 result=OK locator_bytes=1556 startpos=738 kmercheck=737 positions=913
+IDXB bucket=1 mode=gpu full=1 n=913 unique=737 prepare_ms=0.000 register_ms=1.360 group_ms=6.467 bbhash_ms=0.007 lookup_ms=0.000 scatter_ms=0.000 verify_ms=3.023 total_ms=9.507
+GPUIDX bucket=1 n=913 unique=737 full=1 batches=1 capacity=451215882 wait_ms=0.000 plan_ms=0.181 hist_ms=0.000 h2d_ms=0.016 unpack_ms=0.750 sort_ms=0.029 rle_ms=0.042 mphf_ms=0.666 place_ms=0.085 pack_ms=0.022 d2h_ms=0.027 free_ms=3.279 gpu_total_ms=5.100 h2d_bytes=4912 d2h_bytes=6560 device_used_peak_mib=591 final_hash_keys=0
+MINVERIFY bucket=0 upstream=939 candidate=939 first_difference=0 verify_ms=0.1 result=OK
+IDXVERIFY bucket=0 n=939 unique=758 full=1 result=OK locator_bytes=1556 startpos=759 kmercheck=758 positions=939
+IDXB bucket=0 mode=gpu full=1 n=939 unique=758 prepare_ms=0.000 register_ms=1.386 group_ms=5.562 bbhash_ms=0.004 lookup_ms=0.000 scatter_ms=0.000 verify_ms=2.914 total_ms=8.488
+GPUIDX bucket=0 n=939 unique=758 full=1 batches=1 capacity=451215882 wait_ms=0.000 plan_ms=0.177 hist_ms=0.000 h2d_ms=0.015 unpack_ms=0.009 sort_ms=0.016 rle_ms=0.013 mphf_ms=0.579 place_ms=0.039 pack_ms=0.010 d2h_ms=0.030 free_ms=3.276 gpu_total_ms=4.170 h2d_bytes=5056 d2h_bytes=6704 device_used_peak_mib=591 final_hash_keys=0
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/m5-w05-mingpu/alignment.gaf
+Align
+Alignment finished
+Input reads: 4 (6528bp)
+Seeds found: 2003
+Seeds extended: 4
+Reads with a seed: 4 (6528bp)
+Reads with an alignment: 4 (6528bp)
+Alignments: 4 (6528bp)
+End-to-end alignments: 4 (6528bp)

@@ -1,0 +1,6 @@
+Waiting for timing, A0 and cross-check logs.
+cpu-controlled: 67 distinct trials, 15 conditions, 6.8.0-149-generic; CSV, JSON, GAF and phase markers match
+cpu-profile-a0: 2 distinct trials, 2 conditions, 6.8.0-149-generic; CSV, JSON, GAF and phase markers match
+/home/ubuntu/Masaüstü/moolut/benchmark/GraphAligner_CPU_GPU_Benchmark.xlsx
+/home/ubuntu/Masaüstü/moolut/benchmark/GraphAligner_CPU_Ozet.xlsx
+Export exit status: 0

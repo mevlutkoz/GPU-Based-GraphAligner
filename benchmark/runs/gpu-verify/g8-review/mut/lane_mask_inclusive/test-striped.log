@@ -1,0 +1,58 @@
+uniform                            k=15 w=20 buckets= 20 positions=    606195 records=   123872 chunks=   1 retries=0 busy_ms=0.39 result=FAIL
+uniform multi-chunk                k=15 w=20 buckets= 20 positions=    606195 records=   123872 chunks= 136 retries=0 busy_ms=4.93 result=FAIL
+low entropy (ties)                 k=15 w=20 buckets= 20 positions=    227689 records=    77815 chunks=   1 retries=0 busy_ms=0.29 result=FAIL
+low entropy multi-chunk            k=15 w=20 buckets=  7 positions=    227689 records=    77815 chunks=  42 retries=0 busy_ms=1.69 result=FAIL
+ambiguous N/R                      k=15 w=20 buckets= 20 positions=    396732 records=    43192 chunks=   1 retries=0 busy_ms=0.34 result=FAIL
+short nodes (< W, = W)             k=15 w=20 buckets= 20 positions=     41544 records=     1089 chunks=   1 retries=0 busy_ms=0.14 result=FAIL
+long node                          k=15 w=20 buckets= 20 positions=    208001 records=    63093 chunks=  14 retries=0 busy_ms=1.88 result=FAIL
+one bucket                         k=15 w=20 buckets=  1 positions=    606195 records=   123872 chunks=   1 retries=0 busy_ms=1.63 result=FAIL
+256 buckets                        k=15 w=20 buckets=256 positions=    396732 records=    43192 chunks=   1 retries=0 busy_ms=0.58 result=FAIL
+k=16 w=32                          k=16 w=32 buckets= 20 positions=    396732 records=    12629 chunks=   1 retries=0 busy_ms=2.29 result=FAIL
+k=11 w=11 (window of one k-mer)    k=11 w=11 buckets= 13 positions=    227689 records=   161602 chunks=   1 retries=0 busy_ms=0.21 result=FAIL
+k=5 w=9                            k= 5 w= 9 buckets=  3 positions=    396732 records=    75536 chunks=   1 retries=0 busy_ms=0.30 result=FAIL
+k=12 w=30                          k=12 w=30 buckets= 20 positions=    227689 records=    65952 chunks=  24 retries=0 busy_ms=5.69 result=FAIL
+sync: uniform multi-chunk          k=15 w=20 buckets= 20 positions=    606195 records=   123872 chunks= 136 retries=0 busy_ms=11.56 result=FAIL
+sync: low entropy multi-chunk      k=15 w=20 buckets=  7 positions=    227689 records=    77815 chunks=  42 retries=0 busy_ms=2.00 result=FAIL
+sync: ambiguous                    k=15 w=20 buckets= 20 positions=    396732 records=    43192 chunks=   1 retries=0 busy_ms=0.29 result=FAIL
+GPUMIN fallback reason=unsupported_parameters k=15 w=14 buckets=20 widths=30+33
+fallback w < k                     k=15 w=14 buckets= 20 fallback=unsupported_parameters result=OK
+GPUMIN fallback reason=unsupported_parameters k=0 w=20 buckets=20 widths=30+33
+fallback k = 0                     k= 0 w=20 buckets= 20 fallback=unsupported_parameters result=OK
+GPUMIN fallback reason=unsupported_parameters k=17 w=20 buckets=20 widths=34+30
+fallback k = 17                    k=17 w=20 buckets= 20 fallback=unsupported_parameters result=OK
+GPUMIN fallback reason=unsupported_parameters k=15 w=33 buckets=20 widths=30+33
+fallback w = 33                    k=15 w=33 buckets= 20 fallback=unsupported_parameters result=OK
+GPUMIN fallback reason=unsupported_parameters k=15 w=20 buckets=257 widths=30+33
+fallback 257 buckets               k=15 w=20 buckets=257 fallback=unsupported_parameters result=OK
+GPUMIN fallback reason=unsupported_parameters k=15 w=20 buckets=0 widths=30+33
+fallback 0 buckets                 k=15 w=20 buckets=  0 fallback=unsupported_parameters result=OK
+GPUMIN fallback reason=unsupported_parameters k=15 w=20 buckets=20 widths=30+35
+fallback widths > 64               k=15 w=20 buckets= 20 fallback=unsupported_parameters result=OK
+GPUMIN fallback reason=unsupported_parameters k=15 w=20 buckets=20 widths=29+33
+fallback key width < 2k            k=15 w=20 buckets= 20 fallback=unsupported_parameters result=OK
+GPUMIN fallback reason=empty_stream k=15 w=20 buckets=20 widths=30+33
+fallback empty stream              k=15 w=20 buckets= 20 fallback=empty_stream result=OK
+GPUMIN test fault injection: skip=0 count=1
+GPUMIN fallback reason=device_memory_stream k=15 w=20 buckets=20 widths=30+33
+OOM on the resident stream         k=15 w=20 buckets= 20 fallback=device_memory_stream result=OK
+GPUMIN test fault injection: skip=8 count=1
+GPUMIN out of memory for the chunk buffers: retrying with 33554432 records per chunk
+OOM once on chunk buffers: retry   k=15 w=20 buckets= 20 positions=    606195 records=   123872 chunks=   1 retries=1 busy_ms=0.44 result=FAIL
+GPUMIN test fault injection: skip=8 count=3
+GPUMIN out of memory for the chunk buffers: retrying with 33554432 records per chunk
+GPUMIN out of memory for the chunk buffers: retrying with 16777216 records per chunk
+GPUMIN out of memory for the chunk buffers: retrying with 8388608 records per chunk
+OOM 3x on chunk buffers: retry     k=15 w=20 buckets= 20 positions=    227689 records=    77815 chunks=   1 retries=3 busy_ms=0.24 result=FAIL
+GPUMIN test fault injection: skip=8 count=100000
+GPUMIN out of memory for the chunk buffers: retrying with 33554432 records per chunk
+GPUMIN out of memory for the chunk buffers: retrying with 16777216 records per chunk
+GPUMIN out of memory for the chunk buffers: retrying with 8388608 records per chunk
+GPUMIN out of memory for the chunk buffers: retrying with 4194304 records per chunk
+GPUMIN out of memory for the chunk buffers: retrying with 2097152 records per chunk
+GPUMIN out of memory for the chunk buffers: retrying with 1048576 records per chunk
+GPUMIN out of memory for the chunk buffers: retrying with 524288 records per chunk
+GPUMIN fallback reason=device_memory_chunks k=15 w=20 buckets=20 widths=30+33
+OOM always on chunk buffers        k=15 w=20 buckets= 20 fallback=device_memory_chunks result=OK
+mixed 21M positions                k=15 w=20 buckets= 20 positions=  19223204 records=  4955711 chunks=   1 retries=0 busy_ms=7.28 result=FAIL
+mixed 21M positions multi-chunk    k=15 w=20 buckets=  8 positions=  19223204 records=  4955711 chunks=  50 retries=0 busy_ms=7.78 result=FAIL
+FAILED (20 failures)

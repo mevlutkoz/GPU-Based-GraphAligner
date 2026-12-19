@@ -1,0 +1,3 @@
+cpu-baseline: 29 distinct trials, 12 conditions, 6.8.0-124-generic; CSV, JSON, GAF and phase markers match
+cpu-postreboot: 6 distinct trials, 2 conditions, 6.8.0-149-generic; CSV, JSON, GAF and phase markers match
+cpu-full-postreboot: 6 distinct trials, 2 conditions, 6.8.0-149-generic; CSV, JSON, GAF and phase markers match

@@ -1,0 +1,6 @@
+// reviewer stub: GaGraphBuild.h only needs AlignmentGraph and GfaGraph from here (no vg protobuf)
+#ifndef BigraphToDigraph_h
+#define BigraphToDigraph_h
+#include "AlignmentGraph.h"
+#include "GfaGraph.h"
+#endif

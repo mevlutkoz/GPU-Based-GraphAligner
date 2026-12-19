@@ -1,0 +1,35 @@
+{
+  "chr22-384": {
+    "graph": "chr22_graph",
+    "reads": "chr22_reads_384",
+    "repetitions": 3,
+    "configurations": [
+      ["p-physical", 1, "0,2,4,6,8,10,12,14"],
+      ["p-physical", 2, "0,2,4,6,8,10,12,14"],
+      ["p-physical", 4, "0,2,4,6,8,10,12,14"],
+      ["p-physical", 8, "0,2,4,6,8,10,12,14"],
+      ["p-and-e-physical", 12, "0,2,4,6,8,10,12,14,16,17,18,19"],
+      ["p-smt", 16, "0-15"],
+      ["all", 20, "0-19"]
+    ]
+  },
+  "chr22-1536": {
+    "graph": "chr22_graph",
+    "reads": "chr22_reads_1536",
+    "repetitions": 2,
+    "configurations": [
+      ["p-physical", 4, "0,2,4,6,8,10,12,14"],
+      ["p-physical", 8, "0,2,4,6,8,10,12,14"],
+      ["all", 20, "0-19"]
+    ]
+  },
+  "full-339": {
+    "graph": "full_graph",
+    "reads": "pilot_reads",
+    "repetitions": 1,
+    "configurations": [
+      ["p-physical", 8, "0,2,4,6,8,10,12,14"],
+      ["all", 20, "0-19"]
+    ]
+  }
+}

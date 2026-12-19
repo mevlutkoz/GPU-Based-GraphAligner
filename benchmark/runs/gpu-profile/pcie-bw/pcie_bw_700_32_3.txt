@@ -1,0 +1,7 @@
+PCIEBW kind=cudaMallocHost dir=h2d bytes=734003200 chunk=33554432 reps=3 best_gbps=24.35 mean_gbps=24.09
+PCIEBW kind=cudaMallocHost dir=d2h bytes=734003200 chunk=33554432 reps=3 best_gbps=26.22 mean_gbps=25.39
+PCIEBW kind=pageable_touched dir=h2d bytes=734003200 chunk=33554432 reps=3 best_gbps=10.36 mean_gbps=9.78
+PCIEBW kind=pageable_touched dir=d2h bytes=734003200 chunk=33554432 reps=3 best_gbps=9.78 mean_gbps=9.52
+PCIEBW register_ms=33.2 bytes=734003200
+PCIEBW kind=hostRegister dir=h2d bytes=734003200 chunk=33554432 reps=3 best_gbps=24.71 mean_gbps=19.89
+PCIEBW kind=hostRegister dir=d2h bytes=734003200 chunk=33554432 reps=3 best_gbps=25.90 mean_gbps=24.83

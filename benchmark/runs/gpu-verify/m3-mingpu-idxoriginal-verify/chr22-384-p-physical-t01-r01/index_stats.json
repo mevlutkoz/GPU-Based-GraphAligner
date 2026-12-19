@@ -1,0 +1,57 @@
+{
+  "idxb": [],
+  "gpuidx": [],
+  "verify_ok": 0,
+  "verify_fail": [],
+  "mode_line": "GAINDEX mode=original verify=0 buckets=1",
+  "gpu_init": null,
+  "minimizer": {
+    "stream": {
+      "nodes": 173300,
+      "positions": 233351418,
+      "invalid": 173300,
+      "slots": 3741754,
+      "bytes": 149968974,
+      "build_ms": 149.7
+    },
+    "stream_check": {
+      "positions": 233178118,
+      "sequence_mismatch": 0,
+      "mapping_mismatch": 0,
+      "separator_mismatch": 0,
+      "check_ms": 2842.8,
+      "result": "OK"
+    },
+    "gen": {
+      "mode": "gpu",
+      "buckets": 1,
+      "records": 66391601,
+      "stream_ms": 149.7,
+      "generate_ms": 662.9,
+      "total_ms": 9628.5
+    },
+    "gpu": {
+      "chunks": 1,
+      "chunk_records": 66391601,
+      "records": 66391601,
+      "h2d_ms": 254.9,
+      "count_ms": 35.6,
+      "alloc_ms": 131.2,
+      "plan_ms": 97.2,
+      "gen_ms": 42.5,
+      "partition_ms": 3.9,
+      "pack_ms": 5.1,
+      "d2h_ms": 21.1,
+      "merge_ms": 29.7,
+      "free_ms": 41.3,
+      "total_ms": 662.9,
+      "h2d_bytes": 149968974,
+      "d2h_bytes": 481339112,
+      "device_used_peak_mib": 2167
+    },
+    "verify_ok": 1,
+    "order_ok": 1,
+    "fail": []
+  },
+  "totals": {}
+}

@@ -1,0 +1,3 @@
+original log           -> ('accept', 0, 0)
+live_bytes=4096        -> ('REJECT(leak)', 4096, 0)
+summary line removed   -> ('accept', None, 0)

@@ -1,0 +1,36 @@
+GBUILDFAST threads=20 bigraph_nodes=6100 intermediates=15962 normal_dinodes=12898 ambiguous_dinodes=13150 count_ms=1.3 size_ms=0.6 fill_ms=3.1 total_ms=5.0
+GBUILDVERIFY field=intermediateInEdges FAIL first mismatch at 2716
+GBUILDVERIFY field=intermediateOutEdges FAIL first mismatch at 2714
+GBUILDVERIFY stage=nodes result=FAIL bigraph_nodes=6100 intermediates=15962 normal_dinodes=12898 ambiguous_dinodes=13150
+GBUILDVERIFY field=componentNumber FAIL first mismatch at 1269
+GBUILDVERIFY field=intermediateInEdges FAIL first mismatch at 1270
+GBUILDVERIFY field=intermediateOutEdges FAIL first mismatch at 1269
+GBUILDVERIFY stage=finalize result=FAIL bigraph_nodes=6100 intermediates=15962 normal_dinodes=12898 ambiguous_dinodes=13150
+GBUILDFAST threads=20 bigraph_nodes=6100 intermediates=16024 normal_dinodes=13025 ambiguous_dinodes=13062 count_ms=1.2 size_ms=0.1 fill_ms=3.1 total_ms=4.3
+GBUILDVERIFY field=intermediateInEdges FAIL first mismatch at 2706
+GBUILDVERIFY field=intermediateOutEdges FAIL first mismatch at 2704
+GBUILDVERIFY stage=nodes result=FAIL bigraph_nodes=6100 intermediates=16024 normal_dinodes=13025 ambiguous_dinodes=13062
+GBUILDVERIFY field=componentNumber FAIL first mismatch at 1301
+GBUILDVERIFY field=intermediateInEdges FAIL first mismatch at 1302
+GBUILDVERIFY field=intermediateOutEdges FAIL first mismatch at 1301
+GBUILDVERIFY stage=finalize result=FAIL bigraph_nodes=6100 intermediates=16024 normal_dinodes=13025 ambiguous_dinodes=13062
+GBUILDFAST threads=20 bigraph_nodes=400 intermediates=561 normal_dinodes=307 ambiguous_dinodes=525 count_ms=0.3 size_ms=0.0 fill_ms=0.5 total_ms=0.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=400 intermediates=561 normal_dinodes=307 ambiguous_dinodes=525
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=400 intermediates=561 normal_dinodes=307 ambiguous_dinodes=525
+MISMATCH stage=nodes field=intermediateInEdges
+MISMATCH stage=nodes field=intermediateOutEdges
+REVIEWCMP stage=nodes result=FAIL bigraph=6100 intermediates=15962 normal=12898 ambiguous=13150
+MISMATCH stage=finalize field=componentNumber
+MISMATCH stage=finalize field=intermediateInEdges
+MISMATCH stage=finalize field=intermediateOutEdges
+REVIEWCMP stage=finalize result=FAIL bigraph=6100 intermediates=15962 normal=12898 ambiguous=13150
+MISMATCH stage=nodes field=intermediateInEdges
+MISMATCH stage=nodes field=intermediateOutEdges
+REVIEWCMP stage=nodes result=FAIL bigraph=6100 intermediates=16024 normal=13025 ambiguous=13062
+MISMATCH stage=finalize field=componentNumber
+MISMATCH stage=finalize field=intermediateInEdges
+MISMATCH stage=finalize field=intermediateOutEdges
+REVIEWCMP stage=finalize result=FAIL bigraph=6100 intermediates=16024 normal=13025 ambiguous=13062
+REVIEWCMP stage=nodes result=OK bigraph=400 intermediates=561 normal=307 ambiguous=525
+REVIEWCMP stage=finalize result=OK bigraph=400 intermediates=561 normal=307 ambiguous=525
+REVIEW total_mismatches=10

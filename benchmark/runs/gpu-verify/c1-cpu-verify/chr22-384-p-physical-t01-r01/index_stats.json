@@ -1,0 +1,38 @@
+{
+  "idxb": [
+    {
+      "bucket": 0,
+      "mode": "cpu",
+      "full": 0,
+      "n": 66391601,
+      "unique": 16531924,
+      "prepare_ms": 0.0,
+      "register_ms": 0.0,
+      "group_ms": 5632.943,
+      "bbhash_ms": 812.936,
+      "lookup_ms": 1588.272,
+      "scatter_ms": 1532.773,
+      "verify_ms": 21149.631,
+      "total_ms": 30783.017
+    }
+  ],
+  "gpuidx": [],
+  "verify_ok": 1,
+  "verify_fail": [],
+  "mode_line": "GAINDEX mode=cpu verify=1 buckets=1",
+  "gpu_init": null,
+  "totals": {
+    "idxb_full_sum": 0,
+    "idxb_n_sum": 66391601,
+    "idxb_unique_sum": 16531924,
+    "idxb_prepare_ms_sum": 0.0,
+    "idxb_register_ms_sum": 0.0,
+    "idxb_group_ms_sum": 5632.943,
+    "idxb_bbhash_ms_sum": 812.936,
+    "idxb_lookup_ms_sum": 1588.272,
+    "idxb_scatter_ms_sum": 1532.773,
+    "idxb_verify_ms_sum": 21149.631,
+    "idxb_total_ms_sum": 30783.017,
+    "idxb_total_ms_max": 30783.017
+  }
+}

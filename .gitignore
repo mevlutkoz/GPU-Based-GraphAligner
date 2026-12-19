@@ -1,0 +1,38 @@
+# Conda ortamları (yeniden kurulabilir)
+.graphaligner-build-env/
+.graphaligner-cuda-env/
+.graphaligner-env/
+.graphaligner-nsys-env/
+
+# Büyük ham veri: README'deki bağlantılardan indirilir
+/hprc-v2.0-mc-chm13.sv.gfa.gz
+/data/**
+!/data/HG00096/
+!/data/HG00096/HG00096.chr22-20000001-20100000.fa.gz
+
+# Derlenmiş ikililer (SHA-256'ları environment.json / *.sha256 içinde)
+*.gpu
+*.cpu
+*.a0
+*.o
+
+# GAF çıktıları depoda yalnız .gaf.gz olarak tutulur
+*.gaf
+
+# Yerel / geçici
+.claude/
+__pycache__/
+*.pyc
+AGENTS.md
+benchmark/gpu/test/gfaload/load_assess
+
+# Test ve doğrulama ikilileri (kaynaktan derlenir)
+benchmark/gpu/test/hostreg/hostreg
+benchmark/gpu/test/pcie/pcie_bw
+benchmark/runs/**/cmp
+benchmark/runs/**/load_assess
+benchmark/runs/**/maxcount_test
+benchmark/runs/**/nodeoffsets_test
+benchmark/runs/**/test_gpu_index
+benchmark/runs/**/test_gpu_minimizer
+benchmark/runs/**/third_party/

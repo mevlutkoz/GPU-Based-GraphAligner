@@ -1,0 +1,28 @@
+GBUILDFAST threads=20 bigraph_nodes=6100 intermediates=15962 normal_dinodes=12898 ambiguous_dinodes=13150 count_ms=1.4 size_ms=0.8 fill_ms=3.3 total_ms=5.5
+GBUILDVERIFY field=nodeSequences FAIL first mismatch at 1
+GBUILDVERIFY stage=nodes result=FAIL bigraph_nodes=6100 intermediates=15962 normal_dinodes=12898 ambiguous_dinodes=13150
+GBUILDVERIFY field=nodeSequences FAIL first mismatch at 1
+GBUILDVERIFY stage=finalize result=FAIL bigraph_nodes=6100 intermediates=15962 normal_dinodes=12898 ambiguous_dinodes=13150
+GBUILDFAST threads=20 bigraph_nodes=6100 intermediates=16024 normal_dinodes=13025 ambiguous_dinodes=13062 count_ms=1.2 size_ms=0.1 fill_ms=2.5 total_ms=3.9
+GBUILDVERIFY field=nodeSequences FAIL first mismatch at 1
+GBUILDVERIFY stage=nodes result=FAIL bigraph_nodes=6100 intermediates=16024 normal_dinodes=13025 ambiguous_dinodes=13062
+GBUILDVERIFY field=nodeSequences FAIL first mismatch at 1
+GBUILDVERIFY stage=finalize result=FAIL bigraph_nodes=6100 intermediates=16024 normal_dinodes=13025 ambiguous_dinodes=13062
+GBUILDFAST threads=20 bigraph_nodes=400 intermediates=561 normal_dinodes=307 ambiguous_dinodes=525 count_ms=0.4 size_ms=0.0 fill_ms=0.5 total_ms=0.8
+GBUILDVERIFY field=nodeSequences FAIL first mismatch at 1
+GBUILDVERIFY stage=nodes result=FAIL bigraph_nodes=400 intermediates=561 normal_dinodes=307 ambiguous_dinodes=525
+GBUILDVERIFY field=nodeSequences FAIL first mismatch at 1
+GBUILDVERIFY stage=finalize result=FAIL bigraph_nodes=400 intermediates=561 normal_dinodes=307 ambiguous_dinodes=525
+MISMATCH stage=nodes field=nodeSequences
+REVIEWCMP stage=nodes result=FAIL bigraph=6100 intermediates=15962 normal=12898 ambiguous=13150
+MISMATCH stage=finalize field=nodeSequences
+REVIEWCMP stage=finalize result=FAIL bigraph=6100 intermediates=15962 normal=12898 ambiguous=13150
+MISMATCH stage=nodes field=nodeSequences
+REVIEWCMP stage=nodes result=FAIL bigraph=6100 intermediates=16024 normal=13025 ambiguous=13062
+MISMATCH stage=finalize field=nodeSequences
+REVIEWCMP stage=finalize result=FAIL bigraph=6100 intermediates=16024 normal=13025 ambiguous=13062
+MISMATCH stage=nodes field=nodeSequences
+REVIEWCMP stage=nodes result=FAIL bigraph=400 intermediates=561 normal=307 ambiguous=525
+MISMATCH stage=finalize field=nodeSequences
+REVIEWCMP stage=finalize result=FAIL bigraph=400 intermediates=561 normal=307 ambiguous=525
+REVIEW total_mismatches=6

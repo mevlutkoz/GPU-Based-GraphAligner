@@ -1,0 +1,81 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r01
+Finished chr22-1536-all-t20-r01: 28.0 s, 1.75 GiB
+  index: verify_ok=0 
+Starting full-339-p-physical-t08-r01
+Finished full-339-p-physical-t08-r01: 460.4 s, 31.02 GiB
+  index: verify_ok=0 
+Starting full-339-all-t20-r01
+Finished full-339-all-t20-r01: 348.7 s, 30.19 GiB
+  index: verify_ok=0 
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r01
+Finished chr22-1536-all-t20-r01: 27.0 s, 1.72 GiB
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=11473.2
+Starting full-339-all-t20-r01
+Finished full-339-all-t20-r01: 239.2 s, 46.29 GiB
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=553698.6
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r01
+Finished chr22-1536-all-t20-r01: 26.6 s, 1.79 GiB
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=788 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=3621.9 idxb_full_sum=20 idxb_group_ms_sum=4225.1
+Starting full-339-p-physical-t08-r01
+Finished full-339-p-physical-t08-r01: 214.6 s, 29.89 GiB
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=10892 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=24057.9 idxb_full_sum=8 idxb_group_ms_sum=30762.6
+Starting full-339-all-t20-r01
+Finished full-339-all-t20-r01: 191.0 s, 29.13 GiB
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=4516 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=61050.1 idxb_full_sum=20 idxb_group_ms_sum=75821.6
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r02
+Finished chr22-1536-all-t20-r02: 27.5 s, 1.73 GiB
+  index: verify_ok=0 
+Starting full-339-p-physical-t08-r02
+Finished full-339-p-physical-t08-r02: 454.7 s, 31.02 GiB
+  index: verify_ok=0 
+Starting full-339-all-t20-r02
+Finished full-339-all-t20-r02: 348.2 s, 30.20 GiB
+  index: verify_ok=0 
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r02
+Finished chr22-1536-all-t20-r02: 27.0 s, 1.71 GiB
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=11346.7
+Starting full-339-all-t20-r02
+Finished full-339-all-t20-r02: 238.2 s, 46.25 GiB
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=547722.2
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r02
+Finished chr22-1536-all-t20-r02: 26.5 s, 1.79 GiB
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=778 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=3430.7 idxb_full_sum=20 idxb_group_ms_sum=4166.4
+Starting full-339-p-physical-t08-r02
+Finished full-339-p-physical-t08-r02: 214.0 s, 29.87 GiB
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=10902 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=24522.8 idxb_full_sum=8 idxb_group_ms_sum=30758.8
+Starting full-339-all-t20-r02
+Finished full-339-all-t20-r02: 191.7 s, 28.94 GiB
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=4520 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=58405.6 idxb_full_sum=20 idxb_group_ms_sum=73472.8
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r03
+Finished chr22-1536-all-t20-r03: 27.4 s, 1.72 GiB
+  index: verify_ok=0 
+Starting full-339-p-physical-t08-r03
+Finished full-339-p-physical-t08-r03: 453.8 s, 31.03 GiB
+  index: verify_ok=0 
+Starting full-339-all-t20-r03
+Finished full-339-all-t20-r03: 346.7 s, 30.24 GiB
+  index: verify_ok=0 
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r03
+Finished chr22-1536-all-t20-r03: 27.0 s, 1.70 GiB
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=11473.2
+Starting full-339-all-t20-r03
+Finished full-339-all-t20-r03: 238.2 s, 46.00 GiB
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=553716.7
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r03
+Finished chr22-1536-all-t20-r03: 26.8 s, 1.80 GiB
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=793 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=3567.9 idxb_full_sum=20 idxb_group_ms_sum=4188.6
+Starting full-339-p-physical-t08-r03
+Finished full-339-p-physical-t08-r03: 214.1 s, 29.87 GiB
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=10911 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=24513.5 idxb_full_sum=8 idxb_group_ms_sum=30806.2
+Starting full-339-all-t20-r03
+Finished full-339-all-t20-r03: 191.6 s, 29.04 GiB
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=4543 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=59030.4 idxb_full_sum=20 idxb_group_ms_sum=74194.7

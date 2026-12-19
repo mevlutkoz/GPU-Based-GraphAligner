@@ -1,0 +1,40 @@
+{
+  "idxb": [],
+  "gpuidx": [],
+  "verify_ok": 0,
+  "verify_fail": [],
+  "mode_line": "GAINDEX mode=original verify=0 buckets=20",
+  "gpu_init": null,
+  "minimizer": {
+    "stream": null,
+    "stream_check": null,
+    "gen": null,
+    "gpu": null,
+    "verify_ok": 0,
+    "order_ok": 0,
+    "fail": []
+  },
+  "graphbuild": {
+    "fast": null,
+    "laps": {
+      "gg_load_gfa": 635.6,
+      "gb_breakpoints": 8.4,
+      "gb_add_nodes": 2243.3,
+      "gb_add_edges": 16.3,
+      "fin_asserts_pre": 3.0,
+      "fin_renumber_ambiguous": 0.3,
+      "fin_dinode_mapping": 0.4,
+      "fin_component_order": 7.7,
+      "fin_find_chains": 108.0,
+      "fin_sparsen_components": 12.4,
+      "fin_replace_edges": 17.4,
+      "fin_asserts_post": 74.9,
+      "gb_finalize": 224.2,
+      "gg_build_from_gfa": 2493.9,
+      "gg_get_graph_total": 3132.2
+    },
+    "verify_ok": 0,
+    "fail": []
+  },
+  "totals": {}
+}

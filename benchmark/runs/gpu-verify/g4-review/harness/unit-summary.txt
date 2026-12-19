@@ -1,0 +1,10 @@
+t=1 seed=1 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0
+t=1 seed=2 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0
+t=1 seed=3 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0
+t=1 seed=4 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0
+t=1 seed=5 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0
+t=20 seed=1 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0
+t=20 seed=2 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0
+t=20 seed=3 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0
+t=20 seed=4 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0
+t=20 seed=5 exit=0 82 reviewOK 0 reviewFAIL 82 engOK 0 engFAIL | REVIEW total_mismatches=0

@@ -1,0 +1,7 @@
+GBUILDFAST threads=20 bigraph_nodes=6100 intermediates=15962 normal_dinodes=12898 ambiguous_dinodes=13150 count_ms=1.6 size_ms=0.6 fill_ms=2.3 total_ms=4.6
+GBUILDVERIFY field=intermediateDinodesStart FAIL first mismatch at 2
+GBUILDVERIFY stage=nodes result=FAIL bigraph_nodes=6100 intermediates=15962 normal_dinodes=12898 ambiguous_dinodes=13150
+MISMATCH stage=nodes field=intermediateDinodesStart
+REVIEWCMP stage=nodes result=FAIL bigraph=6100 intermediates=15962 normal=12898 ambiguous=13150
+src/AlignmentGraph.cpp:520: Assertion '!firstOfIntermediates.get(intermediateDinodesStart[i])' failed. Read: . Seed: 0+,0,0,0
+terminate called after throwing an instance of 'ThreadReadAssertion::AssertionFailure'

@@ -1,0 +1,5 @@
+cut30.gfa.gz | upstream: ONE graph nodes=888 edges=0 bp=177518 digest=ec28c6463b32c40a | fast: error std::runtime_error: truncated gzip input
+cut50.gfa.gz | upstream: ONE graph nodes=1490 edges=0 bp=297969 digest=20d45e24701ff9ed | fast: error std::runtime_error: truncated gzip input
+cut70.gfa.gz | upstream: ONE graph nodes=2094 edges=0 bp=418764 digest=a69aab26c66b309e | fast: error std::runtime_error: truncated gzip input
+cut90.gfa.gz | upstream: ONE graph nodes=2699 edges=0 bp=539618 digest=a7aeeb918364757d | fast: error std::runtime_error: truncated gzip input
+full.gfa.gz | upstream: ONE graph nodes=3000 edges=0 bp=600000 digest=a4438eab3e675b94 | fast: graph nodes=3000 edges=0 bp=600000 digest=a4438eab3e675b94

@@ -1,0 +1,67 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g5g6-review/synthetic/seed101/graph.gfa
+GFALOADFAST file=/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g5g6-review/synthetic/seed101/graph.gfa gzip=0 threads=20 encoders=18 bytes=593427 chunks=1 s_lines=1500 l_lines=5697 nodes=1500 edges=10008 inflate_ms=0.2 parse_ms=1.7 queue_wait_ms=2.5 encode_tail_ms=1.5 move_ms=0.3 finish_ms=1.4 total_ms=7.7
+GFALOADVERIFY result=OK nodes=1500 edges=10008 bp=462711
+GBUILD gg_load_gfa ms=12.9
+Build alignment graph
+GBUILD gb_breakpoints ms=0.3
+GBUILDFAST threads=20 bigraph_nodes=3000 intermediates=11081 normal_dinodes=14639 ambiguous_dinodes=5887 count_ms=1.0 size_ms=0.2 fill_ms=1.5 total_ms=2.8
+GBUILDVERIFY stage=nodes result=OK bigraph_nodes=3000 intermediates=11081 normal_dinodes=14639 ambiguous_dinodes=5887
+GBUILD gb_add_nodes ms=16.6
+GBUILD gb_add_edges ms=2.4
+GBUILD fin_asserts_pre ms=0.2
+GBUILD fin_renumber_ambiguous ms=1.0
+GBUILD fin_dinode_mapping ms=0.0
+GBUILD fin_component_order ms=0.7
+GBUILD fin_find_chains ms=1.6
+GBUILD fin_sparsen_components ms=0.5
+GBUILD fin_replace_edges ms=0.9
+GBUILD fin_asserts_post ms=2.4
+GBUILD gb_finalize ms=7.3
+GBUILD fin_asserts_pre ms=0.2
+GBUILD fin_renumber_ambiguous ms=1.0
+GBUILD fin_dinode_mapping ms=0.0
+GBUILD fin_component_order ms=0.7
+GBUILD fin_find_chains ms=1.6
+GBUILD fin_sparsen_components ms=0.5
+GBUILD fin_replace_edges ms=0.9
+GBUILD fin_asserts_post ms=2.4
+GBUILDVERIFY stage=finalize result=OK bigraph_nodes=3000 intermediates=11081 normal_dinodes=14639 ambiguous_dinodes=5887
+GBUILD gg_build_from_gfa ms=34.1
+GBUILD gg_get_graph_total ms=47.0
+Build minimizer seeder from the graph
+INDEXEXTRA node_offsets threads=4 dinodes=20526 keys=3000 parallel_ms=1.0 total_ms=1.0
+INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2670 reference_ms=1.0
+GAINDEX mode=gpu verify=0 buckets=4
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=712 pipeline=full init_ms=233.110
+MINSTREAM nodes=3000 positions=928422 invalid=75254 slots=20526 bytes=624910 build_ms=3.6
+GPUMIN chunks=1 chunk_records=152685 records=152685 h2d_ms=0.2 count_ms=0.2 alloc_ms=0.3 plan_ms=0.9 gen_ms=0.2 partition_ms=0.0 pack_ms=0.0 d2h_ms=0.1 merge_ms=0.1 free_ms=0.4 total_ms=3.1 h2d_bytes=624910 d2h_bytes=973408 device_used_peak_mib=720
+MINGEN mode=gpu buckets=4 records=152685 stream_ms=3.6 generate_ms=3.1 total_ms=6.8
+IDXB bucket=3 mode=gpu full=1 n=38230 unique=38226 prepare_ms=0.039 register_ms=2.536 group_ms=9.263 bbhash_ms=0.027 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=9.292
+GPUIDX bucket=3 n=38230 unique=38226 full=1 batches=1 capacity=436645044 wait_ms=0.000 plan_ms=0.440 hist_ms=0.000 h2d_ms=0.037 unpack_ms=1.183 sort_ms=0.143 rle_ms=0.089 mphf_ms=0.947 place_ms=0.128 pack_ms=0.048 d2h_ms=0.179 free_ms=3.446 gpu_total_ms=6.666 h2d_bytes=243728 d2h_bytes=352392 device_used_peak_mib=926 final_hash_keys=0
+IDXB bucket=1 mode=gpu full=1 n=38480 unique=38474 prepare_ms=0.061 register_ms=2.362 group_ms=7.933 bbhash_ms=0.025 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=7.960
+GPUIDX bucket=1 n=38480 unique=38474 full=1 batches=1 capacity=436645044 wait_ms=0.000 plan_ms=1.051 hist_ms=0.000 h2d_ms=0.030 unpack_ms=0.013 sort_ms=0.058 rle_ms=0.012 mphf_ms=0.681 place_ms=0.057 pack_ms=0.011 d2h_ms=0.136 free_ms=3.346 gpu_total_ms=5.418 h2d_bytes=245320 d2h_bytes=354696 device_used_peak_mib=926 final_hash_keys=0
+IDXB bucket=2 mode=gpu full=1 n=38283 unique=38278 prepare_ms=0.056 register_ms=3.025 group_ms=14.974 bbhash_ms=0.051 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=15.027
+GPUIDX bucket=2 n=38283 unique=38278 full=1 batches=1 capacity=436645044 wait_ms=4.691 plan_ms=2.540 hist_ms=0.000 h2d_ms=0.034 unpack_ms=0.014 sort_ms=0.065 rle_ms=0.018 mphf_ms=0.733 place_ms=0.069 pack_ms=0.012 d2h_ms=0.140 free_ms=3.457 gpu_total_ms=11.790 h2d_bytes=244064 d2h_bytes=352872 device_used_peak_mib=926 final_hash_keys=0
+IDXB bucket=0 mode=gpu full=1 n=37692 unique=37684 prepare_ms=0.053 register_ms=3.178 group_ms=21.754 bbhash_ms=0.024 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=21.779
+GPUIDX bucket=0 n=37692 unique=37684 full=1 batches=1 capacity=436645044 wait_ms=11.661 plan_ms=2.446 hist_ms=0.000 h2d_ms=0.028 unpack_ms=0.011 sort_ms=0.056 rle_ms=0.012 mphf_ms=0.686 place_ms=0.056 pack_ms=0.011 d2h_ms=0.098 free_ms=3.341 gpu_total_ms=18.416 h2d_bytes=240296 d2h_bytes=347432 device_used_peak_mib=926 final_hash_keys=0
+INDEXEXTRA frequencies threads=20 counts=152658 large=0 index=152505 max_count=2 total_ms=4.0
+INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=152658 reference_ms=1.7
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g5g6-review/synthetic/seed101/fast-t4-fdefault.gaf
+Align
+Alignment finished
+Input reads: 29 (8768bp)
+Seeds found: 1811
+Seeds extended: 20
+Reads with a seed: 20 (7182bp)
+Reads with an alignment: 20 (5864bp)
+Alignments: 33 (6716bp)
+End-to-end alignments: 12 (3270bp)

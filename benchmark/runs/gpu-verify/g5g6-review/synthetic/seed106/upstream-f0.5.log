@@ -1,0 +1,22 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g5g6-review/synthetic/seed106/graphz.gfa.gz
+Build alignment graph
+Build minimizer seeder from the graph
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g5g6-review/synthetic/seed106/upstream-f0.5.gaf
+Align
+Alignment finished
+Input reads: 33 (7841bp)
+Seeds found: 1186
+Seeds extended: 24
+Reads with a seed: 24 (6653bp)
+Reads with an alignment: 24 (6594bp)
+Alignments: 24 (6594bp)
+End-to-end alignments: 9 (1102bp)

@@ -1,0 +1,81 @@
+========= COMPUTE-SANITIZER
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=485 pipeline=full cache=1 init_ms=297.115
+single record [full]               n=1         u=1         full=1 batches=1 final_hash=0 hits=0 misses=29 OK
+single record [group]              n=1         u=1         full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+two records same key [full]        n=2         u=1         full=1 batches=1 final_hash=0 hits=20 misses=9 OK
+two records same key [group]       n=2         u=1         full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+all distinct (u = n) [full]        n=1000      u=1000      full=1 batches=1 final_hash=0 hits=2 misses=27 OK
+all distinct (u = n) [group]       n=1000      u=1000      full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+all distinct (u = n) [multi-batch] n=1000      u=1000      full=0 batches=7 final_hash=0 hits=7 misses=5 OK
+one key repeated [full]            n=5000      u=1         full=1 batches=1 final_hash=0 hits=4 misses=25 OK
+one key repeated [group]           n=5000      u=1         full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+small mixed [full]                 n=939       u=536       full=1 batches=1 final_hash=0 hits=8 misses=21 OK
+small mixed [group]                n=939       u=536       full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+width 64 positions [full]          n=20000     u=4903      full=1 batches=1 final_hash=0 hits=3 misses=26 OK
+width 64 positions [group]         n=20000     u=4903      full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+width 64 positions [multi-batch]   n=20000     u=4903      full=0 batches=8 final_hash=0 hits=7 misses=5 OK
+width 32 keys [full]               n=20000     u=4920      full=1 batches=1 final_hash=0 hits=5 misses=24 OK
+width 32 keys [group]              n=20000     u=4920      full=0 batches=1 final_hash=0 hits=5 misses=3 OK
+width 32 keys [multi-batch]        n=20000     u=4920      full=0 batches=8 final_hash=0 hits=7 misses=5 OK
+skewed groups [full]               n=300000    u=37798     full=1 batches=1 final_hash=0 hits=2 misses=27 OK
+skewed groups [group]              n=300000    u=37798     full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+skewed groups [multi-batch]        n=300000    u=37798     full=0 batches=8 final_hash=0 hits=6 misses=6 OK
+medium uniform [full]              n=1000000   u=129930    full=1 batches=1 final_hash=0 hits=2 misses=27 OK
+medium uniform [group]             n=1000000   u=129930    full=0 batches=1 final_hash=0 hits=8 misses=0 OK
+medium uniform [multi-batch]       n=1000000   u=129930    full=0 batches=8 final_hash=0 hits=4 misses=8 OK
+empty bucket (n = 0)               n=0         u=0         full=0 batches=0 final_hash=0 hits=0 misses=0 OK
+unsupported key width 33           GPUIDX fallback reason=unsupported_input n=2 key_width=33 pos_width=20 start_width=2
+fallback=unsupported_input OK
+unsupported position width 0       GPUIDX fallback reason=unsupported_input n=2 key_width=30 pos_width=0 start_width=2
+fallback=unsupported_input OK
+key bin larger than capacity       GPUIDX key bin 63124 has 50000 records, more than capacity 1000
+GPUIDX fallback reason=key_bin_larger_than_capacity n=50000 key_width=30 pos_width=33 start_width=16
+fallback=key_bin_larger_than_capacity OK
+GPUIDX summary cache=1 mallocs=247 frees=247 malloc_ms=6.833 cache_hits=158 cache_misses=247 oom_events=0 retries=0 fallbacks=3 register_failures=0 peak_live_mib=932.6 peak_reserved_mib=957.3 peak_pinned_mib=1.0 live_bytes_after_finish=0 busy_pinned_slots=0
+GPUIDX test fault injection: skip=0 count=2
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=489 pipeline=full cache=1 init_ms=1.497
+GPUIDX out of memory for a single batch of n=300000: retrying in batches of 150000
+OOM on single batch: multi-batch   n=300000    u=37760     full=0 batches=2 final_hash=0 hits=0 misses=13 OK
+GPUIDX summary cache=1 mallocs=14 frees=12 malloc_ms=6.201 cache_hits=0 cache_misses=13 oom_events=2 retries=1 fallbacks=0 register_failures=0 peak_live_mib=672.3 peak_reserved_mib=672.3 peak_pinned_mib=1.0 live_bytes_after_finish=0 busy_pinned_slots=0
+GPUIDX test fault injection: skip=0 count=100000
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=489 pipeline=full cache=1 init_ms=1.464
+OOM always: CPU fallback           GPUIDX out of memory for a single batch of n=300000: retrying in batches of 150000
+GPUIDX out of memory in multi-batch grouping of n=300000: retrying in batches of 75000
+GPUIDX out of memory in multi-batch grouping of n=300000: retrying in batches of 37500
+GPUIDX out of memory in multi-batch grouping of n=300000: retrying in batches of 18750
+GPUIDX out of memory in multi-batch grouping of n=300000: retrying in batches of 9375
+GPUIDX out of memory in multi-batch grouping of n=300000: retrying in batches of 4687
+GPUIDX out of memory in multi-batch grouping of n=300000: retrying in batches of 2343
+GPUIDX fallback reason=device_memory n=300000 key_width=30 pos_width=33 start_width=19
+fallback=device_memory retries=7 OK
+GPUIDX summary cache=1 mallocs=14 frees=0 malloc_ms=0.000 cache_hits=0 cache_misses=7 oom_events=14 retries=7 fallbacks=1 register_failures=0 peak_live_mib=0.0 peak_reserved_mib=0.0 peak_pinned_mib=1.0 live_bytes_after_finish=0 busy_pinned_slots=0
+GPUIDX test fault injection: skip=8 count=2
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=489 pipeline=full cache=1 init_ms=0.873
+GPUIDX full pipeline does not fit for n=300000 unique=37760: grouping only
+OOM on MPHF arrays: group only     n=300000    u=37760     full=0 batches=1 final_hash=0 hits=0 misses=9 OK
+GPUIDX summary cache=1 mallocs=10 frees=8 malloc_ms=2.006 cache_hits=0 cache_misses=9 oom_events=2 retries=0 fallbacks=0 register_failures=0 peak_live_mib=258.9 peak_reserved_mib=258.9 peak_pinned_mib=1.0 live_bytes_after_finish=0 busy_pinned_slots=0
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=489 pipeline=full cache=1 init_ms=1.650
+GPUIDX summary cache=1 mallocs=0 frees=0 malloc_ms=0.000 cache_hits=0 cache_misses=0 oom_events=0 retries=0 fallbacks=0 register_failures=0 peak_live_mib=0.0 peak_reserved_mib=0.0 peak_pinned_mib=1.0 live_bytes_after_finish=0 busy_pinned_slots=0
+finish() after the cases           live_after_finish=0 OK
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=489 pipeline=full cache=1 init_ms=1.193
+second init: skewed [full]         n=200000    u=27843     full=1 batches=1 final_hash=0 hits=0 misses=29 OK
+GPUIDX summary cache=1 mallocs=29 frees=29 malloc_ms=0.495 cache_hits=0 cache_misses=29 oom_events=0 retries=0 fallbacks=0 register_failures=0 peak_live_mib=258.0 peak_reserved_mib=258.0 peak_pinned_mib=1.0 live_bytes_after_finish=0 busy_pinned_slots=0
+finish() after second init         live_after_finish=0 OK
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=489 pipeline=full cache=1 init_ms=1.155
+concurrent t1 b0                   n=88932     u=5558      full=1 batches=1 final_hash=0 hits=0 misses=29 OK
+concurrent t3 b0                   n=113267    u=35856     full=1 batches=1 final_hash=0 hits=4 misses=25 OK
+concurrent t2 b0                   n=130373    u=11652     full=1 batches=1 final_hash=0 hits=4 misses=25 OK
+concurrent t0 b0                   n=179250    u=44425     full=1 batches=1 final_hash=0 hits=4 misses=25 OK
+concurrent t3 b1                   n=148927    u=7827      full=1 batches=1 final_hash=0 hits=4 misses=25 OK
+concurrent t2 b1                   n=78662     u=3745      full=1 batches=1 final_hash=0 hits=5 misses=24 OK
+concurrent t1 b1                   n=436594    u=24205     full=1 batches=1 final_hash=0 hits=2 misses=27 OK
+concurrent t0 b1                   n=57731     u=3395      full=1 batches=1 final_hash=0 hits=29 misses=0 OK
+concurrent t3 b2                   n=174207    u=19353     full=1 batches=1 final_hash=0 hits=7 misses=22 OK
+concurrent t1 b2                   n=78072     u=7807      full=1 batches=1 final_hash=0 hits=26 misses=3 OK
+concurrent t2 b2                   n=338330    u=83536     full=1 batches=1 final_hash=0 hits=4 misses=25 OK
+concurrent t0 b2                   n=183490    u=10165     full=1 batches=1 final_hash=0 hits=5 misses=24 OK
+GPUIDX summary cache=1 mallocs=254 frees=254 malloc_ms=13.705 cache_hits=94 cache_misses=254 oom_events=0 retries=0 fallbacks=0 register_failures=0 peak_live_mib=264.5 peak_reserved_mib=264.7 peak_pinned_mib=1.0 live_bytes_after_finish=0 busy_pinned_slots=0
+concurrent stress                  threads=4 buckets=12 new_failures=0 live_after_finish=0 OK
+PASSED: 0 failure(s)
+========= LEAK SUMMARY: 0 bytes leaked in 0 allocations
+========= ERROR SUMMARY: 0 errors

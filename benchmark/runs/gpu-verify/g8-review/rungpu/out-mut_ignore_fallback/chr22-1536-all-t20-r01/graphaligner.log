@@ -1,0 +1,266 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz
+GBUILD gg_load_gfa ms=741.3
+Build alignment graph
+GBUILD gb_breakpoints ms=12.8
+GBUILD gb_add_nodes ms=2514.5
+GBUILD gb_add_edges ms=20.8
+GBUILD fin_asserts_pre ms=7.1
+GBUILD fin_renumber_ambiguous ms=0.6
+GBUILD fin_dinode_mapping ms=0.4
+GBUILD fin_component_order ms=17.1
+GBUILD fin_find_chains ms=155.5
+GBUILD fin_sparsen_components ms=13.2
+GBUILD fin_replace_edges ms=19.0
+GBUILD fin_asserts_post ms=98.3
+GBUILD gb_finalize ms=311.5
+GBUILD gg_build_from_gfa ms=2861.7
+GBUILD gg_get_graph_total ms=3605.7
+Build minimizer seeder from the graph
+GAINDEX mode=gpu verify=0 buckets=20
+GPUIDX test fault injection: skip=0 count=100000
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=1544 pipeline=full cache=1 init_ms=313.997
+MINSTREAM nodes=173300 positions=233351418 invalid=173300 slots=3741754 bytes=149968974 build_ms=91.0
+GPUMIN test fault injection: skip=0 count=1
+GPUMIN fallback reason=device_memory_stream k=15 w=20 buckets=20 widths=30+28
+MINGEN fallback=cpu reason=device_memory_stream
+MINGEN mode=gpu buckets=20 records=66391601 stream_ms=91.0 generate_ms=1090.1 total_ms=1181.1
+GPUIDX out of memory for a single batch of n=3438476: retrying in batches of 1719238
+GPUIDX out of memory in multi-batch grouping of n=3438476: retrying in batches of 859619
+GPUIDX out of memory in multi-batch grouping of n=3438476: retrying in batches of 429809
+GPUIDX out of memory in multi-batch grouping of n=3438476: retrying in batches of 214904
+GPUIDX out of memory in multi-batch grouping of n=3438476: retrying in batches of 107452
+GPUIDX out of memory in multi-batch grouping of n=3438476: retrying in batches of 53726
+GPUIDX out of memory in multi-batch grouping of n=3438476: retrying in batches of 26863
+GPUIDX fallback reason=device_memory n=3438476 key_width=30 pos_width=28 start_width=22
+GAINDEX bucket=17 fallback=cpu_group reason=device_memory
+GPUIDX out of memory for a single batch of n=2727983: retrying in batches of 1363991
+GPUIDX out of memory in multi-batch grouping of n=2727983: retrying in batches of 681995
+GPUIDX out of memory in multi-batch grouping of n=2727983: retrying in batches of 340997
+GPUIDX out of memory in multi-batch grouping of n=2727983: retrying in batches of 170498
+GPUIDX out of memory in multi-batch grouping of n=2727983: retrying in batches of 85249
+GPUIDX out of memory in multi-batch grouping of n=2727983: retrying in batches of 42624
+GPUIDX out of memory in multi-batch grouping of n=2727983: retrying in batches of 21312
+GPUIDX fallback reason=device_memory n=2727983 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=3691380: retrying in batches of 1845690
+GPUIDX out of memory in multi-batch grouping of n=3691380: retrying in batches of 922845
+GPUIDX out of memory in multi-batch grouping of n=3691380: retrying in batches of 461422
+GPUIDX out of memory in multi-batch grouping of n=3691380: retrying in batches of 230711
+GPUIDX out of memory in multi-batch grouping of n=3691380: retrying in batches of 115355
+GPUIDX out of memory in multi-batch grouping of n=3691380: retrying in batches of 57677
+GPUIDX out of memory in multi-batch grouping of n=3691380: retrying in batches of 28838
+GPUIDX fallback reason=device_memory n=3691380 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=3622346: retrying in batches of 1811173
+GPUIDX out of memory in multi-batch grouping of n=3622346: retrying in batches of 905586
+GPUIDX out of memory in multi-batch grouping of n=3622346: retrying in batches of 452793
+GPUIDX out of memory in multi-batch grouping of n=3622346: retrying in batches of 226396
+GPUIDX out of memory in multi-batch grouping of n=3622346: retrying in batches of 113198
+GPUIDX out of memory in multi-batch grouping of n=3622346: retrying in batches of 56599
+GPUIDX out of memory in multi-batch grouping of n=3622346: retrying in batches of 28299
+GPUIDX fallback reason=device_memory n=3622346 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=3653129: retrying in batches of 1826564
+GPUIDX out of memory in multi-batch grouping of n=3653129: retrying in batches of 913282
+GPUIDX out of memory in multi-batch grouping of n=3653129: retrying in batches of 456641
+GPUIDX out of memory in multi-batch grouping of n=3653129: retrying in batches of 228320
+GPUIDX out of memory in multi-batch grouping of n=3653129: retrying in batches of 114160
+GPUIDX out of memory in multi-batch grouping of n=3653129: retrying in batches of 57080
+GPUIDX out of memory in multi-batch grouping of n=3653129: retrying in batches of 28540
+GPUIDX fallback reason=device_memory n=3653129 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=2876626: retrying in batches of 1438313
+GPUIDX out of memory in multi-batch grouping of n=2876626: retrying in batches of 719156
+GPUIDX out of memory in multi-batch grouping of n=2876626: retrying in batches of 359578
+GPUIDX out of memory in multi-batch grouping of n=2876626: retrying in batches of 179789
+GPUIDX out of memory in multi-batch grouping of n=2876626: retrying in batches of 89894
+GPUIDX out of memory in multi-batch grouping of n=2876626: retrying in batches of 44947
+GPUIDX out of memory in multi-batch grouping of n=2876626: retrying in batches of 22473
+GPUIDX fallback reason=device_memory n=2876626 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=3762033: retrying in batches of 1881016
+GPUIDX out of memory in multi-batch grouping of n=3762033: retrying in batches of 940508
+GPUIDX out of memory in multi-batch grouping of n=3762033: retrying in batches of 470254
+GPUIDX out of memory in multi-batch grouping of n=3762033: retrying in batches of 235127
+GPUIDX out of memory in multi-batch grouping of n=3762033: retrying in batches of 117563
+GPUIDX out of memory in multi-batch grouping of n=3762033: retrying in batches of 58781
+GPUIDX out of memory in multi-batch grouping of n=3762033: retrying in batches of 29390
+GPUIDX fallback reason=device_memory n=3762033 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=3874729: retrying in batches of 1937364
+GPUIDX out of memory in multi-batch grouping of n=3874729: retrying in batches of 968682
+GPUIDX out of memory in multi-batch grouping of n=3874729: retrying in batches of 484341
+GPUIDX out of memory in multi-batch grouping of n=3874729: retrying in batches of 242170
+GPUIDX out of memory in multi-batch grouping of n=3874729: retrying in batches of 121085
+GPUIDX out of memory in multi-batch grouping of n=3874729: retrying in batches of 60542
+GPUIDX out of memory in multi-batch grouping of n=3874729: retrying in batches of 30271
+GPUIDX fallback reason=device_memory n=3874729 key_width=30 pos_width=28 start_width=22
+GAINDEX bucket=5 fallback=cpu_group reason=device_memory
+GAINDEX bucket=3 fallback=cpu_group reason=device_memory
+GPUIDX out of memory for a single batch of n=2877804: retrying in batches of 1438902
+GPUIDX out of memory in multi-batch grouping of n=2877804: retrying in batches of 719451
+GPUIDX out of memory in multi-batch grouping of n=2877804: retrying in batches of 359725
+GPUIDX out of memory in multi-batch grouping of n=2877804: retrying in batches of 179862
+GPUIDX out of memory in multi-batch grouping of n=2877804: retrying in batches of 89931
+GPUIDX out of memory in multi-batch grouping of n=2877804: retrying in batches of 44965
+GPUIDX out of memory in multi-batch grouping of n=2877804: retrying in batches of 22482
+GPUIDX fallback reason=device_memory n=2877804 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=2678516: retrying in batches of 1339258
+GPUIDX out of memory in multi-batch grouping of n=2678516: retrying in batches of 669629
+GPUIDX out of memory in multi-batch grouping of n=2678516: retrying in batches of 334814
+GPUIDX out of memory in multi-batch grouping of n=2678516: retrying in batches of 167407
+GPUIDX out of memory in multi-batch grouping of n=2678516: retrying in batches of 83703
+GPUIDX out of memory in multi-batch grouping of n=2678516: retrying in batches of 41851
+GPUIDX out of memory in multi-batch grouping of n=2678516: retrying in batches of 20925
+GPUIDX fallback reason=device_memory n=2678516 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=3676797: retrying in batches of 1838398
+GPUIDX out of memory in multi-batch grouping of n=3676797: retrying in batches of 919199
+GPUIDX out of memory in multi-batch grouping of n=3676797: retrying in batches of 459599
+GPUIDX out of memory in multi-batch grouping of n=3676797: retrying in batches of 229799
+GPUIDX out of memory in multi-batch grouping of n=3676797: retrying in batches of 114899
+GPUIDX out of memory in multi-batch grouping of n=3676797: retrying in batches of 57449
+GPUIDX out of memory in multi-batch grouping of n=3676797: retrying in batches of 28724
+GPUIDX fallback reason=device_memory n=3676797 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=2753014: retrying in batches of 1376507
+GPUIDX out of memory in multi-batch grouping of n=2753014: retrying in batches of 688253
+GPUIDX out of memory in multi-batch grouping of n=2753014: retrying in batches of 344126
+GPUIDX out of memory in multi-batch grouping of n=2753014: retrying in batches of 172063
+GPUIDX out of memory in multi-batch grouping of n=2753014: retrying in batches of 86031
+GPUIDX out of memory in multi-batch grouping of n=2753014: retrying in batches of 43015
+GPUIDX out of memory in multi-batch grouping of n=2753014: retrying in batches of 21507
+GPUIDX fallback reason=device_memory n=2753014 key_width=30 pos_width=28 start_width=22
+GAINDEX bucket=15 fallback=cpu_group reason=device_memory
+GAINDEX bucket=0 fallback=cpu_group reason=device_memory
+GAINDEX bucket=12 fallback=cpu_group reason=device_memory
+GAINDEX bucket=13 fallback=cpu_group reason=device_memory
+GAINDEX bucket=9 fallback=cpu_group reason=device_memory
+GPUIDX out of memory for a single batch of n=2790905: retrying in batches of 1395452
+GPUIDX out of memory in multi-batch grouping of n=2790905: retrying in batches of 697726
+GPUIDX out of memory in multi-batch grouping of n=2790905: retrying in batches of 348863
+GPUIDX out of memory in multi-batch grouping of n=2790905: retrying in batches of 174431
+GPUIDX out of memory in multi-batch grouping of n=2790905: retrying in batches of 87215
+GPUIDX out of memory in multi-batch grouping of n=2790905: retrying in batches of 43607
+GPUIDX out of memory in multi-batch grouping of n=2790905: retrying in batches of 21803
+GPUIDX fallback reason=device_memory n=2790905 key_width=30 pos_width=28 start_width=22
+GPUIDX out of memory for a single batch of n=4399892: retrying in batches of 2199946
+GPUIDX out of memory in multi-batch grouping of n=4399892: retrying in batches of 1099973
+GPUIDX out of memory in multi-batch grouping of n=4399892: retrying in batches of 549986
+GPUIDX out of memory in multi-batch grouping of n=4399892: retrying in batches of 274993
+GPUIDX out of memory in multi-batch grouping of n=4399892: retrying in batches of 137496
+GPUIDX out of memory in multi-batch grouping of n=4399892: retrying in batches of 68748
+GPUIDX out of memory in multi-batch grouping of n=4399892: retrying in batches of 34374
+GPUIDX fallback reason=device_memory n=4399892 key_width=30 pos_width=28 start_width=23
+GPUIDX out of memory for a single batch of n=2710318: retrying in batches of 1355159
+GPUIDX out of memory in multi-batch grouping of n=2710318: retrying in batches of 677579
+GPUIDX out of memory in multi-batch grouping of n=2710318: retrying in batches of 338789
+GPUIDX out of memory in multi-batch grouping of n=2710318: retrying in batches of 169394
+GPUIDX out of memory in multi-batch grouping of n=2710318: retrying in batches of 84697
+GPUIDX out of memory in multi-batch grouping of n=2710318: retrying in batches of 42348
+GPUIDX out of memory in multi-batch grouping of n=2710318: retrying in batches of 21174
+GPUIDX fallback reason=device_memory n=2710318 key_width=30 pos_width=28 start_width=22
+GAINDEX bucket=1 fallback=cpu_group reason=device_memory
+GAINDEX bucket=4 fallback=cpu_group reason=device_memory
+GPUIDX out of memory for a single batch of n=3782642: retrying in batches of 1891321
+GPUIDX out of memory in multi-batch grouping of n=3782642: retrying in batches of 945660
+GPUIDX out of memory in multi-batch grouping of n=3782642: retrying in batches of 472830
+GPUIDX out of memory in multi-batch grouping of n=3782642: retrying in batches of 236415
+GPUIDX out of memory in multi-batch grouping of n=3782642: retrying in batches of 118207
+GPUIDX out of memory in multi-batch grouping of n=3782642: retrying in batches of 59103
+GPUIDX out of memory in multi-batch grouping of n=3782642: retrying in batches of 29551
+GPUIDX fallback reason=device_memory n=3782642 key_width=30 pos_width=28 start_width=22
+GAINDEX bucket=11 fallback=cpu_group reason=device_memory
+GPUIDX out of memory for a single batch of n=3906074: retrying in batches of 1953037
+GPUIDX out of memory in multi-batch grouping of n=3906074: retrying in batches of 976518
+GPUIDX out of memory in multi-batch grouping of n=3906074: retrying in batches of 488259
+GPUIDX out of memory in multi-batch grouping of n=3906074: retrying in batches of 244129
+GPUIDX out of memory in multi-batch grouping of n=3906074: retrying in batches of 122064
+GPUIDX out of memory in multi-batch grouping of n=3906074: retrying in batches of 61032
+GPUIDX out of memory in multi-batch grouping of n=3906074: retrying in batches of 30516
+GPUIDX fallback reason=device_memory n=3906074 key_width=30 pos_width=28 start_width=22
+GAINDEX bucket=19 fallback=cpu_group reason=device_memory
+GPUIDX out of memory for a single batch of n=3686014: retrying in batches of 1843007
+GPUIDX out of memory in multi-batch grouping of n=3686014: retrying in batches of 921503
+GPUIDX out of memory in multi-batch grouping of n=3686014: retrying in batches of 460751
+GPUIDX out of memory in multi-batch grouping of n=3686014: retrying in batches of 230375
+GPUIDX out of memory in multi-batch grouping of n=3686014: retrying in batches of 115187
+GPUIDX out of memory in multi-batch grouping of n=3686014: retrying in batches of 57593
+GPUIDX out of memory in multi-batch grouping of n=3686014: retrying in batches of 28796
+GPUIDX fallback reason=device_memory n=3686014 key_width=30 pos_width=28 start_width=22
+GAINDEX bucket=16 fallback=cpu_group reason=device_memory
+GPUIDX out of memory for a single batch of n=2791650: retrying in batches of 1395825
+GPUIDX out of memory in multi-batch grouping of n=2791650: retrying in batches of 697912
+GPUIDX out of memory in multi-batch grouping of n=2791650: retrying in batches of 348956
+GPUIDX out of memory in multi-batch grouping of n=2791650: retrying in batches of 174478
+GPUIDX out of memory in multi-batch grouping of n=2791650: retrying in batches of 87239
+GPUIDX out of memory in multi-batch grouping of n=2791650: retrying in batches of 43619
+GPUIDX out of memory in multi-batch grouping of n=2791650: retrying in batches of 21809
+GPUIDX fallback reason=device_memory n=2791650 key_width=30 pos_width=28 start_width=22
+GAINDEX bucket=18 fallback=cpu_group reason=device_memory
+GAINDEX bucket=10 fallback=cpu_group reason=device_memory
+GPUIDX out of memory for a single batch of n=2691273: retrying in batches of 1345636
+GPUIDX out of memory in multi-batch grouping of n=2691273: retrying in batches of 672818
+GPUIDX out of memory in multi-batch grouping of n=2691273: retrying in batches of 336409
+GPUIDX out of memory in multi-batch grouping of n=2691273: retrying in batches of 168204
+GPUIDX out of memory in multi-batch grouping of n=2691273: retrying in batches of 84102
+GPUIDX out of memory in multi-batch grouping of n=2691273: retrying in batches of 42051
+GPUIDX out of memory in multi-batch grouping of n=2691273: retrying in batches of 21025
+GPUIDX fallback reason=device_memory n=2691273 key_width=30 pos_width=28 start_width=22
+GAINDEX bucket=2 fallback=cpu_group reason=device_memory
+GAINDEX bucket=14 fallback=cpu_group reason=device_memory
+GAINDEX bucket=6 fallback=cpu_group reason=device_memory
+GAINDEX bucket=8 fallback=cpu_group reason=device_memory
+GAINDEX bucket=7 fallback=cpu_group reason=device_memory
+IDXB bucket=5 mode=gpu full=0 n=2876626 unique=780401 prepare_ms=4.953 register_ms=40.215 group_ms=458.268 bbhash_ms=101.897 lookup_ms=307.211 scatter_ms=239.321 verify_ms=0.000 total_ms=1113.677 fallback=device_memory
+GPUIDX bucket=5 n=2876626 unique=780401 full=0 batches=0 capacity=44947 wait_ms=5.355 plan_ms=3.790 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=9.151 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=42 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=9 mode=gpu full=0 n=2678516 unique=779201 prepare_ms=12.679 register_ms=78.751 group_ms=527.477 bbhash_ms=128.445 lookup_ms=329.298 scatter_ms=307.295 verify_ms=0.000 total_ms=1297.821 fallback=device_memory
+GPUIDX bucket=9 n=2678516 unique=779201 full=0 batches=0 capacity=41851 wait_ms=4.756 plan_ms=1.394 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=6.158 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=70 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=2 mode=gpu full=0 n=2790905 unique=773092 prepare_ms=8.495 register_ms=233.478 group_ms=779.458 bbhash_ms=77.827 lookup_ms=298.494 scatter_ms=214.064 verify_ms=0.000 total_ms=1387.838 fallback=device_memory
+GPUIDX bucket=2 n=2790905 unique=773092 full=0 batches=0 capacity=43607 wait_ms=0.004 plan_ms=0.172 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=0.195 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=91 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.001 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=18 mode=gpu full=0 n=2710318 unique=773198 prepare_ms=7.066 register_ms=214.353 group_ms=810.223 bbhash_ms=162.463 lookup_ms=250.088 scatter_ms=323.765 verify_ms=0.000 total_ms=1552.444 fallback=device_memory
+GPUIDX bucket=18 n=2710318 unique=773198 full=0 batches=0 capacity=42348 wait_ms=0.057 plan_ms=7.830 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=7.898 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=105 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.001 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=1 mode=gpu full=0 n=2727983 unique=778248 prepare_ms=7.501 register_ms=132.437 group_ms=737.471 bbhash_ms=142.219 lookup_ms=351.080 scatter_ms=327.093 verify_ms=0.000 total_ms=1563.233 fallback=device_memory
+GPUIDX bucket=1 n=2727983 unique=778248 full=0 batches=0 capacity=42624 wait_ms=0.000 plan_ms=24.309 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=24.325 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=14 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=17 mode=gpu full=0 n=3438476 unique=778514 prepare_ms=4.705 register_ms=23.550 group_ms=550.101 bbhash_ms=204.069 lookup_ms=460.609 scatter_ms=352.512 verify_ms=0.000 total_ms=1575.016 fallback=device_memory
+GPUIDX bucket=17 n=3438476 unique=778514 full=0 batches=0 capacity=53726 wait_ms=0.000 plan_ms=1.418 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=1.430 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=7 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.001 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=13 mode=gpu full=0 n=2877804 unique=780098 prepare_ms=9.645 register_ms=63.163 group_ms=703.181 bbhash_ms=177.081 lookup_ms=366.761 scatter_ms=309.131 verify_ms=0.000 total_ms=1564.839 fallback=device_memory
+GPUIDX bucket=13 n=2877804 unique=780098 full=0 batches=0 capacity=44965 wait_ms=1.806 plan_ms=9.955 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=11.770 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=63 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=14 mode=gpu full=0 n=2691273 unique=773970 prepare_ms=4.571 register_ms=246.512 group_ms=827.863 bbhash_ms=134.818 lookup_ms=314.334 scatter_ms=323.224 verify_ms=0.000 total_ms=1611.019 fallback=device_memory
+GPUIDX bucket=14 n=2691273 unique=773970 full=0 batches=0 capacity=42051 wait_ms=0.000 plan_ms=0.039 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=0.050 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=140 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.001 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=6 mode=gpu full=0 n=2791650 unique=774269 prepare_ms=4.975 register_ms=251.903 group_ms=882.984 bbhash_ms=166.427 lookup_ms=276.856 scatter_ms=294.535 verify_ms=0.000 total_ms=1635.995 fallback=device_memory
+GPUIDX bucket=6 n=2791650 unique=774269 full=0 batches=0 capacity=43619 wait_ms=0.002 plan_ms=0.924 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=1.405 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=133 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.001 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=19 mode=gpu full=0 n=3762033 unique=885871 prepare_ms=8.571 register_ms=162.322 group_ms=791.639 bbhash_ms=134.255 lookup_ms=310.164 scatter_ms=423.338 verify_ms=0.000 total_ms=1670.692 fallback=device_memory
+GPUIDX bucket=19 n=3762033 unique=885871 full=0 batches=0 capacity=58781 wait_ms=3.830 plan_ms=0.707 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=4.545 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=49 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=3 mode=gpu full=0 n=3874729 unique=886133 prepare_ms=10.695 register_ms=43.302 group_ms=729.142 bbhash_ms=130.682 lookup_ms=444.291 scatter_ms=376.033 verify_ms=0.000 total_ms=1687.996 fallback=device_memory
+GPUIDX bucket=3 n=3874729 unique=886133 full=0 batches=0 capacity=60542 wait_ms=1.618 plan_ms=1.049 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=2.673 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=56 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=15 mode=gpu full=0 n=3676797 unique=886690 prepare_ms=8.729 register_ms=47.520 group_ms=921.579 bbhash_ms=164.655 lookup_ms=323.478 scatter_ms=275.775 verify_ms=0.000 total_ms=1691.587 fallback=device_memory
+GPUIDX bucket=15 n=3676797 unique=886690 full=0 batches=0 capacity=57449 wait_ms=3.176 plan_ms=0.586 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=3.771 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=77 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=0 mode=gpu full=0 n=3691380 unique=867296 prepare_ms=10.348 register_ms=47.273 group_ms=757.220 bbhash_ms=165.352 lookup_ms=428.293 scatter_ms=354.701 verify_ms=0.000 total_ms=1717.428 fallback=device_memory
+GPUIDX bucket=0 n=3691380 unique=867296 full=0 batches=0 capacity=57677 wait_ms=18.516 plan_ms=0.035 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=18.557 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=21 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=4 mode=gpu full=0 n=3622346 unique=867116 prepare_ms=6.892 register_ms=148.258 group_ms=947.447 bbhash_ms=148.040 lookup_ms=343.304 scatter_ms=274.823 verify_ms=0.000 total_ms=1720.372 fallback=device_memory
+GPUIDX bucket=4 n=3622346 unique=867116 full=0 batches=0 capacity=56599 wait_ms=11.662 plan_ms=2.510 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=14.179 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=28 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=8 mode=gpu full=0 n=4399892 unique=867302 prepare_ms=11.287 register_ms=257.899 group_ms=1155.099 bbhash_ms=98.537 lookup_ms=224.882 scatter_ms=229.565 verify_ms=0.000 total_ms=1721.487 fallback=device_memory
+GPUIDX bucket=8 n=4399892 unique=867302 full=0 batches=0 capacity=68748 wait_ms=0.001 plan_ms=4.448 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=4.463 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=98 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=11 mode=gpu full=0 n=3782642 unique=886263 prepare_ms=7.641 register_ms=167.702 group_ms=1015.666 bbhash_ms=111.095 lookup_ms=379.975 scatter_ms=206.612 verify_ms=0.000 total_ms=1724.519 fallback=device_memory
+GPUIDX bucket=11 n=3782642 unique=886263 full=0 batches=0 capacity=59103 wait_ms=0.000 plan_ms=0.765 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=0.781 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=112 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.001 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=16 mode=gpu full=0 n=3686014 unique=866869 prepare_ms=8.827 register_ms=169.965 group_ms=984.055 bbhash_ms=104.864 lookup_ms=341.778 scatter_ms=282.354 verify_ms=0.000 total_ms=1719.472 fallback=device_memory
+GPUIDX bucket=16 n=3686014 unique=866869 full=0 batches=0 capacity=57593 wait_ms=0.243 plan_ms=0.890 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=1.142 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=126 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=10 mode=gpu full=0 n=2753014 unique=774156 prepare_ms=7.414 register_ms=225.700 group_ms=1087.814 bbhash_ms=123.923 lookup_ms=289.435 scatter_ms=218.470 verify_ms=0.000 total_ms=1725.396 fallback=device_memory
+GPUIDX bucket=10 n=2753014 unique=774156 full=0 batches=0 capacity=43015 wait_ms=0.629 plan_ms=0.380 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=1.015 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=84 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=12 mode=gpu full=0 n=3653129 unique=866573 prepare_ms=12.670 register_ms=60.636 group_ms=858.562 bbhash_ms=130.031 lookup_ms=445.674 scatter_ms=283.958 verify_ms=0.000 total_ms=1724.929 fallback=device_memory
+GPUIDX bucket=12 n=3653129 unique=866573 full=0 batches=0 capacity=57080 wait_ms=3.674 plan_ms=2.655 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=6.336 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=35 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.000 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+IDXB bucket=7 mode=gpu full=0 n=3906074 unique=886664 prepare_ms=14.316 register_ms=269.276 group_ms=1072.050 bbhash_ms=157.430 lookup_ms=328.630 scatter_ms=187.002 verify_ms=0.000 total_ms=1757.407 fallback=device_memory
+GPUIDX bucket=7 n=3906074 unique=886664 full=0 batches=0 capacity=61032 wait_ms=0.001 plan_ms=1.395 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=1.414 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0 copy_out_ms=0.000 cache_hits=0 cache_misses=119 bucket_cache_hits=0 bucket_cache_misses=7 bucket_mallocs=14 bucket_frees=0 bucket_malloc_ms=0.001 process_live_peak_mib=0.0 process_reserved_peak_mib=0.0 event_h2d_ms=0.000 event_kernel_ms=0.000 event_d2h_ms=0.000 retries=7 fallback=device_memory
+GPUIDX summary cache=1 mallocs=280 frees=0 malloc_ms=0.010 cache_hits=0 cache_misses=140 oom_events=280 retries=140 fallbacks=20 register_failures=0 peak_live_mib=0.0 peak_reserved_mib=0.0 peak_pinned_mib=0.0 live_bytes_after_finish=0 busy_pinned_slots=0
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g8-review/rungpu/out-mut_ignore_fallback/chr22-1536-all-t20-r01/alignment.gaf
+Align
+Alignment finished
+Input reads: 1536 (12060469bp)
+Seeds found: 58852555
+Seeds extended: 7680
+Reads with a seed: 1536 (12060469bp)
+Reads with an alignment: 1536 (11614815bp)
+Alignments: 13099 (18563108bp) (6827 additional alignments discarded)
+End-to-end alignments: 390 (2151794bp)

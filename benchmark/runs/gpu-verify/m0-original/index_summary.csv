@@ -1,0 +1,4 @@
+minimizer_generate_ms,minimizer_index_s,minimizer_mode,minimizer_verify_ok,mode,peak_rss_kib,sorted_path_cigar_sha256,trial,verify,verify_ok,wall_s
+,3.611655120002979,original,0,original,1560852,41a990ef818117130dccb25f5bca64bd5290eb4459e3423524c5c0d3ef7fb633,chr22-384-all-t20-r01,0,0,12.416862192003464
+,29.975773541998933,original,0,original,1024664,41a990ef818117130dccb25f5bca64bd5290eb4459e3423524c5c0d3ef7fb633,chr22-384-p-physical-t01-r01,0,0,92.98515752599633
+,9.526244032997056,original,0,original,997060,41a990ef818117130dccb25f5bca64bd5290eb4459e3423524c5c0d3ef7fb633,chr22-384-p-physical-t04-r01,0,0,28.201283046000754

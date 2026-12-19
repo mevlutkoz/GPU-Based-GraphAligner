@@ -1,0 +1,8 @@
+g1_no_cr_space killed_small=2 big_DIFF=1 crlf.gfa no_trailing_nl_cr.gfa big_many_lines_crlf.gfa 
+g2_drop_last_line_no_nl killed_small=3 big_DIFF=1 no_trailing_nl_cr.gfa no_trailing_nl_l.gfa no_trailing_nl_s.gfa big_long_line_nonl.gfa 
+g3_dup_first_wins killed_small=1 big_DIFF=0 dup_s.gfa 
+g4_ws_space_tab_only killed_small=1 big_DIFF=0 vtff.gfa 
+g5_stop_after_first_member killed_small=4 big_DIFF=0 gz_bgzf.gfa.gz gz_empty_member_first.gfa.gz gz_members_per_line.gfa.gz gz_members_split_midline.gfa.gz 
+g6_no_error_order killed_small=4 big_DIFF=1 err_invalid_then_assert.gfa err_invalid_then_lstar.gfa err_invalid_then_snostar.gfa err_invalid_then_stol.gfa big_err_invalid_then_late_l.gfa 
+g7_lose_carry killed_small=0 big_DIFF=6 big_long_line.gfa big_long_line_nonl.gfa big_many_lines_crlf.gfa big_many_lines.gfa big_long_line.gfa.gz big_many_lines.gfa.gz 
+g8_remove_chunk_fix killed_small=4 big_DIFF=0 err_invalid_then_assert.gfa err_invalid_then_lstar.gfa err_invalid_then_snostar.gfa err_invalid_then_stol.gfa 

@@ -1,0 +1,8 @@
+{
+  "chr22-1536": {
+    "graph": "chr22_graph",
+    "reads": "chr22_reads_1536",
+    "repetitions": 1,
+    "configurations": [["all", 20, "0-19"]]
+  }
+}

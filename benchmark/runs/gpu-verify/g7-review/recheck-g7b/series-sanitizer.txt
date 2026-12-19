@@ -1,0 +1,8 @@
+=== memcheck-chunks 22:39:51
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= LEAK SUMMARY: 0 bytes leaked in 0 allocations ========= ERROR SUMMARY: 0 errors  wall=25.98 GPUMIN chunks=17      20 batches=1 
+=== memcheck-multibatch 22:40:17
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= LEAK SUMMARY: 0 bytes leaked in 0 allocations ========= ERROR SUMMARY: 0 errors  wall=27.14 GPUMIN chunks=1       9 batches=3      10 batches=4       1 batches=5 
+=== initcheck-chunks 22:40:44
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= ERROR SUMMARY: 0 errors  wall=23.10 GPUMIN chunks=17      20 batches=1 
+=== initcheck-multibatch 22:41:07
+rc=0 20 idxOK 41 minOK 0 FAIL; ========= ERROR SUMMARY: 0 errors  wall=24.97 GPUMIN chunks=1       9 batches=3      10 batches=4       1 batches=5 

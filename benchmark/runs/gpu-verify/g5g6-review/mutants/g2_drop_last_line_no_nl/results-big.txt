@@ -1,0 +1,8 @@
+t=default SAME big_err_invalid_then_late_l.gfa | upstream: error CommonUtils::InvalidGraphException: terOffset < 64 | fast: error CommonUtils::InvalidGraphException: terOffset < 64
+t=default SAME big_err_l_then_late_invalid.gfa | upstream: error CommonUtils::InvalidGraphException: Unspecified edge overlaps (*) are not supported | fast: error CommonUtils::InvalidGraphException: Unspecified edge overlaps (*) are not supported
+t=default SAME big_long_line.gfa | upstream: graph nodes=3 edges=2 bp=104857606 digest=ff93b25423a91452 | fast: graph nodes=3 edges=2 bp=104857606 digest=ff93b25423a91452
+t=default DIFF big_long_line_nonl.gfa | upstream: graph nodes=2 edges=0 bp=104857604 digest=884dd62bf7bf6d7c | fast: graph nodes=1 edges=0 bp=4 digest=9a2b1253a7169580
+t=default SAME big_many_lines_crlf.gfa | upstream: graph nodes=4347 edges=8692 bp=209726264 digest=d234a55938984a18 | fast: graph nodes=4347 edges=8692 bp=209726264 digest=d234a55938984a18
+t=default SAME big_many_lines.gfa | upstream: graph nodes=4347 edges=8692 bp=209726264 digest=d234a55938984a18 | fast: graph nodes=4347 edges=8692 bp=209726264 digest=d234a55938984a18
+t=default SAME big_long_line.gfa.gz | upstream: graph nodes=3 edges=2 bp=104857606 digest=ff93b25423a91452 | fast: graph nodes=3 edges=2 bp=104857606 digest=ff93b25423a91452
+t=default SAME big_many_lines.gfa.gz | upstream: graph nodes=4347 edges=8692 bp=209726264 digest=d234a55938984a18 | fast: graph nodes=4347 edges=8692 bp=209726264 digest=d234a55938984a18

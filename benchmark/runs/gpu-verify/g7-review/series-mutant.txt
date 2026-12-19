@@ -1,0 +1,45 @@
+=== m1-poison-delays-chunk499979 22:08:45 env=[GA_REVIEW_POISON=1 GA_REVIEW_MERGE_DELAY_MS=2 GA_REVIEW_COPY_DELAY_US=1500] args=[--gpumin-pipeline overlap --gpuidx-cache 1 --max-chunk-records 499979]
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=133 chunk_records=499979 overlap=1 
+pipeline=full cache=1
+     20 batches=1 
+cache_hits=525 cache_misses=55
+gaf_exact_rc=0   "affected_read_ids": 0 } 
+=== m2-poison-maxrec1000003 22:09:14 env=[GA_REVIEW_POISON=1] args=[--gpumin-pipeline overlap --gpuidx-cache 1 --max-records 1000003]
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=1 chunk_records=66391601 overlap=1 
+pipeline=full cache=1
+      9 batches=3      10 batches=4       1 batches=5 
+cache_hits=156 cache_misses=12
+gaf_exact_rc=0   "affected_read_ids": 0 } 
+=== m3-poison-default 22:09:44 env=[GA_REVIEW_POISON=1] args=[--gpumin-pipeline overlap --gpuidx-cache 1]
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=1 chunk_records=66391601 overlap=1 
+pipeline=full cache=1
+     20 batches=1 
+cache_hits=416 cache_misses=53
+gaf_exact_rc=0   "affected_read_ids": 0 } 
+=== x1-mut-earlyrelease 22:10:13 env=[GA_REVIEW_MUT=earlyrelease GA_REVIEW_COPYOUT_DELAY_MS=20] args=[--gpumin-pipeline overlap --gpuidx-cache 1]
+run_gpu rc=1
+IDXVERIFY_OK=0 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=1 chunk_records=66391601 overlap=1 
+pipeline=full cache=1
+
+gaf_exact_rc=1            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ FileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g7-review/runs/x1-mut-earlyrelease/*/alignment.gaf' 
+=== x2-mut-noevent 22:10:18 env=[GA_REVIEW_MUT=noevent GA_REVIEW_COPY_DELAY_US=1500] args=[--gpumin-pipeline overlap --gpuidx-cache 1 --max-chunk-records 499979]
+run_gpu rc=1
+IDXVERIFY_OK=0 MIN_OK=1 FAILLINES=1
+GPUMIN chunks=133 chunk_records=499979 overlap=1 
+pipeline=full cache=1
+
+gaf_exact_rc=1            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ FileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g7-review/runs/x2-mut-noevent/*/alignment.gaf' 
+=== x3-mut-nomergewait 22:10:21 env=[GA_REVIEW_MUT=nomergewait GA_REVIEW_MERGE_DELAY_MS=2] args=[--gpumin-pipeline overlap --gpuidx-cache 1 --max-chunk-records 499979]
+run_gpu rc=1
+IDXVERIFY_OK=0 MIN_OK=1 FAILLINES=1
+GPUMIN chunks=133 chunk_records=499979 overlap=1 
+pipeline=full cache=1
+
+gaf_exact_rc=1            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ FileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g7-review/runs/x3-mut-nomergewait/*/alignment.gaf' 

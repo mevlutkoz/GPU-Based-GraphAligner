@@ -1,0 +1,224 @@
+seed=101 nodes=1500 edges=5697 ambiguous_nodes=1097 total_bp=462711 numeric=False
+seed101 fast-t4-fdefault exit=0 GFALOADVERIFY result=OK nodes=1500 bp=462711|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=5887|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=5887|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.7|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2670 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=152658 reference_ms=1.7
+seed101 fast-t20-fdefault exit=0 GFALOADVERIFY result=OK nodes=1500 bp=462711|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=5887|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=5887|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.8|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2670 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=152642 reference_ms=1.8
+seed101 upstream-fdefault exit=0
+  gaf upstream vs fast-t4-fdefault: exit=0 {"reference_rows":33,"candidate_rows":33,"exact_common_rows":33,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-fdefault: exit=0 {"reference_rows":33,"candidate_rows":33,"exact_common_rows":33,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed101 fast-t4-f0 exit=0 GFALOADVERIFY result=OK nodes=1500 bp=462711|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=5887|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=5887|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=2.1|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2670 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=152658 reference_ms=2.1
+seed101 fast-t20-f0 exit=0 GFALOADVERIFY result=OK nodes=1500 bp=462711|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=5887|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=5887|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.8|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2670 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=152642 reference_ms=1.8
+seed101 upstream-f0 exit=0
+  gaf upstream vs fast-t4-f0: exit=0 {"reference_rows":33,"candidate_rows":33,"exact_common_rows":33,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0: exit=0 {"reference_rows":33,"candidate_rows":33,"exact_common_rows":33,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed101 fast-t4-f0.5 exit=0 GFALOADVERIFY result=OK nodes=1500 bp=462711|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=5887|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=5887|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.7|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2670 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=152658 reference_ms=1.7
+seed101 fast-t20-f0.5 exit=0 GFALOADVERIFY result=OK nodes=1500 bp=462711|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=5887|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=5887|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.1|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=2.0|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2670 reference_ms=1.1
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=152642 reference_ms=2.0
+seed101 upstream-f0.5 exit=0
+  gaf upstream vs fast-t4-f0.5: exit=0 {"reference_rows":33,"candidate_rows":33,"exact_common_rows":33,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0.5: exit=0 {"reference_rows":33,"candidate_rows":33,"exact_common_rows":33,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=102 nodes=4000 edges=15152 ambiguous_nodes=2933 total_bp=1250300 numeric=True
+seed102 fast-t4-fdefault exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1250300|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16478|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16478|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.8|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=4.7|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7049 reference_ms=2.8
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=398270 reference_ms=4.7
+seed102 fast-t20-fdefault exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1250300|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16478|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16478|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.8|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=5.5|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7049 reference_ms=2.8
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=398254 reference_ms=5.5
+seed102 upstream-fdefault exit=0
+  gaf upstream vs fast-t4-fdefault: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-fdefault: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed102 fast-t4-f0 exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1250300|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16478|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16478|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.7|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=4.5|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7049 reference_ms=2.7
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=398270 reference_ms=4.5
+seed102 fast-t20-f0 exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1250300|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16478|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16478|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.7|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=4.8|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7049 reference_ms=2.7
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=398254 reference_ms=4.8
+seed102 upstream-f0 exit=0
+  gaf upstream vs fast-t4-f0: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed102 fast-t4-f0.5 exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1250300|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16478|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16478|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.7|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=9.8|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7049 reference_ms=2.7
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=398270 reference_ms=9.8
+seed102 fast-t20-f0.5 exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1250300|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16478|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16478|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.7|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=4.8|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7049 reference_ms=2.7
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=398254 reference_ms=4.8
+seed102 upstream-f0.5 exit=0
+  gaf upstream vs fast-t4-f0.5: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0.5: exit=0 {"reference_rows":27,"candidate_rows":27,"exact_common_rows":27,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=103 nodes=400 edges=1524 ambiguous_nodes=295 total_bp=124473 numeric=False
+seed103 fast-t4-fdefault exit=0 GFALOADVERIFY result=OK nodes=400 bp=124473|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1759|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1759|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=705 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=38304 reference_ms=0.3
+seed103 fast-t20-fdefault exit=0 GFALOADVERIFY result=OK nodes=400 bp=124473|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1759|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1759|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=705 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=38288 reference_ms=0.3
+seed103 upstream-fdefault exit=0
+  gaf upstream vs fast-t4-fdefault: exit=0 {"reference_rows":14,"candidate_rows":14,"exact_common_rows":14,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-fdefault: exit=0 {"reference_rows":14,"candidate_rows":14,"exact_common_rows":14,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed103 fast-t4-f0 exit=0 GFALOADVERIFY result=OK nodes=400 bp=124473|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1759|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1759|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=705 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=38304 reference_ms=0.3
+seed103 fast-t20-f0 exit=0 GFALOADVERIFY result=OK nodes=400 bp=124473|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1759|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1759|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=705 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=38288 reference_ms=0.3
+seed103 upstream-f0 exit=0
+  gaf upstream vs fast-t4-f0: exit=0 {"reference_rows":14,"candidate_rows":14,"exact_common_rows":14,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0: exit=0 {"reference_rows":14,"candidate_rows":14,"exact_common_rows":14,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed103 fast-t4-f0.5 exit=0 GFALOADVERIFY result=OK nodes=400 bp=124473|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1759|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1759|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=705 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=38304 reference_ms=0.3
+seed103 fast-t20-f0.5 exit=0 GFALOADVERIFY result=OK nodes=400 bp=124473|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1759|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1759|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=705 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=38288 reference_ms=0.3
+seed103 upstream-f0.5 exit=0
+  gaf upstream vs fast-t4-f0.5: exit=0 {"reference_rows":14,"candidate_rows":14,"exact_common_rows":14,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0.5: exit=0 {"reference_rows":14,"candidate_rows":14,"exact_common_rows":14,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=104 nodes=400 edges=1530 ambiguous_nodes=293 total_bp=140909 numeric=False
+seed104 fast-t4-fdefault exit=0 GFALOADVERIFY result=OK nodes=400 bp=140909|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1758|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1758|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=687 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=46574 reference_ms=0.4
+seed104 fast-t20-fdefault exit=0 GFALOADVERIFY result=OK nodes=400 bp=140909|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1758|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1758|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=687 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=46558 reference_ms=0.3
+seed104 upstream-fdefault exit=0
+  gaf upstream vs fast-t4-fdefault: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-fdefault: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed104 fast-t4-f0 exit=0 GFALOADVERIFY result=OK nodes=400 bp=140909|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1758|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1758|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=687 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=46574 reference_ms=0.4
+seed104 fast-t20-f0 exit=0 GFALOADVERIFY result=OK nodes=400 bp=140909|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1758|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1758|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=687 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=46558 reference_ms=0.3
+seed104 upstream-f0 exit=0
+  gaf upstream vs fast-t4-f0: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed104 fast-t4-f0.5 exit=0 GFALOADVERIFY result=OK nodes=400 bp=140909|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1758|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1758|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=687 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=46574 reference_ms=0.4
+seed104 fast-t20-f0.5 exit=0 GFALOADVERIFY result=OK nodes=400 bp=140909|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1758|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1758|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=687 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=46558 reference_ms=0.4
+seed104 upstream-f0.5 exit=0
+  gaf upstream vs fast-t4-f0.5: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0.5: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=105 nodes=1500 edges=5725 ambiguous_nodes=1113 total_bp=447243 numeric=True
+seed105 fast-t4-fdefault exit=0 GFALOADVERIFY result=OK nodes=1500 bp=447243|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=6300|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=6300|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.7|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2622 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=138791 reference_ms=1.7
+seed105 fast-t20-fdefault exit=0 GFALOADVERIFY result=OK nodes=1500 bp=447243|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=6300|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=6300|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.7|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2622 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=138775 reference_ms=1.7
+seed105 upstream-fdefault exit=0
+  gaf upstream vs fast-t4-fdefault: exit=0 {"reference_rows":26,"candidate_rows":26,"exact_common_rows":26,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-fdefault: exit=0 {"reference_rows":26,"candidate_rows":26,"exact_common_rows":26,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed105 fast-t4-f0 exit=0 GFALOADVERIFY result=OK nodes=1500 bp=447243|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=6300|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=6300|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.7|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2622 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=138791 reference_ms=1.7
+seed105 fast-t20-f0 exit=0 GFALOADVERIFY result=OK nodes=1500 bp=447243|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=6300|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=6300|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.6|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2622 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=138775 reference_ms=1.6
+seed105 upstream-f0 exit=0
+  gaf upstream vs fast-t4-f0: exit=0 {"reference_rows":26,"candidate_rows":26,"exact_common_rows":26,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0: exit=0 {"reference_rows":26,"candidate_rows":26,"exact_common_rows":26,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed105 fast-t4-f0.5 exit=0 GFALOADVERIFY result=OK nodes=1500 bp=447243|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=6300|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=6300|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.1|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.7|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2622 reference_ms=1.1
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=138791 reference_ms=1.7
+seed105 fast-t20-f0.5 exit=0 GFALOADVERIFY result=OK nodes=1500 bp=447243|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=6300|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=6300|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=1.0|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=1.7|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=3000 reference_keys=3000 nonzero=2622 reference_ms=1.0
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=138775 reference_ms=1.7
+seed105 upstream-f0.5 exit=0
+  gaf upstream vs fast-t4-f0.5: exit=0 {"reference_rows":26,"candidate_rows":26,"exact_common_rows":26,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0.5: exit=0 {"reference_rows":26,"candidate_rows":26,"exact_common_rows":26,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=106 nodes=400 edges=1521 ambiguous_nodes=288 total_bp=116205 numeric=False
+seed106 fast-t4-fdefault exit=0 GFALOADVERIFY result=OK nodes=400 bp=116205|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1436|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1436|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=707 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=38362 reference_ms=0.4
+seed106 fast-t20-fdefault exit=0 GFALOADVERIFY result=OK nodes=400 bp=116205|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1436|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1436|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=707 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=38346 reference_ms=0.4
+seed106 upstream-fdefault exit=0
+  gaf upstream vs fast-t4-fdefault: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-fdefault: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed106 fast-t4-f0 exit=0 GFALOADVERIFY result=OK nodes=400 bp=116205|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1436|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1436|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=707 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=38362 reference_ms=0.3
+seed106 fast-t20-f0 exit=0 GFALOADVERIFY result=OK nodes=400 bp=116205|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1436|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1436|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.5|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=707 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=38346 reference_ms=0.5
+seed106 upstream-f0 exit=0
+  gaf upstream vs fast-t4-f0: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed106 fast-t4-f0.5 exit=0 GFALOADVERIFY result=OK nodes=400 bp=116205|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1436|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1436|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=707 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=38362 reference_ms=0.3
+seed106 fast-t20-f0.5 exit=0 GFALOADVERIFY result=OK nodes=400 bp=116205|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1436|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1436|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=707 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=38346 reference_ms=0.4
+seed106 upstream-f0.5 exit=0
+  gaf upstream vs fast-t4-f0.5: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0.5: exit=0 {"reference_rows":24,"candidate_rows":24,"exact_common_rows":24,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=107 nodes=4000 edges=15236 ambiguous_nodes=2952 total_bp=1255425 numeric=False
+seed107 fast-t4-fdefault exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1255425|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16980|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16980|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.8|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=4.7|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7006 reference_ms=2.8
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=397631 reference_ms=4.7
+seed107 fast-t20-fdefault exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1255425|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16980|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16980|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.9|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=4.9|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7006 reference_ms=2.9
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=397615 reference_ms=4.9
+seed107 upstream-fdefault exit=0
+  gaf upstream vs fast-t4-fdefault: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-fdefault: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed107 fast-t4-f0 exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1255425|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16980|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16980|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.6|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=4.6|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7006 reference_ms=2.6
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=397631 reference_ms=4.6
+seed107 fast-t20-f0 exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1255425|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16980|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16980|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.7|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=4.8|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7006 reference_ms=2.7
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=397615 reference_ms=4.8
+seed107 upstream-f0 exit=0
+  gaf upstream vs fast-t4-f0: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed107 fast-t4-f0.5 exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1255425|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16980|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16980|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.7|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=4.6|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7006 reference_ms=2.7
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=397631 reference_ms=4.6
+seed107 fast-t20-f0.5 exit=0 GFALOADVERIFY result=OK nodes=4000 bp=1255425|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=16980|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=16980|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=2.8|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=5.1|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=8000 reference_keys=8000 nonzero=7006 reference_ms=2.8
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=397615 reference_ms=5.1
+seed107 upstream-f0.5 exit=0
+  gaf upstream vs fast-t4-f0.5: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0.5: exit=0 {"reference_rows":22,"candidate_rows":22,"exact_common_rows":22,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed=108 nodes=400 edges=1524 ambiguous_nodes=275 total_bp=130862 numeric=True
+seed108 fast-t4-fdefault exit=0 GFALOADVERIFY result=OK nodes=400 bp=130862|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1784|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1784|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.5|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=702 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=43918 reference_ms=0.5
+seed108 fast-t20-fdefault exit=0 GFALOADVERIFY result=OK nodes=400 bp=130862|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1784|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1784|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=702 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=43902 reference_ms=0.4
+seed108 upstream-fdefault exit=0
+  gaf upstream vs fast-t4-fdefault: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-fdefault: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed108 fast-t4-f0 exit=0 GFALOADVERIFY result=OK nodes=400 bp=130862|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1784|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1784|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=702 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=43918 reference_ms=0.4
+seed108 fast-t20-f0 exit=0 GFALOADVERIFY result=OK nodes=400 bp=130862|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1784|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1784|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=702 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=3 reference=3 counts=43902 reference_ms=0.3
+seed108 upstream-f0 exit=0
+  gaf upstream vs fast-t4-f0: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+seed108 fast-t4-f0.5 exit=0 GFALOADVERIFY result=OK nodes=400 bp=130862|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1784|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1784|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.4|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=702 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=43918 reference_ms=0.4
+seed108 fast-t20-f0.5 exit=0 GFALOADVERIFY result=OK nodes=400 bp=130862|GBUILDVERIFY stage=nodes result=OK ambiguous_dinodes=1784|GBUILDVERIFY stage=finalize result=OK ambiguous_dinodes=1784|INDEXEXTRAVERIFY stage=node_offsets result=OK reference_ms=0.3|INDEXEXTRAVERIFY stage=frequencies result=OK reference_ms=0.3|
+    INDEXEXTRAVERIFY stage=node_offsets result=OK keys=800 reference_keys=800 nonzero=702 reference_ms=0.3
+    INDEXEXTRAVERIFY stage=frequencies result=OK max_count=2 reference=2 counts=43902 reference_ms=0.3
+seed108 upstream-f0.5 exit=0
+  gaf upstream vs fast-t4-f0.5: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}
+  gaf upstream vs fast-t20-f0.5: exit=0 {"reference_rows":23,"candidate_rows":23,"exact_common_rows":23,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0}

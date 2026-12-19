@@ -1,0 +1,8 @@
+memcheck striped rc=0 ========= ERROR SUMMARY: 0 errors  ========= ERROR SUMMARY: 0 errors
+racecheck striped rc=0 ========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)  ========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+initcheck striped rc=0 ========= ERROR SUMMARY: 0 errors  ========= ERROR SUMMARY: 0 errors
+synccheck striped rc=0 ========= ERROR SUMMARY: 0 errors  ========= ERROR SUMMARY: 0 errors
+memcheck bitmap rc=0 ========= ERROR SUMMARY: 0 errors  ========= ERROR SUMMARY: 0 errors
+racecheck bitmap rc=0 ========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)  ========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+initcheck bitmap rc=0 ========= ERROR SUMMARY: 0 errors  ========= ERROR SUMMARY: 0 errors
+synccheck bitmap rc=0 ========= ERROR SUMMARY: 0 errors  ========= ERROR SUMMARY: 0 errors

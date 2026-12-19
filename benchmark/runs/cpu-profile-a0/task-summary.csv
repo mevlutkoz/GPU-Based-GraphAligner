@@ -1,0 +1,171 @@
+workload,phase,tid,start_clock_ticks,samples,cpu_s_observed,cpu_ids,cpu_changes_observed,voluntary_switch_delta,involuntary_switch_delta
+chr22-1536-all-t20-r01,startup,779,3830132,1,0.0,4,0,0,0
+chr22-1536-all-t20-r01,load_graph,779,3830132,2,0.2,10,0,0,1
+chr22-1536-all-t20-r01,build_graph,779,3830132,12,2.22,10 11,1,0,4
+chr22-1536-all-t20-r01,minimizer_index,779,3830132,16,0.1,10 11,2,3,1
+chr22-1536-all-t20-r01,minimizer_index,780,3830430,14,2.54,3 18 19,2,30,387
+chr22-1536-all-t20-r01,minimizer_index,781,3830430,13,2.36,2 8,1,51,131
+chr22-1536-all-t20-r01,minimizer_index,782,3830430,14,2.46,16 17 19,2,28,96
+chr22-1536-all-t20-r01,minimizer_index,783,3830430,14,2.54,0 1 11 16,4,37,178
+chr22-1536-all-t20-r01,minimizer_index,784,3830430,14,2.53,9 12 15,2,39,83
+chr22-1536-all-t20-r01,minimizer_index,785,3830430,13,2.37,5 10 17,2,32,59
+chr22-1536-all-t20-r01,minimizer_index,786,3830430,14,2.39,16 18 19,3,38,119
+chr22-1536-all-t20-r01,minimizer_index,787,3830430,14,2.58,4 6,1,35,49
+chr22-1536-all-t20-r01,minimizer_index,788,3830430,15,2.76,2 6 7,2,36,114
+chr22-1536-all-t20-r01,minimizer_index,789,3830430,13,2.35,8 12,1,47,73
+chr22-1536-all-t20-r01,minimizer_index,790,3830430,13,2.37,2 4 6,2,46,70
+chr22-1536-all-t20-r01,minimizer_index,791,3830430,14,2.57,1 15,1,36,34
+chr22-1536-all-t20-r01,minimizer_index,792,3830430,15,2.75,3 7 8,2,36,121
+chr22-1536-all-t20-r01,minimizer_index,793,3830430,13,2.38,13,0,35,58
+chr22-1536-all-t20-r01,minimizer_index,794,3830430,13,2.36,14 15,1,41,24
+chr22-1536-all-t20-r01,minimizer_index,795,3830430,15,2.62,11 12 17 18,3,35,282
+chr22-1536-all-t20-r01,minimizer_index,796,3830430,15,2.62,9 14 18,2,36,382
+chr22-1536-all-t20-r01,minimizer_index,797,3830430,14,2.59,10 11,2,31,76
+chr22-1536-all-t20-r01,minimizer_index,798,3830430,14,2.39,5 12 16 17 19,4,34,136
+chr22-1536-all-t20-r01,minimizer_index,799,3830430,15,2.72,6 11 14,2,36,118
+chr22-1536-all-t20-r01,minimizer_index,1019,3830622,1,0.0,11,0,0,0
+chr22-1536-all-t20-r01,alignment,779,3830132,102,0.0,8 11,1,1,0
+chr22-1536-all-t20-r01,alignment,1300,3830763,82,0.05,2 3,1,1631,10
+chr22-1536-all-t20-r01,alignment,1302,3830763,102,0.03,9 13,1,2038,59
+chr22-1536-all-t20-r01,alignment,1306,3830763,96,19.1,0 2 16 18,4,0,672
+chr22-1536-all-t20-r01,alignment,1307,3830763,102,20.39,2 3 10,2,0,1891
+chr22-1536-all-t20-r01,alignment,1308,3830763,96,19.17,4 5,1,0,964
+chr22-1536-all-t20-r01,alignment,1309,3830763,97,19.48,11,0,1,375
+chr22-1536-all-t20-r01,alignment,1310,3830763,96,19.19,6 7 15,4,1,253
+chr22-1536-all-t20-r01,alignment,1311,3830763,96,19.03,0 16 17 19,4,1,618
+chr22-1536-all-t20-r01,alignment,1312,3830763,100,20.07,7 8 14,2,1,535
+chr22-1536-all-t20-r01,alignment,1313,3830763,99,19.88,13,0,1,2476
+chr22-1536-all-t20-r01,alignment,1314,3830763,97,19.45,4 10,1,1,219
+chr22-1536-all-t20-r01,alignment,1315,3830763,96,19.05,5 6 7,3,2,531
+chr22-1536-all-t20-r01,alignment,1316,3830763,96,19.3,1,0,1,1155
+chr22-1536-all-t20-r01,alignment,1317,3830763,95,19.08,0 3,1,2,689
+chr22-1536-all-t20-r01,alignment,1318,3830763,97,19.29,4 8 16 17 18,4,2,455
+chr22-1536-all-t20-r01,alignment,1319,3830763,96,19.26,14 15,1,1,406
+chr22-1536-all-t20-r01,alignment,1320,3830763,95,18.98,8 9,1,0,525
+chr22-1536-all-t20-r01,alignment,1321,3830763,97,19.54,12 14,1,0,159
+chr22-1536-all-t20-r01,alignment,1322,3830763,96,18.95,6 16 18 19,4,1,717
+chr22-1536-all-t20-r01,alignment,1323,3830763,95,18.97,8 9,1,0,1024
+chr22-1536-all-t20-r01,alignment,1324,3830763,97,19.21,0 17 18 19,5,0,363
+chr22-1536-all-t20-r01,alignment,1325,3830763,97,18.91,16 17 18 19,6,0,5172
+full-339-all-t20-r01,startup,1326,3832901,1,0.0,11,0,0,0
+full-339-all-t20-r01,load_graph,1326,3832901,86,17.04,11,0,0,70
+full-339-all-t20-r01,build_graph,1326,3832901,399,79.79,6 8 10 11,5,0,350
+full-339-all-t20-r01,minimizer_index,1326,3832901,1072,10.85,9 10 12,2,6,43
+full-339-all-t20-r01,minimizer_index,1327,3842944,990,194.9,1 14 15 16 17 18 19,15,89,4457
+full-339-all-t20-r01,minimizer_index,1328,3842944,849,169.58,4 12 13 18,10,175,3018
+full-339-all-t20-r01,minimizer_index,1329,3842944,833,165.68,6 7 10 11 12 16 17 18 19,18,173,3483
+full-339-all-t20-r01,minimizer_index,1330,3842944,1001,196.43,2 4 5 6 8 10 11 12 16 17 18 19,14,124,9269
+full-339-all-t20-r01,minimizer_index,1331,3842944,1012,199.21,0 2 10 11 12 14 16 17 18 19,32,95,9166
+full-339-all-t20-r01,minimizer_index,1332,3842944,838,167.52,0 1 2 14 15 18,6,158,5194
+full-339-all-t20-r01,minimizer_index,1333,3842944,818,161.45,6 7 12 14 16 17 18 19,20,121,18431
+full-339-all-t20-r01,minimizer_index,1334,3842944,1017,199.29,0 1 5 6 7 8 16 17 18 19,18,142,3871
+full-339-all-t20-r01,minimizer_index,1335,3842944,995,196.31,6 8 9 12,11,110,3315
+full-339-all-t20-r01,minimizer_index,1336,3842944,845,169.08,6 8 9 12 13,6,172,2392
+full-339-all-t20-r01,minimizer_index,1337,3842944,810,160.86,2 10 14 16 17 18 19,16,200,12480
+full-339-all-t20-r01,minimizer_index,1338,3842944,996,195.0,2 4 5 16 17 18 19,21,105,7846
+full-339-all-t20-r01,minimizer_index,1339,3842944,987,194.54,0 1 14 15,10,157,2670
+full-339-all-t20-r01,minimizer_index,1340,3842944,846,169.1,0 1 8 10 11 12 16 19,9,170,2619
+full-339-all-t20-r01,minimizer_index,1341,3842944,810,163.34,6 7,1,144,578
+full-339-all-t20-r01,minimizer_index,1342,3842944,992,196.99,2 6 7 10 16 17 19,13,189,3029
+full-339-all-t20-r01,minimizer_index,1343,3842944,991,195.97,3,0,150,2068
+full-339-all-t20-r01,minimizer_index,1344,3842944,857,170.96,0 4 10 11 12,9,164,2584
+full-339-all-t20-r01,minimizer_index,1345,3842944,819,164.81,2 4 14 15,9,156,1929
+full-339-all-t20-r01,minimizer_index,1346,3842944,1000,197.15,6 9 12 13,6,134,7561
+full-339-all-t20-r01,minimizer_index,1347,3849559,2,0.21,16,0,0,3
+full-339-all-t20-r01,minimizer_index,1348,3849595,2,0.2,16,0,0,4
+full-339-all-t20-r01,minimizer_index,1349,3849598,2,0.2,10,0,0,4
+full-339-all-t20-r01,minimizer_index,1350,3849613,2,0.21,14,0,0,2
+full-339-all-t20-r01,minimizer_index,1351,3849634,4,0.61,10,0,0,13
+full-339-all-t20-r01,minimizer_index,1352,3849634,3,0.41,0,0,0,10
+full-339-all-t20-r01,minimizer_index,1353,3849639,1,0.0,2,0,0,0
+full-339-all-t20-r01,minimizer_index,1354,3849650,3,0.41,13,0,0,2
+full-339-all-t20-r01,minimizer_index,1356,3849656,5,0.81,2,0,0,33
+full-339-all-t20-r01,minimizer_index,1357,3849663,1,0.0,14,0,0,0
+full-339-all-t20-r01,minimizer_index,1378,3849680,3,0.41,7,0,0,0
+full-339-all-t20-r01,minimizer_index,1379,3849686,4,0.61,1,0,0,10
+full-339-all-t20-r01,minimizer_index,1380,3849686,3,0.41,11,0,0,4
+full-339-all-t20-r01,minimizer_index,1381,3849688,7,1.22,0,0,0,28
+full-339-all-t20-r01,minimizer_index,1382,3849696,3,0.41,4,0,0,3
+full-339-all-t20-r01,minimizer_index,1383,3849705,6,1.03,13,0,0,3
+full-339-all-t20-r01,minimizer_index,1384,3849713,2,0.2,12,0,0,8
+full-339-all-t20-r01,minimizer_index,1385,3849731,4,0.61,7,0,0,0
+full-339-all-t20-r01,minimizer_index,1388,3849751,5,0.82,11,0,0,8
+full-339-all-t20-r01,minimizer_index,1390,3849759,8,1.43,12,0,0,39
+full-339-all-t20-r01,minimizer_index,1391,3849762,1,0.0,4,0,0,0
+full-339-all-t20-r01,minimizer_index,1433,3849775,7,1.21,1,0,0,35
+full-339-all-t20-r01,minimizer_index,1434,3849809,5,0.81,10,0,0,44
+full-339-all-t20-r01,minimizer_index,1435,3849819,1,0.0,7,0,0,0
+full-339-all-t20-r01,minimizer_index,1436,3849834,2,0.2,0,0,0,2
+full-339-all-t20-r01,minimizer_index,1438,3849840,2,0.2,13,0,0,0
+full-339-all-t20-r01,minimizer_index,1460,3849858,2,0.21,11,0,0,23
+full-339-all-t20-r01,minimizer_index,1462,3849883,1,0.0,13,0,0,0
+full-339-all-t20-r01,minimizer_index,1463,3849886,1,0.0,0,0,0,0
+full-339-all-t20-r01,minimizer_index,1527,3849912,8,1.42,11,0,0,17
+full-339-all-t20-r01,minimizer_index,1528,3849913,1,0.0,12,0,0,0
+full-339-all-t20-r01,minimizer_index,1529,3849925,2,0.2,1,0,0,8
+full-339-all-t20-r01,minimizer_index,1530,3849946,1,0.0,12,0,0,0
+full-339-all-t20-r01,minimizer_index,1574,3850085,1,0.0,15,0,0,0
+full-339-all-t20-r01,minimizer_index,1575,3850111,1,0.0,15,0,0,0
+full-339-all-t20-r01,minimizer_index,1597,3850352,6,1.03,16,0,0,14
+full-339-all-t20-r01,minimizer_index,1598,3850392,11,2.04,14,0,0,38
+full-339-all-t20-r01,minimizer_index,1599,3850396,6,1.03,19,0,0,5
+full-339-all-t20-r01,minimizer_index,1600,3850455,7,1.24,17,0,0,54
+full-339-all-t20-r01,minimizer_index,1601,3850457,10,1.86,5,0,0,23
+full-339-all-t20-r01,minimizer_index,1602,3850467,8,1.44,16,0,0,28
+full-339-all-t20-r01,minimizer_index,1603,3850477,10,1.85,9,0,0,114
+full-339-all-t20-r01,minimizer_index,1604,3850485,10,1.86,3,0,0,21
+full-339-all-t20-r01,minimizer_index,1605,3850523,14,2.66,1,0,0,42
+full-339-all-t20-r01,minimizer_index,1606,3850532,10,1.85,11,0,0,14
+full-339-all-t20-r01,minimizer_index,1607,3850532,10,1.85,8,0,0,11
+full-339-all-t20-r01,minimizer_index,1608,3850532,10,1.85,6,0,0,31
+full-339-all-t20-r01,minimizer_index,1609,3850597,8,1.45,17,0,0,63
+full-339-all-t20-r01,minimizer_index,1610,3850607,13,2.46,14,0,0,23
+full-339-all-t20-r01,minimizer_index,1611,3850638,5,0.82,2,0,0,29
+full-339-all-t20-r01,minimizer_index,1612,3850653,13,2.47,5,0,0,41
+full-339-all-t20-r01,minimizer_index,1613,3850680,14,2.66,9,0,0,174
+full-339-all-t20-r01,minimizer_index,1614,3850693,12,2.26,3,0,0,40
+full-339-all-t20-r01,minimizer_index,1616,3850742,13,2.47,8,0,0,23
+full-339-all-t20-r01,minimizer_index,1617,3850743,14,2.66,5 6,1,0,47
+full-339-all-t20-r01,minimizer_index,1618,3850745,14,2.66,11,0,0,131
+full-339-all-t20-r01,minimizer_index,1619,3850748,1,0.0,2,0,0,0
+full-339-all-t20-r01,minimizer_index,1640,3850764,5,0.81,2,0,0,30
+full-339-all-t20-r01,minimizer_index,1641,3850807,4,0.62,1,0,0,11
+full-339-all-t20-r01,minimizer_index,1642,3850862,1,0.0,2,0,0,0
+full-339-all-t20-r01,minimizer_index,1664,3850886,4,0.62,1,0,0,8
+full-339-all-t20-r01,minimizer_index,1665,3850888,1,0.0,14,0,0,0
+full-339-all-t20-r01,minimizer_index,1687,3850933,5,0.82,6,0,0,9
+full-339-all-t20-r01,minimizer_index,1688,3850951,5,0.82,3,0,0,12
+full-339-all-t20-r01,minimizer_index,1689,3850961,5,0.83,9,0,0,55
+full-339-all-t20-r01,minimizer_index,1690,3850974,1,0.0,1,0,0,0
+full-339-all-t20-r01,minimizer_index,1712,3851015,5,0.82,8,0,0,5
+full-339-all-t20-r01,minimizer_index,1713,3851022,4,0.61,4,0,0,3
+full-339-all-t20-r01,minimizer_index,1715,3851025,5,0.82,5,0,0,14
+full-339-all-t20-r01,minimizer_index,1716,3851037,1,0.0,6,0,0,0
+full-339-all-t20-r01,minimizer_index,1739,3851058,1,0.0,3,0,0,0
+full-339-all-t20-r01,minimizer_index,1761,3851079,1,0.0,9,0,0,0
+full-339-all-t20-r01,minimizer_index,1783,3851119,1,0.0,8,0,0,0
+full-339-all-t20-r01,minimizer_index,1784,3851120,1,0.0,4,0,0,0
+full-339-all-t20-r01,alignment,1326,3832901,101,0.21,9,0,2,0
+full-339-all-t20-r01,alignment,1847,3864462,38,0.0,10 11,1,749,0
+full-339-all-t20-r01,alignment,1849,3864462,99,0.02,0 3 5,2,1980,1
+full-339-all-t20-r01,alignment,1853,3864462,98,19.75,0 1 8 17,3,1,506
+full-339-all-t20-r01,alignment,1854,3864462,95,19.09,4 16,2,4,423
+full-339-all-t20-r01,alignment,1855,3864462,96,19.29,10 11,1,4,352
+full-339-all-t20-r01,alignment,1856,3864462,93,18.76,14,0,0,59
+full-339-all-t20-r01,alignment,1857,3864462,95,19.16,0 12,1,2,84
+full-339-all-t20-r01,alignment,1858,3864462,95,18.69,18,0,2,5244
+full-339-all-t20-r01,alignment,1859,3864462,94,18.94,0 16,1,1,658
+full-339-all-t20-r01,alignment,1860,3864462,95,19.16,6 8,1,0,54
+full-339-all-t20-r01,alignment,1861,3864462,96,19.35,2,0,3,428
+full-339-all-t20-r01,alignment,1862,3864462,95,19.1,6 7 19,2,3,177
+full-339-all-t20-r01,alignment,1863,3864462,93,18.69,0 1,1,2,1223
+full-339-all-t20-r01,alignment,1864,3864462,99,19.95,11 15,1,2,105
+full-339-all-t20-r01,alignment,1865,3864462,94,18.96,5,0,0,49
+full-339-all-t20-r01,alignment,1866,3864462,94,18.85,6 7,1,0,181
+full-339-all-t20-r01,alignment,1867,3864462,95,19.15,13,0,1,74
+full-339-all-t20-r01,alignment,1868,3864462,93,18.67,0 1,1,2,1251
+full-339-all-t20-r01,alignment,1869,3864462,93,18.76,3,0,2,38
+full-339-all-t20-r01,alignment,1870,3864462,97,19.55,9,0,3,1173
+full-339-all-t20-r01,alignment,1871,3864462,93,18.72,19,0,0,845
+full-339-all-t20-r01,alignment,1872,3864462,94,18.87,11,0,2,683
+full-339-all-t20-r01,shutdown,1326,3832901,1,0.0,9,0,0,0

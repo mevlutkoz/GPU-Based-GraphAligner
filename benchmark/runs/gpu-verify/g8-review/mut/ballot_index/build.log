@@ -1,0 +1,6 @@
+/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/g8-review/mut/ballot_index/gpu/src/GpuMinimizer.cu(195): warning #177-D: variable "<unnamed>::kWarps" was declared but never referenced
+   constexpr unsigned kWarps = kBlock / 32;
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+

@@ -1,0 +1,7 @@
+H	VN:Z:1.0
+S	a	ACGTACGTAC
+S	b	GGGTTTAAACCC
+L	a	+	b	-	3M
+L	b	+	a	+	0M
+S	c	nnnACGTryk
+L	c	-	a	-	2M

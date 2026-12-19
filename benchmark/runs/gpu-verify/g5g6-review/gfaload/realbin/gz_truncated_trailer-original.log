@@ -1,0 +1,50 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from cases/gz_truncated_trailer.gfa.gz
+GBUILD gg_load_gfa ms=0.8
+Build alignment graph
+GBUILD gb_breakpoints ms=0.0
+GBUILDFAST threads=20 bigraph_nodes=6 intermediates=10 normal_dinodes=7 ambiguous_dinodes=3 count_ms=0.2 size_ms=0.0 fill_ms=0.0 total_ms=0.2
+GBUILD gb_add_nodes ms=0.2
+GBUILD gb_add_edges ms=0.0
+GBUILD fin_asserts_pre ms=0.0
+GBUILD fin_renumber_ambiguous ms=0.0
+GBUILD fin_dinode_mapping ms=0.0
+GBUILD fin_component_order ms=0.0
+GBUILD fin_find_chains ms=0.0
+GBUILD fin_sparsen_components ms=0.0
+GBUILD fin_replace_edges ms=0.0
+GBUILD fin_asserts_post ms=0.0
+GBUILD gb_finalize ms=0.0
+GBUILD gg_build_from_gfa ms=0.3
+GBUILD gg_get_graph_total ms=1.1
+Build minimizer seeder from the graph
+INDEXEXTRA node_offsets threads=2 dinodes=10 keys=6 parallel_ms=0.0 total_ms=0.0
+GAINDEX mode=gpu verify=0 buckets=2
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=678 pipeline=full init_ms=194.142
+MINSTREAM nodes=6 positions=70 invalid=18 slots=10 bytes=142 build_ms=0.1
+GPUMIN chunks=1 chunk_records=0 records=0 h2d_ms=0.1 count_ms=0.0 alloc_ms=0.1 plan_ms=0.5 gen_ms=0.1 partition_ms=0.0 pack_ms=0.0 d2h_ms=0.0 merge_ms=0.0 free_ms=0.2 total_ms=1.5 h2d_bytes=142 d2h_bytes=0 device_used_peak_mib=682
+MINGEN mode=gpu buckets=2 records=0 stream_ms=0.1 generate_ms=1.6 total_ms=1.7
+IDXB bucket=0 mode=gpu full=0 n=0 unique=0 prepare_ms=0.000 register_ms=0.000 group_ms=0.063 bbhash_ms=0.006 lookup_ms=0.010 scatter_ms=0.000 verify_ms=0.000 total_ms=0.080
+GPUIDX bucket=0 n=0 unique=0 full=0 batches=0 capacity=0 wait_ms=0.000 plan_ms=0.000 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=0.000 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0
+IDXB bucket=1 mode=gpu full=0 n=0 unique=0 prepare_ms=0.000 register_ms=0.000 group_ms=0.014 bbhash_ms=0.003 lookup_ms=0.001 scatter_ms=0.000 verify_ms=0.000 total_ms=0.018
+GPUIDX bucket=1 n=0 unique=0 full=0 batches=0 capacity=0 wait_ms=0.000 plan_ms=0.000 hist_ms=0.000 h2d_ms=0.000 unpack_ms=0.000 sort_ms=0.000 rle_ms=0.000 mphf_ms=0.000 place_ms=0.000 pack_ms=0.000 d2h_ms=0.000 free_ms=0.000 gpu_total_ms=0.000 h2d_bytes=0 d2h_bytes=0 device_used_peak_mib=0 final_hash_keys=0
+INDEXEXTRA frequencies counts=0
+Warning: Minimizer seeder has no seed hits. Reads cannot be aligned. Try unchopping the graph with vg or a different seeding mode
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to realbin/gz_truncated_trailer-original.gaf
+Align
+Alignment finished
+Input reads: 1 (16bp)
+Seeds found: 0
+Seeds extended: 0
+Reads with a seed: 0 (0bp)
+Reads with an alignment: 0 (0bp)
+Alignments: 0 (0bp)
+End-to-end alignments: 0 (0bp)

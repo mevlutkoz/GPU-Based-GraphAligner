@@ -1,0 +1,144 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r01
+Finished chr22-1536-all-t20-r01: 27.1 s, 1.69 GiB
+  index: verify_ok=0 
+Starting full-339-p-physical-t08-r01
+Finished full-339-p-physical-t08-r01: 461.0 s, 31.03 GiB
+  index: verify_ok=0 
+Starting full-339-all-t20-r01
+Finished full-339-all-t20-r01: 369.3 s, 30.23 GiB
+  index: verify_ok=0 
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r01
+Finished chr22-1536-all-t20-r01: 26.3 s, 1.82 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 3.5, 'size_ms': 23.1, 'fill_ms': 8.6, 'total_ms': 36.4}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 81.2, 'generate_ms': 333.5, 'total_ms': 414.8}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=1040 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=4151.6 idxb_full_sum=20 idxb_group_ms_sum=4889.2
+Starting full-339-p-physical-t08-r01
+Finished full-339-p-physical-t08-r01: 86.2 s, 27.39 GiB
+  graphbuild: verify_ok=0 {'threads': 8, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 66.9, 'size_ms': 574.5, 'fill_ms': 226.7, 'total_ms': 883.3}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 8, 'records': 2195162877, 'stream_ms': 2097.1, 'generate_ms': 6359.4, 'total_ms': 8456.6}
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=11177 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=25090.7 idxb_full_sum=8 idxb_group_ms_sum=33037.5
+Starting full-339-all-t20-r01
+Finished full-339-all-t20-r01: 77.1 s, 27.25 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 62.5, 'size_ms': 586.0, 'fill_ms': 215.8, 'total_ms': 880.8}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 1955.9, 'generate_ms': 6319.5, 'total_ms': 8275.3}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=4784 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=62627.2 idxb_full_sum=20 idxb_group_ms_sum=79473.2
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r01
+Finished chr22-1536-all-t20-r01: 25.0 s, 1.75 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 3741754, 'keys': 173300, 'parallel_ms': 5.8, 'total_ms': 10.4} {'threads': 20, 'counts': 16531904, 'large': 8, 'index': 16515372, 'max_count': 378, 'total_ms': 8.8}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 129226296, 'chunks': 2, 's_lines': 86650, 'l_lines': 127681, 'nodes': 86650, 'edges': 255362, 'inflate_ms': 117.3, 'parse_ms': 68.2, 'queue_wait_ms': 103.5, 'encode_tail_ms': 11.9, 'move_ms': 1.6, 'finish_ms': 25.0, 'total_ms': 210.9}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 2.4, 'size_ms': 20.0, 'fill_ms': 7.5, 'total_ms': 30.8}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 82.0, 'generate_ms': 336.0, 'total_ms': 418.0}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=791 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=4107.1 idxb_full_sum=20 idxb_group_ms_sum=4816.9
+Starting full-339-p-physical-t08-r01
+Finished full-339-p-physical-t08-r01: 59.6 s, 27.66 GiB
+  indexextra: verify_ok=0 {'threads': 8, 'dinodes': 121317156, 'keys': 2700128, 'parallel_ms': 240.7, 'total_ms': 293.0} {'threads': 8, 'counts': 288372338, 'large': 730, 'index': 288083965, 'max_count': 298, 'total_ms': 125.8}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz', 'gzip': 1, 'threads': 8, 'encoders': 6, 'bytes': 4027036900, 'chunks': 61, 's_lines': 1350064, 'l_lines': 1987038, 'nodes': 1350064, 'edges': 3974076, 'inflate_ms': 2625.6, 'parse_ms': 2056.4, 'queue_wait_ms': 1818.9, 'encode_tail_ms': 0.0, 'move_ms': 30.6, 'finish_ms': 531.9, 'total_ms': 4438.0}
+  graphbuild: verify_ok=0 {'threads': 8, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 65.4, 'size_ms': 606.0, 'fill_ms': 226.7, 'total_ms': 916.9}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 8, 'records': 2195162877, 'stream_ms': 2093.3, 'generate_ms': 6528.3, 'total_ms': 8621.6}
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=10936 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=25650.9 idxb_full_sum=8 idxb_group_ms_sum=32783.4
+Starting full-339-all-t20-r01
+Finished full-339-all-t20-r01: 50.8 s, 27.36 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 121317156, 'keys': 2700128, 'parallel_ms': 169.6, 'total_ms': 223.2} {'threads': 20, 'counts': 288372326, 'large': 730, 'index': 288083953, 'max_count': 298, 'total_ms': 106.6}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 4027036900, 'chunks': 61, 's_lines': 1350064, 'l_lines': 1987038, 'nodes': 1350064, 'edges': 3974076, 'inflate_ms': 2849.9, 'parse_ms': 2119.1, 'queue_wait_ms': 1949.4, 'encode_tail_ms': 0.0, 'move_ms': 27.7, 'finish_ms': 486.1, 'total_ms': 4582.8}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 56.4, 'size_ms': 586.2, 'fill_ms': 212.3, 'total_ms': 871.1}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 1951.1, 'generate_ms': 6213.7, 'total_ms': 8164.8}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=4549 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=61165.1 idxb_full_sum=20 idxb_group_ms_sum=78148.6
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r02
+Finished chr22-1536-all-t20-r02: 30.0 s, 1.70 GiB
+  index: verify_ok=0 
+Starting full-339-p-physical-t08-r02
+Finished full-339-p-physical-t08-r02: 454.6 s, 31.03 GiB
+  index: verify_ok=0 
+Starting full-339-all-t20-r02
+Finished full-339-all-t20-r02: 359.7 s, 30.22 GiB
+  index: verify_ok=0 
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r02
+Finished chr22-1536-all-t20-r02: 27.1 s, 1.84 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 3.1, 'size_ms': 24.0, 'fill_ms': 8.2, 'total_ms': 36.3}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 82.2, 'generate_ms': 350.4, 'total_ms': 432.5}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=911 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=4264.9 idxb_full_sum=20 idxb_group_ms_sum=4980.0
+Starting full-339-p-physical-t08-r02
+Finished full-339-p-physical-t08-r02: 88.9 s, 27.40 GiB
+  graphbuild: verify_ok=0 {'threads': 8, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 69.5, 'size_ms': 594.9, 'fill_ms': 247.8, 'total_ms': 929.4}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 8, 'records': 2195162877, 'stream_ms': 2163.7, 'generate_ms': 6596.6, 'total_ms': 8760.4}
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=11011 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=25587.9 idxb_full_sum=8 idxb_group_ms_sum=33196.9
+Starting full-339-all-t20-r02
+Finished full-339-all-t20-r02: 80.2 s, 27.26 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 60.3, 'size_ms': 589.0, 'fill_ms': 226.5, 'total_ms': 892.5}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 2015.3, 'generate_ms': 6414.4, 'total_ms': 8429.6}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=4715 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=61157.5 idxb_full_sum=20 idxb_group_ms_sum=79213.3
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r02
+Finished chr22-1536-all-t20-r02: 25.6 s, 1.86 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 3741754, 'keys': 173300, 'parallel_ms': 5.6, 'total_ms': 10.0} {'threads': 20, 'counts': 16531904, 'large': 8, 'index': 16515372, 'max_count': 378, 'total_ms': 8.7}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 129226296, 'chunks': 2, 's_lines': 86650, 'l_lines': 127681, 'nodes': 86650, 'edges': 255362, 'inflate_ms': 121.5, 'parse_ms': 74.2, 'queue_wait_ms': 106.4, 'encode_tail_ms': 11.8, 'move_ms': 3.2, 'finish_ms': 24.9, 'total_ms': 220.9}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 2.5, 'size_ms': 21.3, 'fill_ms': 7.4, 'total_ms': 32.2}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 82.7, 'generate_ms': 347.1, 'total_ms': 429.9}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=978 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=4309.5 idxb_full_sum=20 idxb_group_ms_sum=5076.5
+Starting full-339-p-physical-t08-r02
+Finished full-339-p-physical-t08-r02: 56.0 s, 27.69 GiB
+  indexextra: verify_ok=0 {'threads': 8, 'dinodes': 121317156, 'keys': 2700128, 'parallel_ms': 239.7, 'total_ms': 280.2} {'threads': 8, 'counts': 288372338, 'large': 730, 'index': 288083965, 'max_count': 298, 'total_ms': 123.1}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz', 'gzip': 1, 'threads': 8, 'encoders': 6, 'bytes': 4027036900, 'chunks': 61, 's_lines': 1350064, 'l_lines': 1987038, 'nodes': 1350064, 'edges': 3974076, 'inflate_ms': 2561.9, 'parse_ms': 1744.8, 'queue_wait_ms': 1791.2, 'encode_tail_ms': 0.0, 'move_ms': 24.7, 'finish_ms': 446.0, 'total_ms': 4006.8}
+  graphbuild: verify_ok=0 {'threads': 8, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 56.0, 'size_ms': 525.7, 'fill_ms': 199.3, 'total_ms': 795.1}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 8, 'records': 2195162877, 'stream_ms': 1959.5, 'generate_ms': 5904.7, 'total_ms': 7864.1}
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=10892 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=24107.9 idxb_full_sum=8 idxb_group_ms_sum=30524.3
+Starting full-339-all-t20-r02
+Finished full-339-all-t20-r02: 47.4 s, 27.37 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 121317156, 'keys': 2700128, 'parallel_ms': 161.6, 'total_ms': 207.7} {'threads': 20, 'counts': 288372326, 'large': 730, 'index': 288083953, 'max_count': 298, 'total_ms': 105.2}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 4027036900, 'chunks': 61, 's_lines': 1350064, 'l_lines': 1987038, 'nodes': 1350064, 'edges': 3974076, 'inflate_ms': 2709.9, 'parse_ms': 1764.8, 'queue_wait_ms': 1911.9, 'encode_tail_ms': 0.0, 'move_ms': 24.8, 'finish_ms': 446.9, 'total_ms': 4148.8}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 51.7, 'size_ms': 532.6, 'fill_ms': 193.6, 'total_ms': 792.1}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 1848.6, 'generate_ms': 5791.3, 'total_ms': 7640.0}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=4514 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=59845.9 idxb_full_sum=20 idxb_group_ms_sum=75012.0
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r03
+Finished chr22-1536-all-t20-r03: 28.6 s, 1.69 GiB
+  index: verify_ok=0 
+Starting full-339-p-physical-t08-r03
+Finished full-339-p-physical-t08-r03: 449.2 s, 31.02 GiB
+  index: verify_ok=0 
+Starting full-339-all-t20-r03
+Finished full-339-all-t20-r03: 344.6 s, 30.22 GiB
+  index: verify_ok=0 
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r03
+Finished chr22-1536-all-t20-r03: 24.0 s, 1.78 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 2.8, 'size_ms': 21.9, 'fill_ms': 7.6, 'total_ms': 33.2}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 76.0, 'generate_ms': 305.8, 'total_ms': 381.8}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=755 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=4011.8 idxb_full_sum=20 idxb_group_ms_sum=4705.2
+Starting full-339-p-physical-t08-r03
+Finished full-339-p-physical-t08-r03: 81.1 s, 27.38 GiB
+  graphbuild: verify_ok=0 {'threads': 8, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 57.8, 'size_ms': 529.1, 'fill_ms': 202.3, 'total_ms': 803.8}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 8, 'records': 2195162877, 'stream_ms': 2072.7, 'generate_ms': 5933.6, 'total_ms': 8006.3}
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=10888 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=24895.2 idxb_full_sum=8 idxb_group_ms_sum=31507.6
+Starting full-339-all-t20-r03
+Finished full-339-all-t20-r03: 71.6 s, 27.24 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 52.9, 'size_ms': 528.1, 'fill_ms': 194.9, 'total_ms': 790.3}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 1866.9, 'generate_ms': 5831.6, 'total_ms': 7698.5}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=4501 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=59657.9 idxb_full_sum=20 idxb_group_ms_sum=74823.1
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-1536-all-t20-r03
+Finished chr22-1536-all-t20-r03: 23.4 s, 1.77 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 3741754, 'keys': 173300, 'parallel_ms': 5.8, 'total_ms': 9.7} {'threads': 20, 'counts': 16531904, 'large': 8, 'index': 16515372, 'max_count': 378, 'total_ms': 8.5}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 129226296, 'chunks': 2, 's_lines': 86650, 'l_lines': 127681, 'nodes': 86650, 'edges': 255362, 'inflate_ms': 113.0, 'parse_ms': 58.8, 'queue_wait_ms': 100.6, 'encode_tail_ms': 12.0, 'move_ms': 1.8, 'finish_ms': 24.6, 'total_ms': 198.1}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 2.5, 'size_ms': 18.7, 'fill_ms': 7.4, 'total_ms': 29.5}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 82.6, 'generate_ms': 305.8, 'total_ms': 388.4}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=774 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=3940.3 idxb_full_sum=20 idxb_group_ms_sum=4665.4
+Starting full-339-p-physical-t08-r03
+Finished full-339-p-physical-t08-r03: 57.1 s, 27.70 GiB
+  indexextra: verify_ok=0 {'threads': 8, 'dinodes': 121317156, 'keys': 2700128, 'parallel_ms': 240.4, 'total_ms': 282.8} {'threads': 8, 'counts': 288372338, 'large': 730, 'index': 288083965, 'max_count': 298, 'total_ms': 122.3}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz', 'gzip': 1, 'threads': 8, 'encoders': 6, 'bytes': 4027036900, 'chunks': 61, 's_lines': 1350064, 'l_lines': 1987038, 'nodes': 1350064, 'edges': 3974076, 'inflate_ms': 2574.5, 'parse_ms': 1773.8, 'queue_wait_ms': 1800.4, 'encode_tail_ms': 0.0, 'move_ms': 24.5, 'finish_ms': 448.5, 'total_ms': 4047.5}
+  graphbuild: verify_ok=0 {'threads': 8, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 56.3, 'size_ms': 526.0, 'fill_ms': 197.9, 'total_ms': 794.2}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 8, 'records': 2195162877, 'stream_ms': 1981.5, 'generate_ms': 5903.1, 'total_ms': 7884.7}
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=10902 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=25954.8 idxb_full_sum=8 idxb_group_ms_sum=32753.7
+Starting full-339-all-t20-r03
+Finished full-339-all-t20-r03: 52.2 s, 27.38 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 121317156, 'keys': 2700128, 'parallel_ms': 175.0, 'total_ms': 229.8} {'threads': 20, 'counts': 288372326, 'large': 730, 'index': 288083953, 'max_count': 298, 'total_ms': 109.9}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 4027036900, 'chunks': 61, 's_lines': 1350064, 'l_lines': 1987038, 'nodes': 1350064, 'edges': 3974076, 'inflate_ms': 2768.2, 'parse_ms': 1879.0, 'queue_wait_ms': 1927.2, 'encode_tail_ms': 0.0, 'move_ms': 25.4, 'finish_ms': 457.6, 'total_ms': 4289.8}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 53.8, 'size_ms': 534.4, 'fill_ms': 196.7, 'total_ms': 799.4}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 2027.3, 'generate_ms': 6505.7, 'total_ms': 8533.0}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=4555 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=64615.3 idxb_full_sum=20 idxb_group_ms_sum=82791.4

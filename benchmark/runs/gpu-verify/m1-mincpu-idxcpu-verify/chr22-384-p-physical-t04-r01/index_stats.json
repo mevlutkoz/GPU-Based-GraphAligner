@@ -1,0 +1,113 @@
+{
+  "idxb": [
+    {
+      "bucket": 2,
+      "mode": "cpu",
+      "full": 0,
+      "n": 13737160,
+      "unique": 3868685,
+      "prepare_ms": 0.0,
+      "register_ms": 0.0,
+      "group_ms": 1174.887,
+      "bbhash_ms": 171.691,
+      "lookup_ms": 341.934,
+      "scatter_ms": 367.705,
+      "verify_ms": 4525.891,
+      "total_ms": 6599.126
+    },
+    {
+      "bucket": 1,
+      "mode": "cpu",
+      "full": 0,
+      "n": 14599405,
+      "unique": 3896462,
+      "prepare_ms": 0.0,
+      "register_ms": 0.0,
+      "group_ms": 1225.792,
+      "bbhash_ms": 168.687,
+      "lookup_ms": 374.717,
+      "scatter_ms": 322.3,
+      "verify_ms": 4645.248,
+      "total_ms": 6753.111
+    },
+    {
+      "bucket": 0,
+      "mode": "cpu",
+      "full": 0,
+      "n": 19052761,
+      "unique": 4335156,
+      "prepare_ms": 0.0,
+      "register_ms": 0.0,
+      "group_ms": 1629.078,
+      "bbhash_ms": 191.611,
+      "lookup_ms": 444.622,
+      "scatter_ms": 496.483,
+      "verify_ms": 5691.827,
+      "total_ms": 8474.619
+    },
+    {
+      "bucket": 3,
+      "mode": "cpu",
+      "full": 0,
+      "n": 19002275,
+      "unique": 4431621,
+      "prepare_ms": 0.0,
+      "register_ms": 0.0,
+      "group_ms": 1656.507,
+      "bbhash_ms": 201.39,
+      "lookup_ms": 487.761,
+      "scatter_ms": 484.128,
+      "verify_ms": 5733.297,
+      "total_ms": 8586.667
+    }
+  ],
+  "gpuidx": [],
+  "verify_ok": 4,
+  "verify_fail": [],
+  "mode_line": "GAINDEX mode=cpu verify=1 buckets=4",
+  "gpu_init": null,
+  "minimizer": {
+    "stream": {
+      "nodes": 173300,
+      "positions": 233351418,
+      "invalid": 173300,
+      "slots": 3741754,
+      "bytes": 149968974,
+      "build_ms": 80.7
+    },
+    "stream_check": {
+      "positions": 233178118,
+      "sequence_mismatch": 0,
+      "mapping_mismatch": 0,
+      "separator_mismatch": 0,
+      "check_ms": 717.3,
+      "result": "OK"
+    },
+    "gen": {
+      "mode": "cpu",
+      "buckets": 4,
+      "records": 66391601,
+      "stream_ms": 80.7,
+      "generate_ms": 1633.6,
+      "total_ms": 2431.7
+    },
+    "gpu": null,
+    "verify_ok": 4,
+    "order_ok": 0,
+    "fail": []
+  },
+  "totals": {
+    "idxb_full_sum": 0,
+    "idxb_n_sum": 66391601,
+    "idxb_unique_sum": 16531924,
+    "idxb_prepare_ms_sum": 0.0,
+    "idxb_register_ms_sum": 0.0,
+    "idxb_group_ms_sum": 5686.264,
+    "idxb_bbhash_ms_sum": 733.379,
+    "idxb_lookup_ms_sum": 1649.034,
+    "idxb_scatter_ms_sum": 1670.616,
+    "idxb_verify_ms_sum": 20596.263,
+    "idxb_total_ms_sum": 30413.523,
+    "idxb_total_ms_max": 8586.667
+  }
+}

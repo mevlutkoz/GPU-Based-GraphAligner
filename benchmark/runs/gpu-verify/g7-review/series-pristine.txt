@@ -1,0 +1,24 @@
+=== p1-overlap-cache1-chunk499979-maxrec1000003 22:07:13 env=[] args=[--gpumin-pipeline overlap --gpuidx-cache 1 --max-chunk-records 499979 --max-records 1000003]
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=133 chunk_records=499979 overlap=1 
+pipeline=full cache=1
+      9 batches=3      10 batches=4       1 batches=5 
+cache_hits=156 cache_misses=12
+gaf_exact_rc=0   "affected_read_ids": 0 } 
+=== p2-sync-cache0-chunk499979-maxrec1000003 22:07:41 env=[] args=[--gpumin-pipeline sync --gpuidx-cache 0 --max-chunk-records 499979 --max-records 1000003]
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=133 chunk_records=499979 overlap=0 
+pipeline=full cache=0
+      9 batches=3      10 batches=4       1 batches=5 
+cache_hits=0 cache_misses=192
+gaf_exact_rc=0   "affected_read_ids": 0 } 
+=== p3-group-overlap-cache1-chunk3000017 22:08:09 env=[GA_GPU_PIPELINE=group] args=[--gpumin-pipeline overlap --gpuidx-cache 1 --max-chunk-records 3000017]
+run_gpu rc=0
+IDXVERIFY_OK=20 MIN_OK=41 FAILLINES=1
+GPUMIN chunks=23 chunk_records=2999950 overlap=1 
+pipeline=group cache=1
+     20 batches=1 
+cache_hits=142 cache_misses=10
+gaf_exact_rc=0   "affected_read_ids": 0 } 

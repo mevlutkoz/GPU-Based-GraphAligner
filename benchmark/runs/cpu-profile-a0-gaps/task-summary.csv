@@ -1,0 +1,201 @@
+workload,phase,tid,start_clock_ticks,samples,cpu_s_observed,cpu_ids,cpu_changes_observed,voluntary_switch_delta,involuntary_switch_delta
+chr22-1536-p-and-e-physical-t12-r01,startup,115273,1442195,1,0.0,10,0,0,0
+chr22-1536-p-and-e-physical-t12-r01,load_graph,115273,1442195,2,0.2,10,0,0,1
+chr22-1536-p-and-e-physical-t12-r01,build_graph,115273,1442195,12,2.21,10,0,0,7
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115273,1442195,20,0.25,10 12,1,1,3
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115275,1442498,18,3.34,0 6 8 10 16,4,36,26
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115276,1442498,16,2.91,6 17,1,33,6
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115277,1442498,17,3.1,2 18 19,2,32,11
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115278,1442498,17,3.13,0 12,1,50,12
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115279,1442498,17,3.15,4 6 16,2,49,9
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115280,1442498,15,2.76,10 12 18,2,43,9
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115281,1442498,15,2.75,4,0,57,12
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115282,1442498,18,3.29,10 16 18,2,27,14
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115283,1442498,17,3.14,14,0,38,11
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115284,1442498,15,2.76,2 19,1,27,7
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115285,1442498,16,2.96,2 8 17,2,60,10
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115286,1442498,17,3.15,2 8 12,2,51,9
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115292,1442708,1,0.0,4,0,0,0
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115293,1442709,1,0.0,8,0,0,0
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115294,1442709,1,0.0,10,0,0,0
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115420,1442728,1,0.0,0,0,0,0
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115422,1442729,1,0.0,12,0,0,0
+chr22-1536-p-and-e-physical-t12-r01,minimizer_index,115564,1442769,1,0.0,18,0,0,0
+chr22-1536-p-and-e-physical-t12-r01,alignment,115273,1442195,117,0.0,10 12,1,2,0
+chr22-1536-p-and-e-physical-t12-r01,alignment,115590,1442895,96,0.05,10,0,1894,0
+chr22-1536-p-and-e-physical-t12-r01,alignment,115592,1442895,117,0.03,16 18 19,4,2314,0
+chr22-1536-p-and-e-physical-t12-r01,alignment,115596,1442895,112,22.34,17,0,0,27
+chr22-1536-p-and-e-physical-t12-r01,alignment,115597,1442895,112,22.34,0,0,1,123
+chr22-1536-p-and-e-physical-t12-r01,alignment,115598,1442895,112,22.34,2,0,0,40
+chr22-1536-p-and-e-physical-t12-r01,alignment,115599,1442895,113,22.55,6 10,1,0,43
+chr22-1536-p-and-e-physical-t12-r01,alignment,115600,1442895,117,23.35,4 10 12,4,0,69
+chr22-1536-p-and-e-physical-t12-r01,alignment,115601,1442895,113,22.53,0 19,1,0,1018
+chr22-1536-p-and-e-physical-t12-r01,alignment,115602,1442895,113,22.54,8,0,1,43
+chr22-1536-p-and-e-physical-t12-r01,alignment,115603,1442895,116,23.15,8 14,1,1,33
+chr22-1536-p-and-e-physical-t12-r01,alignment,115604,1442895,112,22.35,12,0,0,50
+chr22-1536-p-and-e-physical-t12-r01,alignment,115605,1442895,112,22.34,16,0,0,396
+chr22-1536-p-and-e-physical-t12-r01,alignment,115606,1442895,112,22.3,10,0,0,1964
+chr22-1536-p-and-e-physical-t12-r01,alignment,115607,1442895,112,22.32,18,0,2,925
+chr22-1536-p-physical-t08-r01,startup,114885,1438311,1,0.0,4,0,0,0
+chr22-1536-p-physical-t08-r01,load_graph,114885,1438311,3,0.39,0 10,1,0,9
+chr22-1536-p-physical-t08-r01,build_graph,114885,1438311,12,2.21,10,0,0,9
+chr22-1536-p-physical-t08-r01,minimizer_index,114885,1438311,27,0.25,2 8 10,2,3,3
+chr22-1536-p-physical-t08-r01,minimizer_index,114901,1438642,24,4.55,2 8 10,3,29,14
+chr22-1536-p-physical-t08-r01,minimizer_index,114902,1438642,18,3.31,2 6,1,39,8
+chr22-1536-p-physical-t08-r01,minimizer_index,114903,1438642,22,4.08,0 12,1,39,11
+chr22-1536-p-physical-t08-r01,minimizer_index,114904,1438642,23,4.31,4,0,36,13
+chr22-1536-p-physical-t08-r01,minimizer_index,114905,1438642,22,4.1,14,0,46,8
+chr22-1536-p-physical-t08-r01,minimizer_index,114906,1438642,23,4.29,8,0,32,15
+chr22-1536-p-physical-t08-r01,minimizer_index,114907,1438642,18,3.32,12,0,40,11
+chr22-1536-p-physical-t08-r01,minimizer_index,114908,1438642,24,4.49,6 10,2,37,15
+chr22-1536-p-physical-t08-r01,minimizer_index,115008,1438941,1,0.0,8,0,0,0
+chr22-1536-p-physical-t08-r01,minimizer_index,115009,1438942,1,0.0,14,0,0,0
+chr22-1536-p-physical-t08-r01,minimizer_index,115010,1438943,1,0.0,0,0,0,0
+chr22-1536-p-physical-t08-r01,minimizer_index,115106,1438960,1,0.0,10,0,0,0
+chr22-1536-p-physical-t08-r01,minimizer_index,115108,1438963,1,0.0,6,0,0,0
+chr22-1536-p-physical-t08-r01,alignment,114885,1438311,149,0.0,10 12,1,3,0
+chr22-1536-p-physical-t08-r01,alignment,115153,1439170,126,0.04,6 8 10,2,2494,0
+chr22-1536-p-physical-t08-r01,alignment,115155,1439170,149,0.02,2 6 14,3,2958,0
+chr22-1536-p-physical-t08-r01,alignment,115159,1439170,146,29.18,4,0,2,67
+chr22-1536-p-physical-t08-r01,alignment,115160,1439170,145,28.97,2,0,0,42
+chr22-1536-p-physical-t08-r01,alignment,115161,1439170,146,29.18,0,0,1,154
+chr22-1536-p-physical-t08-r01,alignment,115162,1439170,146,29.11,6 10 12,2,1,3789
+chr22-1536-p-physical-t08-r01,alignment,115163,1439170,149,29.78,10 14,1,1,107
+chr22-1536-p-physical-t08-r01,alignment,115164,1439170,148,29.55,8,0,1,1400
+chr22-1536-p-physical-t08-r01,alignment,115165,1439170,145,28.95,10 12,1,0,140
+chr22-1536-p-physical-t08-r01,alignment,115166,1439170,145,28.97,6 10,1,0,56
+full-339-p-and-e-physical-t12-r01,startup,116129,1489559,1,0.0,18,0,0,0
+full-339-p-and-e-physical-t12-r01,load_graph,116129,1489559,87,17.25,8 10,3,0,73
+full-339-p-and-e-physical-t12-r01,build_graph,116129,1489559,404,80.79,8 10 12,9,0,334
+full-339-p-and-e-physical-t12-r01,minimizer_index,116129,1489559,1296,10.78,8 10,2,4,41
+full-339-p-and-e-physical-t12-r01,minimizer_index,116235,1499724,1242,243.09,0 2 4 6 8 10 12 16 19,18,89,372
+full-339-p-and-e-physical-t12-r01,minimizer_index,116236,1499724,908,180.55,14 16,1,513,285
+full-339-p-and-e-physical-t12-r01,minimizer_index,116237,1499724,963,189.83,2 17,1,102,383
+full-339-p-and-e-physical-t12-r01,minimizer_index,116238,1499724,1222,240.87,0 2 4 6 8 10 12 16 18,28,412,628
+full-339-p-and-e-physical-t12-r01,minimizer_index,116239,1499724,1222,240.02,0 4 6 8 12 14 16 18 19,12,95,403
+full-339-p-and-e-physical-t12-r01,minimizer_index,116240,1499724,967,190.14,0 8 14 16,5,601,355
+full-339-p-and-e-physical-t12-r01,minimizer_index,116241,1499724,1020,203.41,0 2 12 14 17,6,688,369
+full-339-p-and-e-physical-t12-r01,minimizer_index,116242,1499724,1147,225.37,2 4 6 8 10 16,14,314,586
+full-339-p-and-e-physical-t12-r01,minimizer_index,116243,1499724,1127,221.72,0 2 8 10 12 14,5,416,404
+full-339-p-and-e-physical-t12-r01,minimizer_index,116244,1499724,955,189.96,12,0,469,302
+full-339-p-and-e-physical-t12-r01,minimizer_index,116245,1499724,887,176.6,6,0,502,291
+full-339-p-and-e-physical-t12-r01,minimizer_index,116246,1499724,1133,222.65,0 2 4 8 10 12 14 16 17,18,186,655
+full-339-p-and-e-physical-t12-r01,minimizer_index,116280,1507046,3,0.4,6,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116281,1507062,3,0.41,2,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116282,1507083,4,0.6,14,0,0,1
+full-339-p-and-e-physical-t12-r01,minimizer_index,116283,1507102,5,0.8,6,0,0,1
+full-339-p-and-e-physical-t12-r01,minimizer_index,116284,1507110,3,0.41,12,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116285,1507119,5,0.8,2,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116286,1507153,5,0.8,14,0,0,2
+full-339-p-and-e-physical-t12-r01,minimizer_index,116287,1507182,5,0.81,12,0,0,2
+full-339-p-and-e-physical-t12-r01,minimizer_index,116288,1507199,1,0.0,6,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116296,1507211,1,0.0,2,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116299,1507230,1,0.0,6,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116341,1507257,1,0.0,14,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116342,1507286,1,0.0,14,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116343,1507290,2,0.19,12,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116368,1507331,1,0.0,12,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116388,1507966,9,1.61,10,0,0,3
+full-339-p-and-e-physical-t12-r01,minimizer_index,116389,1507999,10,1.79,4 16,2,0,13
+full-339-p-and-e-physical-t12-r01,minimizer_index,116390,1508009,10,1.81,8 17,1,0,3
+full-339-p-and-e-physical-t12-r01,minimizer_index,116391,1508028,8,1.38,0 4,1,0,16
+full-339-p-and-e-physical-t12-r01,minimizer_index,116392,1508101,7,1.22,0 2 16,2,0,6
+full-339-p-and-e-physical-t12-r01,minimizer_index,116393,1508114,9,1.61,8,0,0,2
+full-339-p-and-e-physical-t12-r01,minimizer_index,116394,1508140,12,2.22,10,0,0,3
+full-339-p-and-e-physical-t12-r01,minimizer_index,116395,1508194,11,2.01,0,0,0,8
+full-339-p-and-e-physical-t12-r01,minimizer_index,116396,1508201,13,2.41,4 16,1,0,11
+full-339-p-and-e-physical-t12-r01,minimizer_index,116397,1508217,12,2.2,4,0,0,12
+full-339-p-and-e-physical-t12-r01,minimizer_index,116398,1508251,9,1.61,2,0,0,4
+full-339-p-and-e-physical-t12-r01,minimizer_index,116399,1508297,12,2.22,8,0,0,5
+full-339-p-and-e-physical-t12-r01,minimizer_index,116400,1508381,3,0.41,10,0,0,1
+full-339-p-and-e-physical-t12-r01,minimizer_index,116401,1508401,2,0.19,0,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116402,1508433,3,0.4,2,0,0,1
+full-339-p-and-e-physical-t12-r01,minimizer_index,116403,1508448,4,0.6,4,0,0,5
+full-339-p-and-e-physical-t12-r01,minimizer_index,116404,1508453,1,0.0,10,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116405,1508458,1,0.0,0,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116407,1508465,2,0.21,16,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116471,1508518,1,0.0,16,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116473,1508528,3,0.4,16,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116516,1508587,1,0.0,16,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116541,1509385,11,2.02,0,0,0,7
+full-339-p-and-e-physical-t12-r01,minimizer_index,116542,1509594,14,2.62,0,0,0,9
+full-339-p-and-e-physical-t12-r01,minimizer_index,116543,1509627,13,2.42,19,0,0,3
+full-339-p-and-e-physical-t12-r01,minimizer_index,116544,1509878,3,0.41,19,0,0,1
+full-339-p-and-e-physical-t12-r01,minimizer_index,116545,1509883,16,3.01,0 19,1,0,14
+full-339-p-and-e-physical-t12-r01,minimizer_index,116546,1509942,1,0.0,19,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116577,1510214,3,0.4,19,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116578,1510275,1,0.0,0,0,0,0
+full-339-p-and-e-physical-t12-r01,minimizer_index,116579,1510292,1,0.0,19,0,0,0
+full-339-p-and-e-physical-t12-r01,alignment,116129,1489559,120,0.27,8 10 12,2,2,2
+full-339-p-and-e-physical-t12-r01,alignment,116670,1525512,52,0.01,16,0,1019,2
+full-339-p-and-e-physical-t12-r01,alignment,116672,1525512,118,0.02,16 19,3,2337,0
+full-339-p-and-e-physical-t12-r01,alignment,116676,1525512,117,23.35,0 2 10 17,3,0,34
+full-339-p-and-e-physical-t12-r01,alignment,116677,1525512,115,22.95,6 8,1,1,47
+full-339-p-and-e-physical-t12-r01,alignment,116678,1525512,112,22.34,14,0,0,33
+full-339-p-and-e-physical-t12-r01,alignment,116679,1525512,118,23.55,8 12,1,1,45
+full-339-p-and-e-physical-t12-r01,alignment,116680,1525512,113,22.54,10,0,0,48
+full-339-p-and-e-physical-t12-r01,alignment,116681,1525512,113,22.55,2,0,0,60
+full-339-p-and-e-physical-t12-r01,alignment,116682,1525512,114,22.73,10 19,1,1,1571
+full-339-p-and-e-physical-t12-r01,alignment,116683,1525512,113,22.52,14 16,1,1,1721
+full-339-p-and-e-physical-t12-r01,alignment,116684,1525512,114,22.74,0,0,1,93
+full-339-p-and-e-physical-t12-r01,alignment,116685,1525512,116,23.15,8 14 18,2,0,54
+full-339-p-and-e-physical-t12-r01,alignment,116686,1525512,114,22.76,8,0,2,42
+full-339-p-and-e-physical-t12-r01,alignment,116687,1525512,116,23.14,4 10,1,2,80
+full-339-p-and-e-physical-t12-r01,shutdown,116129,1489559,1,0.0,10,0,0,0
+full-339-p-physical-t08-r01,startup,115635,1445320,1,0.0,6,0,0,0
+full-339-p-physical-t08-r01,load_graph,115635,1445320,87,17.25,8 10,2,0,72
+full-339-p-physical-t08-r01,build_graph,115635,1445320,404,80.77,4 8 10 14,10,0,365
+full-339-p-physical-t08-r01,minimizer_index,115635,1445320,1557,10.84,8 10 12,3,5,53
+full-339-p-physical-t08-r01,minimizer_index,115685,1455488,1469,287.67,0 2 4 6 10 14,16,197,1209
+full-339-p-physical-t08-r01,minimizer_index,115686,1455488,1045,207.4,6 8,2,362,473
+full-339-p-physical-t08-r01,minimizer_index,115687,1455488,1282,253.04,2 12,2,218,433
+full-339-p-physical-t08-r01,minimizer_index,115688,1455488,1342,264.2,0 2 4 10 12 14,8,290,470
+full-339-p-physical-t08-r01,minimizer_index,115689,1455488,1364,267.99,0 2 4 6 10 12 14,12,223,351
+full-339-p-physical-t08-r01,minimizer_index,115690,1455488,1238,244.42,0 2 4 6 10,9,93,417
+full-339-p-physical-t08-r01,minimizer_index,115691,1455488,965,192.54,6 8 10,2,369,359
+full-339-p-physical-t08-r01,minimizer_index,115692,1455488,1502,293.45,4 8,1,266,581
+full-339-p-physical-t08-r01,minimizer_index,115738,1464336,2,0.2,8,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115739,1464389,4,0.6,8,0,0,2
+full-339-p-physical-t08-r01,minimizer_index,115740,1464458,1,0.0,8,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115741,1464481,1,0.0,8,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115742,1464490,5,0.8,6,0,0,2
+full-339-p-physical-t08-r01,minimizer_index,115764,1464582,7,1.22,6,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115765,1464722,2,0.2,6,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115797,1465408,8,1.41,10,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115798,1465469,8,1.41,12,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115799,1465559,11,2.02,10,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115801,1465621,11,2.03,12,0,0,4
+full-339-p-physical-t08-r01,minimizer_index,115803,1465785,3,0.41,10,0,0,1
+full-339-p-physical-t08-r01,minimizer_index,115804,1465848,1,0.0,10,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115805,1465854,4,0.6,12,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115807,1465865,10,1.82,2,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115828,1465875,11,2.02,14,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115829,1465930,1,0.0,12,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115851,1466062,13,2.42,2,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115852,1466091,15,2.81,14,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115853,1466333,4,0.6,2,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115854,1466387,4,0.61,14,0,0,2
+full-339-p-physical-t08-r01,minimizer_index,115873,1466415,1,0.0,2,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115915,1466484,1,0.0,14,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115916,1466501,1,0.0,14,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115938,1466791,13,2.41,0,0,0,12
+full-339-p-physical-t08-r01,minimizer_index,115941,1466899,15,2.82,4,0,0,5
+full-339-p-physical-t08-r01,minimizer_index,115946,1467064,18,3.43,0,0,0,17
+full-339-p-physical-t08-r01,minimizer_index,115947,1467200,19,3.63,4,0,0,8
+full-339-p-physical-t08-r01,minimizer_index,115948,1467423,6,1.01,0,0,0,5
+full-339-p-physical-t08-r01,minimizer_index,115949,1467538,1,0.0,0,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115971,1467586,7,1.21,4,0,0,3
+full-339-p-physical-t08-r01,minimizer_index,115972,1467726,1,0.0,4,0,0,0
+full-339-p-physical-t08-r01,minimizer_index,115974,1467754,1,0.0,4,0,0,0
+full-339-p-physical-t08-r01,alignment,115635,1445320,150,0.28,4 10,2,4,3
+full-339-p-physical-t08-r01,alignment,116095,1486519,67,0.0,0,0,1321,0
+full-339-p-physical-t08-r01,alignment,116097,1486519,148,0.01,0 4 6 8,4,2942,0
+full-339-p-physical-t08-r01,alignment,116101,1486519,143,28.57,0 12,1,0,1705
+full-339-p-physical-t08-r01,alignment,116102,1486519,144,28.8,2 8,1,0,50
+full-339-p-physical-t08-r01,alignment,116103,1486519,142,28.37,8,0,1,2535
+full-339-p-physical-t08-r01,alignment,116104,1486519,145,29.0,8 14,1,0,39
+full-339-p-physical-t08-r01,alignment,116105,1486519,143,28.6,4 6,1,0,78
+full-339-p-physical-t08-r01,alignment,116106,1486519,143,28.6,6 8,1,1,70
+full-339-p-physical-t08-r01,alignment,116107,1486519,148,29.6,10,0,0,74
+full-339-p-physical-t08-r01,alignment,116108,1486519,146,29.21,8 12,1,2,54
+full-339-p-physical-t08-r01,shutdown,115635,1445320,1,0.0,10,0,0,0

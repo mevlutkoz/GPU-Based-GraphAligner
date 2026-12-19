@@ -1,0 +1,28 @@
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=379 pipeline=full cache=0 init_ms=121.972
+single record [full]               n=1         u=1         full=1 batches=1 final_hash=0 OK
+single record [group]              n=1         u=1         full=0 batches=1 final_hash=0 OK
+two records same key [full]        n=2         u=1         full=1 batches=1 final_hash=0 OK
+two records same key [group]       n=2         u=1         full=0 batches=1 final_hash=0 OK
+all distinct (u = n) [full]        n=1000      u=1000      full=1 batches=1 final_hash=0 OK
+all distinct (u = n) [group]       n=1000      u=1000      full=0 batches=1 final_hash=0 OK
+all distinct (u = n) [multi-batch] n=1000      u=1000      full=0 batches=7 final_hash=0 OK
+one key repeated [full]            n=5000      u=1         full=1 batches=1 final_hash=0 OK
+one key repeated [group]           n=5000      u=1         full=0 batches=1 final_hash=0 OK
+small mixed [full]                 n=939       u=536       full=1 batches=1 final_hash=0 OK
+small mixed [group]                n=939       u=536       full=0 batches=1 final_hash=0 OK
+width 64 positions [full]          n=20000     u=4903      full=1 batches=1 final_hash=0 OK
+width 64 positions [group]         n=20000     u=4903      full=0 batches=1 final_hash=0 OK
+width 64 positions [multi-batch]   n=20000     u=4903      full=0 batches=8 final_hash=0 OK
+width 32 keys [full]               n=20000     u=4920      full=1 batches=1 final_hash=0 OK
+width 32 keys [group]              n=20000     u=4920      full=0 batches=1 final_hash=0 OK
+width 32 keys [multi-batch]        n=20000     u=4920      full=0 batches=8 final_hash=0 OK
+skewed groups [full]               n=300000    u=37798     full=1 batches=1 final_hash=0 OK
+skewed groups [group]              n=300000    u=37798     full=0 batches=1 final_hash=0 OK
+skewed groups [multi-batch]        n=300000    u=37798     full=0 batches=8 final_hash=0 OK
+medium uniform [full]              n=1000000   u=129930    full=1 batches=1 final_hash=0 OK
+medium uniform [group]             n=1000000   u=129930    full=0 batches=1 final_hash=0 OK
+medium uniform [multi-batch]       n=1000000   u=129930    full=0 batches=8 final_hash=0 OK
+large (> one upload chunk) [full]  n=40000000  u=729012    full=1 batches=1 final_hash=0 OK
+large (> one upload chunk) [group] n=40000000  u=729012    full=0 batches=1 final_hash=0 OK
+large (> one upload chunk) [multi-batch] n=40000000  u=729012    full=0 batches=8 final_hash=0 OK
+PASSED: 0 failure(s)

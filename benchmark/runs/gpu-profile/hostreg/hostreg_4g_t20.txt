@@ -1,0 +1,12 @@
+HOSTREG rep=0 kind=touch_then_pageable_d2h gb=4.29 touch_ms=254.9 d2h_ms=430.2 d2h_gbps=9.98 total_ms=685.0
+HOSTREG rep=0 kind=register_untouched gb=4.29 register_ms=647.5 d2h_ms=172.9 d2h_gbps=24.84 unregister_ms=42.3 total_ms=862.8
+HOSTREG rep=0 kind=touch_register gb=4.29 touch_ms=230.5 register_ms=146.0 d2h_ms=171.7 d2h_gbps=25.01 unregister_ms=53.9 total_ms=602.1
+HOSTREG rep=0 kind=pinned_stage_merge_fresh gb=4.29 d2h_ms=171.7 d2h_gbps=25.01 merge_ms=335.7 merge_gbps=12.80 total_ms=507.4
+HOSTREG rep=0 kind=pinned_stage_merge_fresh_thp gb=4.29 madvise_rc=0 merge_ms=502.6 merge_gbps=8.55
+HOSTREG rep=0 kind=touch_thp gb=4.29 touch_ms=461.9
+HOSTREG rep=1 kind=touch_then_pageable_d2h gb=4.29 touch_ms=248.9 d2h_ms=428.6 d2h_gbps=10.02 total_ms=677.5
+HOSTREG rep=1 kind=register_untouched gb=4.29 register_ms=664.8 d2h_ms=168.9 d2h_gbps=25.43 unregister_ms=42.9 total_ms=876.6
+HOSTREG rep=1 kind=touch_register gb=4.29 touch_ms=227.7 register_ms=138.1 d2h_ms=174.2 d2h_gbps=24.65 unregister_ms=54.8 total_ms=594.9
+HOSTREG rep=1 kind=pinned_stage_merge_fresh gb=4.29 d2h_ms=170.5 d2h_gbps=25.20 merge_ms=330.4 merge_gbps=13.00 total_ms=500.8
+HOSTREG rep=1 kind=pinned_stage_merge_fresh_thp gb=4.29 madvise_rc=0 merge_ms=523.8 merge_gbps=8.20
+HOSTREG rep=1 kind=touch_thp gb=4.29 touch_ms=455.5

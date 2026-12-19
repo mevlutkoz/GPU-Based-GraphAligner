@@ -1,0 +1,8 @@
+{
+  "full-339": {
+    "graph": "full_graph",
+    "reads": "pilot_reads",
+    "repetitions": 1,
+    "configurations": [["all", 20, "0-19"]]
+  }
+}

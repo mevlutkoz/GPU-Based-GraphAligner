@@ -1,0 +1,66 @@
+2026-12-02T22:25:50+03:00
+Linux ubuntu-B760M-DS3H-DDR4 6.8.0-149-generic #149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC  x86_64 x86_64 x86_64 GNU/Linux
+pid 2's current affinity list: 0-19
+CPU CORE SOCKET ONLINE   MINMHZ    MAXMHZ
+  0    0      0    yes 800.0000 4800.0000
+  1    0      0    yes 800.0000 4800.0000
+  2    1      0    yes 800.0000 4800.0000
+  3    1      0    yes 800.0000 4800.0000
+  4    2      0    yes 800.0000 4800.0000
+  5    2      0    yes 800.0000 4800.0000
+  6    3      0    yes 800.0000 4800.0000
+  7    3      0    yes 800.0000 4800.0000
+  8    4      0    yes 800.0000 4900.0000
+  9    4      0    yes 800.0000 4900.0000
+ 10    5      0    yes 800.0000 4900.0000
+ 11    5      0    yes 800.0000 4900.0000
+ 12    6      0    yes 800.0000 4800.0000
+ 13    6      0    yes 800.0000 4800.0000
+ 14    7      0    yes 800.0000 4800.0000
+ 15    7      0    yes 800.0000 4800.0000
+ 16    8      0    yes 800.0000 3600.0000
+ 17    9      0    yes 800.0000 3600.0000
+ 18   10      0    yes 800.0000 3600.0000
+ 19   11      0    yes 800.0000 3600.0000
+0::/user.slice/user-1000.slice/user@1000.service/app.slice/app-org.chromium.Chromium-2560.scope
+0.27 0.19 0.09 3/1440 8
+               total        used        free      shared  buff/cache   available
+Mem:           125Gi       4.2Gi       114Gi       105Mi       6.5Gi       120Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  480G  293G  164G  65% /home/ubuntu/Masaüstü/moolut
+/sys/devices/system/cpu/cpu0/topology/thread_siblings_list 0-1
+/sys/devices/system/cpu/cpu1/topology/thread_siblings_list 0-1
+/sys/devices/system/cpu/cpu10/topology/thread_siblings_list 10-11
+/sys/devices/system/cpu/cpu11/topology/thread_siblings_list 10-11
+/sys/devices/system/cpu/cpu12/topology/thread_siblings_list 12-13
+/sys/devices/system/cpu/cpu13/topology/thread_siblings_list 12-13
+/sys/devices/system/cpu/cpu14/topology/thread_siblings_list 14-15
+/sys/devices/system/cpu/cpu15/topology/thread_siblings_list 14-15
+/sys/devices/system/cpu/cpu16/topology/thread_siblings_list 16
+/sys/devices/system/cpu/cpu17/topology/thread_siblings_list 17
+/sys/devices/system/cpu/cpu18/topology/thread_siblings_list 18
+/sys/devices/system/cpu/cpu19/topology/thread_siblings_list 19
+/sys/devices/system/cpu/cpu2/topology/thread_siblings_list 2-3
+/sys/devices/system/cpu/cpu3/topology/thread_siblings_list 2-3
+/sys/devices/system/cpu/cpu4/topology/thread_siblings_list 4-5
+/sys/devices/system/cpu/cpu5/topology/thread_siblings_list 4-5
+/sys/devices/system/cpu/cpu6/topology/thread_siblings_list 6-7
+/sys/devices/system/cpu/cpu7/topology/thread_siblings_list 6-7
+/sys/devices/system/cpu/cpu8/topology/thread_siblings_list 8-9
+/sys/devices/system/cpu/cpu9/topology/thread_siblings_list 8-9
+/sys/devices/system/cpu/intel_pstate/no_turbo 0
+/sys/fs/cgroup/cpuset.cpus.effective 0-19
+/sys/class/thermal/thermal_zone0/temp 16800
+/sys/class/thermal/thermal_zone1/temp 27800
+/sys/class/thermal/thermal_zone2/temp 33000
+WARNING: perf not found for kernel 6.8.0-149
+
+  You may need to install the following packages for this specific kernel:
+    linux-tools-6.8.0-149-generic
+    linux-cloud-tools-6.8.0-149-generic
+
+  You may also want to install one of the following packages to keep up to date:
+    linux-tools-generic
+    linux-cloud-tools-generic
+4
