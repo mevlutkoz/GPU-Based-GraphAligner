@@ -132,7 +132,7 @@ def main():
     ws.title = "Özet"
     ws["A1"] = "GraphAligner: CPU ve GPU hızlandırma sonuçları"
     ws["A1"].font = TITLE
-    ws["A2"] = ("Tam insan pangenom grafiği (HPRC v2.0 CHM13, 897 MB), HG00096 ONT okumaları, -x vg. "
+    ws["A2"] = ("Bütün insan genomunu kapsayan pangenom grafiği (HPRC v2.0 CHM13, 897 MB) ve HG00096 kişisinin ONT okumaları; hangi okumaların kullanıldığı 'Ne ölçüldü' sayfasında. "
                 "Süreler 3 tekrarın medyanı (genom geneli örnekte 2); kipler aynı seride iç içe ölçüldü.")
     ws["A2"].font = NOTE
     m1, m2, m7 = (main_("full-339", 20, m) for m in ("M1", "M2", "M7"))
@@ -146,18 +146,18 @@ def main():
         cell.font, cell.fill = BIG, KEYFILL
         cell.number_format = "0.00"
         ws.cell(row=5, column=c + 1, value=unit).font = NOTE
-    ws.cell(row=6, column=1, value="339 okuma, 20 iş parçacığı").font = NOTE
+    ws.cell(row=6, column=1, value="Tam genom grafiği, chr22'nin küçük bir bölgesinden 339 okuma, 20 iş parçacığı").font = NOTE
 
     r = 8
     ws.cell(row=r, column=1, value="Ana sonuçlar").font = H2
     r += 1
     header(ws, r, ["Ölçüm", "Orijinal (sn)", "Son sürüm (sn)", "Hızlanma", "Çıktı orijinalle aynı mı"],
-           [52, 14, 15, 11, 22, 4, 4, 4])
+           [66, 14, 15, 11, 22, 4, 4, 4])
     gm1, gm2, gm7 = gsum["M1"], gsum["M2"], gsum["M7"]
     data = [
-        ["339 okuma, 20 iş parçacığı", f(m1["wall_s_med"]), f(m7["wall_s_med"]), f(m7["speedup_vs_m1"]), "Evet, " + m7["gaf_exact_m1"]],
-        ["339 okuma, 8 iş parçacığı", f(t8_1["wall_s_med"]), f(t8_7["wall_s_med"]), f(t8_7["speedup_vs_m1"]), "Evet, " + t8_7["gaf_exact_m1"]],
-        ["Genom geneli rastgele " + f"{gman['reads']:,}".replace(",", ".") + " okuma, 20 iş parçacığı", f(gm1["wall_s_med"]), f(gm7["wall_s_med"]),
+        ["Tam grafik + chr22 bölgesinden 339 okuma, 20 iş p.", f(m1["wall_s_med"]), f(m7["wall_s_med"]), f(m7["speedup_vs_m1"]), "Evet, " + m7["gaf_exact_m1"]],
+        ["Tam grafik + chr22 bölgesinden 339 okuma, 8 iş p.", f(t8_1["wall_s_med"]), f(t8_7["wall_s_med"]), f(t8_7["speedup_vs_m1"]), "Evet, " + t8_7["gaf_exact_m1"]],
+        ["Tam grafik + bütün kromozomlardan rastgele " + f"{gman['reads']:,}".replace(",", ".") + " okuma, 20 iş p.", f(gm1["wall_s_med"]), f(gm7["wall_s_med"]),
          f(gm7["speedup_vs_m1"]), ("Evet, " if gm7["gaf_exact_m1"].split("/")[0] == gm7["gaf_exact_m1"].split("/")[1] else "HAYIR, ") + gm7["gaf_exact_m1"]],
     ]
     r = rows(ws, r + 1, data, bold_first=True)
@@ -168,7 +168,7 @@ def main():
     sp_gpu = float(m2["wall_s_med"]) / float(m7["wall_s_med"])
     g_align_share = float(gm7["align_s_med"]) / float(gm7["wall_s_med"]) * 100
     for t in [
-        "Grafik yükleme, grafik kurma ve indeks (grafik başına bir kez yapılan işler) "
+        "339 okumalı ölçümde grafik yükleme, grafik kurma ve indeks (grafik başına bir kez yapılan işler) "
         + tr(sum(float(m1[k]) for k in ('load_s_med', 'build_s_med', 'index_s_med')), 1) + " sn'den "
         + tr(sum(float(m7[k]) for k in ('load_s_med', 'build_s_med', 'index_s_med')), 1) + " sn'ye indi.",
         f"Kazancın bir kısmı CPU tarafındaki seri adımların düzeltilmesinden ({tr(sp_cpu)} kat, GPU'suz), bir kısmı GPU'dan (bunun üstüne {tr(sp_gpu)} kat).",
@@ -176,23 +176,72 @@ def main():
         f"Genom geneli örnekte (25 kromozomun hepsinden " + f"{gman['reads']:,}".replace(",", ".") + f" okuma) hizalama son sürümde toplamın %{g_align_share:.0f}'i; "
         f"bu yüzden orada kazanç {tr(gm7['speedup_vs_m1'])} kat.",
         "Bütün geçerli koşularda program çıktısı (GAF) orijinal programın çıktısıyla kayıt kayıt aynı.",
+        "İlk iki satırda grafik bütün genom ama okumalar tek bölgeden (chr22); üçüncü satırda okumalar bütün kromozomlardan rastgele. Ayrıntı 'Ne ölçüldü' sayfasında.",
     ]:
         r = note(ws, r, "• " + t, 8)
         ws.cell(row=r - 1, column=1).font = Font(color="000000")
     r += 1
     # chart data: 3 modes, full-339 t20 and genome
     ws.cell(row=r, column=1, value="Grafik verisi").font = NOTE
-    header(ws, r + 1, ["Kip", "339 okuma (sn)", "Genom geneli " + f"{gman['reads']:,}".replace(",", ".") + " okuma (sn)"])
+    header(ws, r + 1, ["Kip", "chr22 bölgesinden 339 okuma (sn)", "Bütün kromozomlardan " + f"{gman['reads']:,}".replace(",", ".") + " okuma (sn)"])
     cd = [["Orijinal CPU", f(m1["wall_s_med"]), f(gm1["wall_s_med"])],
           ["Optimize CPU", f(m2["wall_s_med"]), f(gm2["wall_s_med"])],
           ["Son sürüm (CPU+GPU)", f(m7["wall_s_med"]), f(gm7["wall_s_med"])]]
     end = rows(ws, r + 2, cd)
+    ws.row_dimensions[r + 1].height = 62
     bar(ws, "Toplam süre (sn, 20 iş parçacığı)", "sn", Reference(ws, min_col=2, max_col=3, min_row=r + 1, max_row=end - 1),
         Reference(ws, min_col=1, min_row=r + 2, max_row=end - 1), f"A{end + 1}", width=22, height=10)
 
+    # ---------------------------------------------------------------- 1b. Ne ölçüldü
+    ws = wb.create_sheet("Ne ölçüldü")
+    ws["A1"] = "Ne ölçüldü: grafik ve okumalar"
+    ws["A1"].font = TITLE
+    man = json.loads((B / "inputs" / "manifest.json").read_text())
+    tr_int = lambda n: f"{int(n):,}".replace(",", ".")
+    mb = lambda path: tr((B.parent / path).stat().st_size / 1e6, 0)
+    r = 3
+    for line in [
+        "GraphAligner iki girdiyle çalışır: (1) referans olarak bir pangenom GRAFİĞİ, (2) bir kişinin DNA'sından okunmuş parçalar, yani OKUMALAR. Program her okumanın grafikte nereye oturduğunu bulur.",
+        "Bir koşunun süresi iki kısımdan oluşur. Grafik başına bir kez yapılan işler (grafiği yükleme, kurma, minimizer indeksi) okuma sayısından bağımsızdır; asıl hızlandırdığım kısım bu. Hizalama ise okuma sayısıyla yaklaşık orantılı artar ve GPU'ya taşınmadı.",
+        "Bu yüzden okuma az olduğunda kazanç büyük, çok olduğunda küçük görünür. Aşağıdaki deneyler bunu farklı okuma kümeleriyle gösteriyor.",
+    ]:
+        r = note(ws, r, line, 6)
+        ws.cell(row=r - 1, column=1).font = Font(color="000000")
+        ws.row_dimensions[r - 1].height = 32
+    r += 1
+    ws.cell(row=r, column=1, value="Grafikler").font = H2
+    header(ws, r + 1, ["Grafik", "Kapsam", "Boyut", "Kromozom", "Nerede kullanıldı"], [30, 56, 13, 13, 52, 10])
+    r = rows(ws, r + 2, [
+        ["Tam grafik (HPRC v2.0 CHM13)", "Bütün insan genomu (CHM13 omurgası + GRCh38 + başka bireylerin haplotipleri)", mb("hprc-v2.0-mc-chm13.sv.gfa.gz") + " MB", "chr1–22, X, Y, M", "Bütün ana sonuçlar ve genom geneli örnek"],
+        ["chr22 alt grafiği", "Aynı grafikten kesilmiş, yalnız 22. kromozom", mb(man["chr22_graph"]["file"]) + " MB", "chr22", "Yalnız geliştirme ve hızlı test (Ölçekleme sayfası)"],
+    ], bold_first=True)
+    for rr in (r - 2, r - 1):
+        for c in range(1, 6):
+            ws.cell(row=rr, column=c).alignment = Alignment(wrap_text=True, vertical="center")
+        ws.row_dimensions[rr].height = 30
+    r += 1
+    ws.cell(row=r, column=1, value="Okuma kümeleri (hepsi HG00096 kişisinden, ONT uzun okuma)").font = H2
+    header(ws, r + 1, ["Okuma kümesi", "Nereden geliyor", "Okuma", "Toplam baz", "Ne için"])
+    tot_reads = int(dict(l.split()[:2] for l in open(R / "genome-sample" / "read_counts2.txt") if not l.startswith("chrom"))["primary_all"])
+    r = rows(ws, r + 2, [
+        ["339 okuma (ana sonuç)", "chr22'nin 100 kb'lik bir bölgesine (20.000.001–20.100.000) hizalanmış okumaların tamamı", man["pilot_reads"]["reads"], man["pilot_reads"]["bases"], "Ana hızlanma ölçümü (" + tr(main_("full-339", 20, "M7")["speedup_vs_m1"]) + " kat), bütün adımlar"],
+        ["1.536 okuma", "chr22'nin 18–24 Mb aralığından rastgele", man["chr22_reads_1536"]["reads"], man["chr22_reads_1536"]["bases"], "Okuma sayısı artınca ne oluyor (tam grafikte ve chr22 grafiğinde)"],
+        ["384 okuma", "chr22'nin 18–24 Mb aralığından rastgele", man["chr22_reads_384"]["reads"], man["chr22_reads_384"]["bases"], "chr22 grafiğinde hızlı test"],
+        ["4.000 okuma (genom geneli)", "Bütün genomdan (hizalı 9,5 milyon okuma arasından), 25 kromozomun hepsinden rastgele", gman["reads"], gman["bases"], "Bütün kromozomlarda çalışıyor mu, CPU ve GPU karşılaştırması"],
+        ["Kişinin bütün okumaları", "Bütün genom", tot_reads, None, "Hizalanmadı: bu makinede çok uzun sürer; hizalama hızlanmadan anlamlı değil"],
+    ], bold_first=True)
+    for rr in range(r - 5, r):
+        for c in range(1, 6):
+            ws.cell(row=rr, column=c).alignment = Alignment(wrap_text=True, vertical="center")
+        for c in (3, 4):
+            ws.cell(row=rr, column=c).number_format = "#,##0"
+        ws.row_dimensions[rr].height = 32
+    r += 1
+    r = note(ws, r, "'Rastgele' seçim: okuma adlarının sha256 özetine göre sıralayıp ilk N okumayı almak (tekrarlanabilir; her seferinde aynı okumalar). 'Tam grafik' kullanılan bütün koşularda aynı dosya; değişen yalnız okuma kümesi.", 6)
+
     # ---------------------------------------------------------------- 2. Aşamalar
     ws = wb.create_sheet("Aşamalar")
-    ws["A1"] = "Aşamalara göre önce / sonra (339 okuma, 20 iş parçacığı)"
+    ws["A1"] = "Aşamalara göre önce / sonra (tam grafik, chr22 bölgesinden 339 okuma, 20 iş parçacığı)"
     ws["A1"].font = TITLE
     header(ws, 3, ["Aşama", "Orijinal (sn)", "Son sürüm (sn)", "Hızlanma", "Ne yapıldı"], [24, 14, 14, 11, 80])
     stages = [("Minimizer indeksi", "index_s_med", "Minimizer üretimi ve kova kurulumu (sıralama, BBHash, konum dizileri) GPU'da; kalan seri adımlar paralel"),
@@ -216,7 +265,7 @@ def main():
 
     # ---------------------------------------------------------------- 3. Adım adım
     ws = wb.create_sheet("Adım adım")
-    ws["A1"] = "Her adımın katkısı (339 okuma, tam grafik)"
+    ws["A1"] = "Her adımın katkısı (tam grafik, chr22 bölgesinden 339 okuma)"
     ws["A1"].font = TITLE
     ws["A2"] = "Her satır bir öncekinin üstüne bir adım ekliyor. Hepsi aynı programla (M7n aynı kaynağın -march=native derlemesi), ortam değişkeniyle seçilen kiplerle ölçüldü."
     ws["A2"].font = NOTE
@@ -325,11 +374,11 @@ def main():
         nt = {4: "Kovalar ekran kartı belleğinde tek partiye sığmıyor; indeksin bir kısmı CPU'da", 20: "Ana sonuç"}.get(t, "")
         if w == "full-1536":
             nt = "1.536 okuma: hizalama toplamın büyük kısmı"
-        data.append([{"full-339": "Tam grafik, 339 okuma", "full-1536": "Tam grafik, 1.536 okuma"}[w], t, f(x["wall_s_med"]), round(o, 2), round(o / float(x["wall_s_med"]), 2), src, nt])
-    for w, lab in (("chr22-384", "chr22 alt grafiği, 384 okuma"), ("chr22-1536", "chr22 alt grafiği, 1.536 okuma")):
+        data.append([{"full-339": "Tam grafik + chr22 bölgesinden 339 okuma", "full-1536": "Tam grafik + chr22'den 1.536 okuma"}[w], t, f(x["wall_s_med"]), round(o, 2), round(o / float(x["wall_s_med"]), 2), src, nt])
+    for w, lab in (("chr22-384", "Yalnız chr22 grafiği + chr22'den 384 okuma"), ("chr22-1536", "Yalnız chr22 grafiği + chr22'den 1.536 okuma")):
         x, o = main_(w, 20, "M7"), main_(w, 20, "M1")
         data.append([lab, 20, f(x["wall_s_med"]), f(o["wall_s_med"]), f(x["speedup_vs_m1"]), "aynı seri", "Küçük grafik: indeks zaten kısa, hizalama baskın"])
-    data.append(["Genom geneli " + f"{gman['reads']:,}".replace(",", ".") + " okuma", 20, f(gm7["wall_s_med"]), f(gm1["wall_s_med"]), f(gm7["speedup_vs_m1"]), "aynı seri", "Bütün kromozomlardan rastgele örnek"])
+    data.append(["Tam grafik + bütün kromozomlardan " + f"{gman['reads']:,}".replace(",", ".") + " okuma", 20, f(gm7["wall_s_med"]), f(gm1["wall_s_med"]), f(gm7["speedup_vs_m1"]), "aynı seri", "Bütün kromozomlardan rastgele örnek"])
     end = rows(ws, 4, data, bold_first=True)
     note(ws, end, "'CPU arşivi': orijinal programın farklı günde, aynı makinede ölçülen serisi (runs/cpu-full-postreboot, runs/cpu-full-gaps). Aynı seride ölçülen orijinalin arşive göre farkı: " + ", ".join(
         f"t{tt} %{tr((float(main_('full-339', tt, 'M1')['wall_s_med']) / arch[('full-339', tt)] - 1) * 100, 1)}" for tt in (8, 20)) + ".", 7)

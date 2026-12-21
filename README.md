@@ -6,7 +6,17 @@ Order of work: paper review → CPU benchmark → moving the bottlenecks to the 
 
 ## Results at a glance
 
-Full human pangenome graph (HPRC v2.0 CHM13, 897 MB), 339 ONT reads, 20 threads:
+Every measurement has two inputs: a **graph** (the reference) and a set of **reads** (DNA fragments from one person, HG00096, Oxford Nanopore). In all headline results the graph is the full human pangenome graph (HPRC v2.0 CHM13, 897 MB, all chromosomes); only the read set changes:
+
+| Read set | Where the reads come from | Reads | Used for |
+|---|---|---|---|
+| 339 reads | all reads mapped to one 100 kb region of chr22 (20,000,001–20,100,000) | 339 | headline numbers below |
+| 1,536 reads | random, from chr22:18–24 Mb | 1,536 | more reads on the full graph |
+| 4,000 reads | random, from **all 25 chromosomes** (among the 9.53 M mapped primary reads) | 4,000 | genome-wide check, CPU vs GPU |
+
+A small chr22-only graph (23 MB) was used during development for fast tests (scaling section). Run time has two parts: one-time work per graph (loading, construction, index), which does not depend on the number of reads and is what was accelerated; and alignment, which grows with the number of reads and was not moved to the GPU. With few reads the gain is large; with many reads it shrinks.
+
+Full graph, 339 reads, 20 threads:
 
 | | Wall time | Speedup |
 |---|---|---|
@@ -187,6 +197,30 @@ bash benchmark/gpu/build_gpu.sh benchmark/runs/gpu-build-local
 ```
 
 Profiling binary (jemalloc crashes under Nsight): `NO_JEMALLOC=1 bash benchmark/gpu/build_gpu.sh <dir>`.
+
+## Quick try (one run)
+
+After the build above, this aligns the genome-wide 4,000-read sample (in the repository) to the full graph with the original program and with the final version, and checks that the outputs are identical. Needs an NVIDIA GPU with 12 GB, at least 48 GB of RAM (peak RSS: 30.2 GiB original, 25.2 GiB final) and Python ≥ 3.10; on the 20-thread test machine the runs took ~9 min (original) and ~4 min (final).
+
+```bash
+# full HPRC graph (897 MB), checked against the SHA-256 used in all measurements
+wget https://s3-us-west-2.amazonaws.com/human-pangenomics/pangenomes/freeze/release2/minigraph-cactus/hprc-v2.0-mc-chm13.sv.gfa.gz
+echo "550ee634e1ae70c8345e7fea35601b6a1b25a99d319ebab413d82ad6c533f092  hprc-v2.0-mc-chm13.sv.gfa.gz" | sha256sum -c
+
+bin=benchmark/runs/gpu-build-local/GraphAligner.gpu
+reads=benchmark/inputs/HG00096-genome-4000.fa.gz
+
+# original path (no environment variables)
+/usr/bin/time -v $bin -g hprc-v2.0-mc-chm13.sv.gfa.gz -f $reads -a original.gaf -x vg -t 20
+
+# final version
+GA_INDEX_MODE=gpu GA_MINIMIZER_MODE=gpu GA_GRAPHBUILD_MODE=cpu GA_GFALOAD_MODE=fast GA_INDEXEXTRA_MODE=fast \
+  /usr/bin/time -v $bin -g hprc-v2.0-mc-chm13.sv.gfa.gz -f $reads -a final.gaf -x vg -t 20
+
+python3 benchmark/compare_gaf.py original.gaf final.gaf --require-exact
+```
+
+The 339-read set behind the headline numbers is `data/HG00096/HG00096.chr22-20000001-20100000.fa.gz`; put it in `$reads` to reproduce those.
 
 ## Running and validation
 
