@@ -52,6 +52,9 @@ def parse_index_lines(log_path):
         if line.startswith("GPUIDX summary "):
             stats["gpu_summary"] = parse_fields(line)
             continue
+        # G8 binaries print per-bucket process peaks and a GPUIDX summary at finish(); older binaries (g7b) print neither.
+        if line.startswith("GPUIDX bucket=") and "process_live_peak_mib=" in line:
+            stats["g8_binary"] = True
         # G8 review: GPU work that silently became slower (degraded pipeline / kernel) is no clean GPU measurement either.
         if line.startswith(("GPUIDX out of memory", "GPUMIN out of memory", "GPUIDX test fault", "GPUMIN test fault",
                             "GPUIDX degraded", "GPUMIN degraded")):
@@ -137,10 +140,29 @@ def parse_index_lines(log_path):
     return stats
 
 
+def pcie_health(log_path):
+    """Host-to-device GB/s from the log: GPU index buckets (sum of h2d_bytes / h2d_ms) and the minimizer stream upload.
+    Only transfers of at least 100 MB count. min_gbps is None when the run moved nothing large to the GPU."""
+    import re
+    text = log_path.read_text(errors="replace")
+    result = {}
+    buckets = re.findall(r"^GPUIDX bucket=\d+ .*?h2d_ms=([\d.]+).*?h2d_bytes=(\d+)", text, re.M)
+    ms, size = sum(float(a) for a, _ in buckets), sum(int(b) for _, b in buckets)
+    if size >= 100e6 and ms > 0:
+        result["index_h2d_gbps"] = round(size / ms / 1e6, 2)
+    m = re.search(r"^GPUMIN chunks=.*? h2d_ms=([\d.]+).*? h2d_bytes=(\d+)", text, re.M)
+    if m and int(m.group(2)) >= 100e6 and float(m.group(1)) > 0:
+        result["minimizer_h2d_gbps"] = round(int(m.group(2)) / float(m.group(1)) / 1e6, 2)
+    result["min_gbps"] = min(result.values()) if result else None
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--binary", type=Path, default=BENCHMARK / "runs/gpu-build/GraphAligner.gpu")
     parser.add_argument("--matrix", type=Path, required=True)
+    parser.add_argument("--extra-inputs", type=Path, default=None,
+                        help="extra input manifest merged into inputs/manifest.json (keys must be new), e.g. inputs/genome_sample_manifest.json")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--mode", choices=("original", "cpu", "gpu"), required=True)
     parser.add_argument("--verify", action="store_true")
@@ -158,7 +180,15 @@ def main():
     parser.add_argument("--max-records", type=int)
     parser.add_argument("--workloads", nargs="+")
     parser.add_argument("--repetitions", type=int, help="run repetitions 1..N only (matrix file unchanged)")
+    parser.add_argument("--repetition-from", type=int, default=1, help="first repetition to run (rerun of single repetitions)")
+    parser.add_argument("--min-pcie-gbps", type=float, default=5.0,
+                        help="G8: reject a run whose logged host-to-device bandwidth (>=100 MB transfers) is below this; "
+                             "the PCIe link fell back to Gen1 twice on 19-20 Dec (1.5 GB/s instead of ~24). 0 = off")
     parser.add_argument("--workers", type=int, nargs="+", help="run only these worker counts")
+    parser.add_argument("--minstream-zero", choices=("default", "parallel", "serial"), default="default",
+                        help="G8: zeroing of the minimizer stream arrays (default: binary default, parallel)")
+    parser.add_argument("--gpuidx-prepare-slots", default="default",
+                        help="G8: buckets preparing (touch + page-lock) at the same time; 0 = unlimited (G7); default: binary default (2)")
     parser.add_argument("--gpuidx-upload", choices=("default", "overlap", "sync"), default="default",
                         help="G8 single-batch upload of the GPU bucket build (default: the binary's default)")
     parser.add_argument("--gpumin-dest", choices=("default", "zero", "assign", "thp"), default="default",
@@ -190,6 +220,12 @@ def main():
         env.pop(key, None)
     if args.gpu_pipeline == "group":
         env["GA_GPU_PIPELINE"] = "group"
+    env.pop("GA_MINSTREAM_ZERO", None)
+    if args.minstream_zero != "default":
+        env["GA_MINSTREAM_ZERO"] = args.minstream_zero
+    env.pop("GA_GPUIDX_PREPARE_SLOTS", None)
+    if args.gpuidx_prepare_slots != "default":
+        env["GA_GPUIDX_PREPARE_SLOTS"] = str(int(args.gpuidx_prepare_slots))
     env.pop("GA_GPUIDX_UPLOAD", None)
     if args.gpuidx_upload != "default":
         env["GA_GPUIDX_UPLOAD"] = args.gpuidx_upload
@@ -200,6 +236,12 @@ def main():
     if args.gpumin_kernel != "default":
         env["GA_GPUMIN_KERNEL"] = args.gpumin_kernel
     inputs = json.loads((BENCHMARK / "inputs/manifest.json").read_text())
+    if args.extra_inputs:
+        extra = json.loads(args.extra_inputs.read_text())
+        clash = set(extra) & set(inputs)
+        if clash:
+            raise ValueError(f"--extra-inputs redefines existing input keys: {sorted(clash)}")
+        inputs.update(extra)
     matrix = json.loads(args.matrix.read_text())
     binary = args.binary.resolve(strict=True)
     output = args.output.resolve()
@@ -210,7 +252,7 @@ def main():
     for name in ("BUILDINFO.txt", "SHA256SUMS"):
         if (binary.parent / name).exists():
             metadata[f"build_{name.split('.')[0].lower()}"] = (binary.parent / name).read_text().splitlines()
-    metadata["index_mode"] = {key: env[key] for key in ("GA_INDEX_MODE", "GA_INDEX_VERIFY", "GA_GPU_MAX_RECORDS", "GA_GPU_PIPELINE", "GA_MINIMIZER_MODE", "GA_MINIMIZER_VERIFY", "GA_GPUMIN_MAX_CHUNK_RECORDS", "GA_GRAPHBUILD_MODE", "GA_GRAPHBUILD_VERIFY", "GA_GFALOAD_MODE", "GA_GFALOAD_VERIFY", "GA_INDEXEXTRA_MODE", "GA_INDEXEXTRA_VERIFY", "GA_GPUMIN_PIPELINE", "GA_GPUIDX_CACHE") if key in env}
+    metadata["index_mode"] = {key: env[key] for key in ("GA_INDEX_MODE", "GA_INDEX_VERIFY", "GA_GPU_MAX_RECORDS", "GA_GPU_PIPELINE", "GA_MINIMIZER_MODE", "GA_MINIMIZER_VERIFY", "GA_GPUMIN_MAX_CHUNK_RECORDS", "GA_GRAPHBUILD_MODE", "GA_GRAPHBUILD_VERIFY", "GA_GFALOAD_MODE", "GA_GFALOAD_VERIFY", "GA_INDEXEXTRA_MODE", "GA_INDEXEXTRA_VERIFY", "GA_GPUMIN_PIPELINE", "GA_GPUIDX_CACHE", "GA_GPU_PIPELINE", "GA_GPUMIN_KERNEL", "GA_GPUMIN_DEST", "GA_GPUIDX_UPLOAD", "GA_GPUIDX_PREPARE_SLOTS", "GA_MINSTREAM_ZERO", "MALLOC_CONF") if key in env}
     manifest_file = output / "environment.json"
     if manifest_file.exists() and json.loads(manifest_file.read_text()) != metadata:
         raise ValueError("This output already contains runs from a different environment, mode or matrix")
@@ -221,12 +263,17 @@ def main():
             if run_cpu.digest(BENCHMARK.parent / inputs[key]["file"]) != inputs[key]["sha256"]:
                 raise ValueError(f"Input checksum changed for {inputs[key]['file']}")
         last = min(specification["repetitions"], args.repetitions or specification["repetitions"])
-        for repetition in range(1, last + 1):
+        for repetition in range(args.repetition_from, last + 1):
             configs = [c for c in specification["configurations"] if not args.workers or c[1] in args.workers]
             random.Random(repetition).shuffle(configs)
             for configuration in configs:
                 placement, workers, _ = configuration
                 directory = output / f"{label}-{placement}-t{workers:02d}-r{repetition:02d}"
+                if (directory / "metrics.json").exists():
+                    # run_cpu.run_trial returns without running; say so instead of looking like a new measurement
+                    print(f"SKIPPED {directory.name}: metrics.json exists (not re-measured)", flush=True)
+                    with (output / "skipped.txt").open("a") as skipped:
+                        skipped.write(f"{directory.name}\n")
                 run_cpu.run_trial(output, binary, inputs, label, specification, repetition, configuration, env=env)
                 stats_file = directory / "index_stats.json"
                 if stats_file.exists():
@@ -236,9 +283,9 @@ def main():
                 stats["gpu_fallback"] = int(gpu_stage and bool(stats["fallbacks"]))
                 if stats["gpu_fallback"] and not args.allow_fallback:
                     raise RuntimeError(f"A GPU stage fell back to the CPU in {directory}: {stats['fallbacks'][:3]}")
-                if args.mode == "gpu" and stats["gpu_summary"] is None:
+                if args.mode == "gpu" and stats.get("g8_binary") and stats["gpu_summary"] is None:
                     raise RuntimeError(f"GPUIDX summary line missing in {directory} (finish() not reached?)")
-                if args.mode == "gpu" and stats["gpu_summary"].get("live_bytes_after_finish") != 0:
+                if args.mode == "gpu" and stats["gpu_summary"] is not None and stats["gpu_summary"].get("live_bytes_after_finish") != 0:
                     raise RuntimeError(f"GPU index blocks leaked in {directory}: {stats['gpu_summary']}")
                 if args.mode != "original" and len(stats["idxb"]) != workers:
                     raise RuntimeError(f"Expected {workers} IDXB lines in {directory}")
@@ -268,6 +315,12 @@ def main():
                     raise RuntimeError(f"Index extra steps did not run in {args.indexextra_mode} mode in {directory}")
                 if args.indexextra_verify and (indexextra["verify_ok"] != 2 or indexextra["fail"]):
                     raise RuntimeError(f"Index extra verification failed in {directory}")
+                pcie = pcie_health(directory / "graphaligner.log")
+                stats["pcie"] = pcie
+                if args.min_pcie_gbps > 0 and pcie["min_gbps"] is not None and pcie["min_gbps"] < args.min_pcie_gbps:
+                    bad = directory.with_name(directory.name + ".pcie-degraded")
+                    directory.rename(bad)
+                    raise RuntimeError(f"PCIe host-to-device bandwidth {pcie} below {args.min_pcie_gbps} GB/s; run moved to {bad}")
                 run_cpu.save_json(stats_file, stats)
                 if ran:
                     print(f"  indexextra: verify_ok={indexextra['verify_ok']} {indexextra['node_offsets']} {indexextra['frequencies']}", flush=True)

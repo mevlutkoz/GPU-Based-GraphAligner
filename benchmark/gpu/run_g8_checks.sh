@@ -6,6 +6,7 @@
 set -u
 B=$(cd -- "$(dirname -- "$0")/.." && pwd)
 BIN=$(realpath "$1"); OUT=$2; shift 2
+FAILED=""
 mkdir -p "$OUT"; OUT=$(realpath "$OUT")
 M=$B/gpu/matrices/chr22_1536_t20_once.json
 REF=$B/runs/cpu-postreboot/chr22-1536-all-t20-r01/alignment.gaf
@@ -22,6 +23,7 @@ run() { # name args...
   if [ -n "$gaf" ]; then python3 "$B/compare_gaf.py" "$REF" "$gaf" --require-exact > "$OUT/$name.gafcmp" 2>&1; gafrc=$?; fi
   local ok=0 fail=0
   if [ -n "$log" ]; then ok=$(grep -cE 'result=OK' "$log"); fail=$(grep -cE 'result=FAIL' "$log"); fi
+  if [ "$rc" != 0 ] || [ "$gafrc" != 0 ] || [ "$fail" != 0 ] || [ "$ok" = 0 ]; then FAILED="$FAILED $name"; fi
   echo "$name run_rc=$rc gaf_exact_rc=$gafrc ok_lines=$ok fail_lines=$fail seconds=$(( $(date +%s) - start )) args=[$*]" | tee -a "$OUT/summary.txt"
 }
 cases=${*:-"allverify multichunk-multibatch sync-nocache group"}
@@ -31,6 +33,10 @@ for c in $cases; do
     multichunk-multibatch) run multichunk-multibatch $ALLV --max-chunk-records 499979 --max-records 1000003 ;;
     sync-nocache) run sync-nocache $ALLV --gpumin-pipeline sync --gpuidx-cache 0 --max-chunk-records 3000017 ;;
     group) run group $ALLV --gpu-pipeline group ;;
+    minstream-serial) run minstream-serial $ALLV --minstream-zero serial ;;
+    junk-alloc) MALLOC_CONF=junk:alloc run junk-alloc $ALLV ;; # review g8hl L1: fresh allocations filled with 0xa5, so a missing zeroing shows up
+    prepare-unlimited) run prepare-unlimited $ALLV --gpuidx-prepare-slots 0 ;;
+    prepare-one) run prepare-one $ALLV --gpuidx-prepare-slots 1 ;;
     upload-sync) run upload-sync $ALLV --gpuidx-upload sync ;;
     upload-overlap-multichunk) run upload-overlap-multichunk $ALLV --gpuidx-upload overlap --max-chunk-records 499979 ;;
     dest-zero) run dest-zero $ALLV --gpumin-dest zero --max-chunk-records 499979 ;;
@@ -42,3 +48,6 @@ for c in $cases; do
     *) echo "unknown case $c"; exit 2 ;;
   esac
 done
+# Exit status (21 Dec 2026): 1 if any scenario had run_rc != 0, a GAF difference or missing GAF, a FAIL line or no OK line.
+echo "overall: ${FAILED:-none failed}" | tee -a "$OUT/summary.txt"
+[ -z "$FAILED" ]

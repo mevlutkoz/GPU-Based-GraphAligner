@@ -1,0 +1,11 @@
+date 2026-12-19T15:15:20+03:00
+upstream_commit 3c048f29519e9818640332dc5d93b721b4e8547b
+upstream_status_lines 0
+cxx x86_64-conda-linux-gnu-c++ (conda-forge gcc 14.1.0-0) 14.1.0
+nvcc Build cuda_12.9.r12.9/compiler.36037853_0
+nvcc_flags -O3 -std=c++17 -arch=sm_86 -lineinfo -ccbin /home/ubuntu/Masaüstü/moolut/.graphaligner-cuda-env/bin/x86_64-conda-linux-gnu-g++
+cxx_flags CPPFLAGS=-Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include
+no_jemalloc 0
+make_extra 
+host 6.8.0-149-generic
+driver 595.112.07

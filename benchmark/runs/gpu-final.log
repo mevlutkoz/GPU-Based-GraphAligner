@@ -1,0 +1,38 @@
+=== rep 1 order: M4 M7 M2 M6 M7n M1 M5 M3 23:21:18
+M4 r1 rc=0 seconds=392 23:27:50
+M7 r1 rc=0 seconds=116 23:29:46
+M2 r1 rc=0 seconds=285 23:34:31
+M6 r1 rc=0 seconds=168 23:37:19
+M7n r1 rc=0 seconds=114 23:39:13
+M1 r1 rc=0 seconds=840 23:53:13
+M5 r1 rc=0 seconds=326 23:58:39
+M3 r1 rc=0 seconds=431 00:05:50
+=== rep 2 order: M6 M4 M5 M2 M3 M7 M7n M1 00:05:50
+M6 r2 rc=0 seconds=167 00:08:37
+M4 r2 rc=0 seconds=377 00:14:54
+M5 r2 rc=0 seconds=325 00:20:19
+M2 r2 rc=0 seconds=283 00:25:02
+M3 r2 rc=0 seconds=432 00:32:14
+M7 r2 rc=0 seconds=118 00:34:12
+M7n r2 rc=0 seconds=113 00:36:05
+M1 r2 rc=0 seconds=827 00:49:52
+=== rep 3 order: M1 M6 M7n M3 M2 M7 M5 M4 00:49:52
+M1 r3 rc=0 seconds=820 01:03:32
+M6 r3 rc=0 seconds=164 01:06:16
+M7n r3 rc=0 seconds=112 01:08:08
+M3 r3 rc=0 seconds=428 01:15:16
+M2 r3 rc=0 seconds=281 01:19:57
+M7 r3 rc=0 seconds=117 01:21:54
+M5 r3 rc=0 seconds=380 01:28:14
+M4 r3 rc=0 seconds=409 01:35:03
+=== done 01:35:03
+=== rep 1 order: M7n M7 01:35:03
+M7n r1 rc=0 seconds=401 01:41:44
+M7 r1 rc=0 seconds=408 01:48:32
+=== rep 2 order: M7n M7 01:48:32
+M7n r2 rc=0 seconds=398 01:55:10
+M7 r2 rc=0 seconds=404 02:01:54
+=== rep 3 order: M7n M7 02:01:54
+M7n r3 rc=0 seconds=397 02:08:31
+M7 r3 rc=0 seconds=406 02:15:17
+=== done 02:15:17

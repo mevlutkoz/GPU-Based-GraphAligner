@@ -678,10 +678,61 @@ Doğrulama: birim testleri PASSED; compute-sanitizer 4 araç × 2 test 0 hata, 0
 - F1: G2'nin taşıdığı üç aşamanın (sort_unique, bbhash, positions) aralık birleşimi 159,85 sn / %47,51 / tavan 1,905× (eski 182,02 sn / %54,1 / 2,18× örtüşmeyi iki kez sayıyordu). t8: 240,67 sn / %54,41 / 2,194×; t12: 198,31 sn / %51,67 / 2,069×. `analysis_amdahl_union.py`, `runs/analysis-f1-amdahl/amdahl_union.txt`.
 - F4: 121 CPU zamanlama koşusu (120 trials.csv satırı + 1 GNU time) + 6 A0 = 127.
 
-### 13.6 Kalanlar (sıra)
-1. g8g tam grafik, bütün doğrulamalar açık + GAF `--require-exact`.
-2. Yeni kiplerin zamanlama karşılaştırması (dest zero/assign, upload sync/overlap; tam grafik t20, iç içe, ≥2 tekrar, makine boşken).
-3. nsys profili (`gpu-build-prof-g8g` derlenecek); ncu root gerektiriyor (sudo ya da yeniden başlatma).
-4. C: kovalar arası örtüşme ve BBHash seviye başına skaler D2H'lerin azaltılması; E: indeks çekirdekleri.
-5. G: optimize CPU kontrol kipleri (1–7); `-march=native` denemesi. H: DP hizalama GPU değerlendirmesi.
-6. Son ölçüm matrisi, bağımsız sayı doğrulaması, belgeler (CUDA_AUDIT, OPTIMIZATION_RESULTS, VALIDATION, REPRODUCE), CPU_GPU Excel'leri, final rapor.
+### 13.6 g8g–g8l: doğrulama, zamanlama ve yeni CPU adımları (19 Aralık 2026)
+
+Bütün tam grafik doğrulamaları: full-339 t20, bütün VERIFY açık, `runs/gpu-verify/<ikili>-allverify-full/`. Hepsinde 66 OK / 0 FAIL, fallback yok, GAF `--require-exact` rc=0 (`cpu-full-postreboot/full-339-all-t20-r01/alignment.gaf` referans). İkililer: g8g, g8i, g8k, g8l, g8l-native. chr22 kontrolleri (`run_g8_checks.sh`) g8i/g8j/g8j-native/g8k/g8l/g8l-native için hepsi tam eşit.
+
+Zamanlama değerlendirmeleri (full-339 t20, doğrulama kapalı, iç içe, 3 tekrar, makinede TeamViewer/VS Code açık: istemsiz bağlam değişimi 86–110 bin; sonuçlar *karşılaştırma* içindir, son matris ayrıca koşulacak):
+
+| Seri | Karşılaştırma | Wall medyan (sn) | Ana fark |
+|---|---|---|---|
+| `gpu-assess-g8g` | g7b-ref / zero-sync / assign-sync / assign-overlap | 46,28 / 45,76 / 45,19 / 45,06 | DEST=assign MINGEN −0,79 sn (alloc 958–998 → 8–9 ms); UPLOAD=overlap kazanç yok (olay H2D 807–853 → 960–977 ms) → varsayılan **sync** (g8h) |
+| `gpu-assess-g8i` | g8h / g8i p0 / p2 / p4 | 45,45 / 45,20 / 45,09 / 45,25 | scatter CAS kaldırıldı (nsys g8h'de scatterCounts 354 ms, g6b 217 ms); PREPARE_SLOTS=2 ilk kova hazır 473 → 155 ms → varsayılan 2 (g8j) |
+| `gpu-assess-g8j` | g8j / g8j-native | 44,61 / 44,10 | native hizalama 22,06 → 21,19 sn, ama fin_asserts_post 2,09 → 2,46 sn |
+| `gpu-assess-g8l` | g8j / g8l zero=serial / g8l | 44,81 / 42,76 / **41,79** | paralel Finalize kontrolleri: fin_asserts_post ~2.110 → ~211 ms, build 6,82 → 4,92 sn; paralel akış sıfırlama: MINSTREAM build_ms ~1.916 → ~1.052 ms, indeks 10,92 → 10,10 sn |
+| `gpu-assess-g8l-native` | g8l / g8l-native | 41,90 / 41,31 | hizalama 21,98 → 21,34 sn (−0,64); GAF 3/3 tam eşit |
+
+Yeni adımlar:
+- **g8k, Finalize sonu kontrolleri paralel** (`GaGraphBuild::parallelPostAsserts`, yalnız `GA_GRAPHBUILD_MODE=cpu`). Upstream'in aynı assert ifadeleri, durum salt okunur, dinamik bloklarla. Upstream derlemesinde assert'ler açık (NDEBUG yok), kaldırılmadı, paralelleştirildi. Mutant (bir assert'in üst yarıda başarısız olması) cpu kipinde abort rc=134 ile yakalandı, original kipte upstream bloğu çalıştığı için rc=0.
+- **g8l, minimizer akış dizilerinin paralel sıfırlanması** (`GA_MINSTREAM_ZERO=parallel|serial`, varsayılan parallel). 4,92 GB dizi `assign` yerine başlatmasız ayırma + 1 MiB bloklarla paralel `memset`. MINSTREAM satırında `zero_ms` (tam grafik 255,7 ms). MINSTREAMCHECK tam grafikte 7,67 milyar konumda 0 uyumsuzluk.
+- **`-march=native -ffp-contract=off`** (`GA_CXX_EXTRA`, `build_gpu.sh`): g8j-native ve g8l-native aynı kaynaklar (`same_sources`). GAF tam eşit, hizalamada ~0,65–0,85 sn kazanç. İkili bu makineye bağlı olduğundan ana ikili taşınabilir derleme kalır; native ayrı kip olarak raporlanır.
+
+nsys (`runs/gpu-profile/full339-t20-g8h`, prof-g8h): indeks penceresi 11,48 sn; kova penceresi 4,42 sn, GPU meşgul 3,39 sn (çekirdek 2,115 + memcpy 1,233 + memset 0,042); ilk kova 607 ms (meşgul 138 ms); D2H pinned 28,4 GB @ 13,9 GB/s, H2D 17,29 GB @ 23,0 GB/s. Bu profilde Finalize kontrolleri (2,1 sn) ve akış kurulumu (1,89 sn) tek iş parçacıklı görünüyordu, g8k/g8l bu ikisini hedefledi.
+
+**Bağımsız inceleme g8h–g8l** (`runs/gpu-verify/g8hl-review/REVIEW.md`): yüksek/orta önemde doğruluk hatası yok; bütün tam grafik/chr22/assess sayıları ham dosyalardan yeniden hesaplanıp eşleşti (36/36 assess koşusunda GAF tam eşit). Orta: ortam gürültüsü (istemsiz bağlam değişimi 85–110 bin; mutlak duvarlar son değil). Düşük bulgular ve g8n'deki karşılığı:
+- L1 sıfırlama atlanırsa sıfır sayfa yüzünden yakalanmıyor → `run_g8_checks.sh junk-alloc` (jemalloc `MALLOC_CONF=junk:alloc`), g8n'de geçti;
+- L2 PREPARE_SLOTS sayı değilse sessizce 0 → artık abort + `GAINDEX prepare_slots=N` satırı (negatif test rc=134);
+- L3 semafor RAII değil → `PrepareSlotGuard`;
+- L4 eski yorumlar düzeltildi;
+- L5 (özet kontrolü yalnız G8 ikilisinde), L6 (2 ile 4 farkı 3 tekrarla ayrışmıyor), L7 (medyan aralıkları örtüşüyor), L8 (native ikili taşınabilir değil, fin_asserts_post native'de yavaş) belgelendi.
+- Mutasyonlar: poke_seq/poke_invalid/poke_slotStart, iki assert mutantı, yinelenen sıra hepsi yakalandı.
+
+**g8m/g8n, paralel `findChains`** (`GaGraphBuild::findChains`, `GA_GRAPHBUILD_MODE=cpu`): chainTips/chainCycles upstream; her düğüm için findBubble + chainBubble gezisi salt okunur olduğundan paralel hesaplanıp birleştirmeler upstream sırasıyla seri uygulanıyor; union-find aynı (rank + tam yol sıkıştırma, yığın ayırmasız); chainApproxPos zincirler bağımsız olduğundan zincir başına paralel. `GA_GRAPHBUILD_VERIFY=1` artık referans grafiği upstream Finalize yoluyla (`forceUpstream`) kurup chainNumber/chainApproxPos dahil bütün alanları karşılaştırıyor.
+- chr22: 109 → 48 ms, GBUILDVERIFY finalize OK; mutant (birleştirme sırası ters) `chainNumber FAIL` + GAF farklı → yakalandı.
+- Tam grafik (`runs/gpu-verify/g8n-allverify-full`): 66 OK / 0 FAIL, GAF tam eşit; fin_find_chains 1.947 (upstream, aynı koşu) → 759 ms (fc_tips 383, bubbles 92+49, approx_pos 98 ms).
+- `gpu-assess-g8n` (g8l / g8n, 3 tekrar): fin_find_chains 1.864–1.898 → 721–738 ms, build_s 4,91–4,97 → 3,77–3,79 sn. **Bu serinin duvar ve GPU süreleri kullanılmaz:** PCIe bağlantısı Gen1'e düştü (aşağıda).
+
+**PCIe sorunu (19 Aralık ~16:05–16:25 arasında başladı):** GPU bağlantısı yük altında da 2,5 GT/s (Gen1) kalıyor; pinned H2D 1,60 GB/s (önceden 24,35). Kanıt `runs/gpu-profile/pcie-bw/pcie_bw_700_32_3_degraded_1639.txt`, `link_state_degraded.txt`; çekirdek günlüğünde hata yok. Son sağlam ölçüm `gpu-assess-g8l-native` (15:56) ve `g8l-native-allverify-full` (16:04, h2d 503 ms). Kullanıcı müdahalesi (yeniden başlatma) gerekiyor; düzelene kadar GPU zamanlaması yapılmaz.
+
+### 13.7 Kalanların durumu (20 Aralık 2026)
+1. PCIe kontrolü ve g8n serisinin tekrarı: yapıldı (`gpu-assess-g8n2`, 13.6).
+2. ncu: yapıldı (`runs/gpu-profile/ncu-g8n-*`, CUDA_AUDIT.md); sayım çekirdeği watchdog yüzünden ölçülemedi.
+3. Kalan tek iş parçacıklı adımlar (fc_tips, fin_replace_edges, fin_renumber_ambiguous, gzip açma): yapılmadı, final rapor §17.
+4. C kovalar arası örtüşme, BBHash skaler D2H; E rastgele erişimli çekirdekler: yapılmadı, final rapor §18.
+5. G kontrol kipleri M1–M7n: son matriste. H: DP değerlendirildi (OPTIMIZATION_RESULTS §3), taşınmadı.
+6. Son matris (`gpu-final-main`), PCIe arızası sonrası yeniden koşular (`gpu-final-main-rerun`, `-rerun2`, `gpu-final-scaling2`), bağımsız sayı kontrolleri, belgeler, Excel'ler, final rapor (`benchmark/G8_FINAL_RAPOR.md`): yapıldı.
+7. Açık: t8'de en büyük kovalar için tam GPU yolu VRAM sınırında; sığmazsa grouping-only'ye düşüyor (`GPUIDX degraded`). Çok partili GPU yoluna geçiş uygulanmadı.
+
+### 13.8 G8 sonrası düzeltme turu (21 Aralık 2026)
+Dış inceleme (`benchmark/G8_INCELEME_VE_UYGULAMA_PROMPTU.md`, depoda değil) kodda tek tek kontrol edildi; iddiaların çoğu doğru çıktı, hiçbiri yayımlanan bir sayıyı değiştirmiyor. Kullanıcıyla kararlaştırılan kapsam yapıldı (ayrıntı ve kanıtlar VALIDATION.md §6b):
+- `GaIndexAlt.h` VERIFY referansında boş kova için açık genişlik 64; kodda kaynağı kayıp olan "gcc -O3 → 64" iddiası ölçüldü (`log2zero-probe`). Gerçek boş kova testi (`run_empty_bucket.sh`). Doğrulama ikilisi `gpu-build-g8q` (`gpu-build-g8p` yorum değişikliğinden önce derlendi, kullanılmadı).
+- Birim testi beklenen yolu denetliyor; yanlış yola zorlanan çalışma `--quick` 35, tam kip 64 FAIL. Sanitizer betiği başarısızlığı çıkış koduyla bildiriyor.
+- `summarize_final.py` ortak kabul kuralları; `test_summarize_final.py` negatif testleri. Seri betikleri hata kodunu taşıyor; tekrar seçimi açık.
+- Rapor düzeltmeleri: scatterCounts karşılaştırması (nsys 20 çağrı toplamı ile ncu tek çağrı yan yana konmuştu), nsys sayılarının g8h'ye ait olduğu, olay aralıklarının saf çekirdek süresi olmadığı (`*_kernel_span_ms`), minimizer yükleme aralığının tahsisleri içermesi, ncu sayım satırının geçersiz sayılması (`summarize_ncu.py`, `summary.v2.txt`), M2'nin "kısmi GPU" görünmesi.
+- Kapsam dışı: t8 VRAM yeniden düzeni / global MPHF'li parçalı yol, pinned bütçesi, yeni nsys/ncu, P2 optimizasyonları, DP, minimizer yazma öncesi denetimi.
+
+### 13.9 Genom geneli örnek ve depo temizliği (21 Aralık 2026)
+- Genom geneli 4.000 okuma (25 kromozom): M1 548,12 / M2 317,88 / M7 243,17 sn (2,25×), n=2, GAF 2/2 eşit, 4.000/4.000 hizalandı. Ayrıntı final rapor §10. PCIe 3. kez Gen1'e düştü (20:55).
+- `summarize_final.py`: arşivi olmayan iş yükünde referans aynı tekrarın M1'i (yoksa dışlanır), `SUMMARY_PREFIX`; `run_gpu.py --extra-inputs`; `run_final_matrix.sh genome`.
+- Depo: ham profil dosyaları (`*.nsys-rep`, `*.sqlite`, `*.ncu-rep`) depoya gitmiyor; nsys bütün ortam değişkenlerini (oturum token'ları dahil), ncu bilgisayar adı ve yerel IP'yi saklıyor. Push edilmemiş yerel commit'ten de çıkarıldı.
+

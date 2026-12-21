@@ -1,0 +1,150 @@
+# ptxas -v, sources runs/gpu-build-g8n/source (same flags as build_gpu.sh + -Xptxas -v), Paz 20 Ara 2026 02:17:54 +03
+## GpuMinimizer.cu
+ptxas info    : Compiling entry function '_ZN48_GLOBAL__N__63b540aa_15_GpuMinimizer_cu_f4b4e2fe16bitmapEmitKernelILj0EEEvNS_6ParamsEmmPKjS3_PyPmPh' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 27 registers, used 1 barriers, 1280 bytes smem, 488 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN48_GLOBAL__N__63b540aa_15_GpuMinimizer_cu_f4b4e2fe16bitmapEmitKernelILj15EEEvNS_6ParamsEmmPKjS3_PyPmPh' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 1 barriers, 1280 bytes smem, 488 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN48_GLOBAL__N__63b540aa_15_GpuMinimizer_cu_f4b4e2fe13stripedKernelILj0ELj0ELb1EEEvNS_6ParamsEmmPjS2_PKjPyPmPh' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 23588 bytes smem, 496 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN48_GLOBAL__N__63b540aa_15_GpuMinimizer_cu_f4b4e2fe13stripedKernelILj15ELj20ELb1EEEvNS_6ParamsEmmPjS2_PKjPyPmPh' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 45 registers, used 1 barriers, 23588 bytes smem, 496 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN48_GLOBAL__N__63b540aa_15_GpuMinimizer_cu_f4b4e2fe15minimizerKernelILb1EEEvNS_6ParamsEmmPjPKjPyPmPh' for 'sm_86'
+    48 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 33 registers, used 1 barriers, 48 bytes cumulative stack size, 24512 bytes smem, 488 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN48_GLOBAL__N__63b540aa_15_GpuMinimizer_cu_f4b4e2fe13stripedKernelILj0ELj0ELb0EEEvNS_6ParamsEmmPjS2_PKjPyPmPh' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 35 registers, used 1 barriers, 23588 bytes smem, 496 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN48_GLOBAL__N__63b540aa_15_GpuMinimizer_cu_f4b4e2fe13stripedKernelILj15ELj20ELb0EEEvNS_6ParamsEmmPjS2_PKjPyPmPh' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 1 barriers, 23588 bytes smem, 496 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN48_GLOBAL__N__63b540aa_15_GpuMinimizer_cu_f4b4e2fe15minimizerKernelILb0EEEvNS_6ParamsEmmPjPKjPyPmPh' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 27 registers, used 1 barriers, 24512 bytes smem, 488 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN48_GLOBAL__N__63b540aa_15_GpuMinimizer_cu_f4b4e2fe14packRunsKernelEPKmPKNS_9PackEntryEjmjjPm' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86016DeviceScanKernelINS0_6detail4scan10policy_hubIjjjjN4cuda3std3__44plusIvEEE10Policy1000EPjSC_NS0_13ScanTileStateIjLb1EEES9_NS2_10InputValueIjSC_EEjjLb0EEEvT0_T1_T2_iT3_T4_T5_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 7696 bytes smem, 404 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86020DeviceScanInitKernelINS0_13ScanTileStateIjLb1EEEEEvT_i' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers, 364 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86030DeviceRadixSortDownsweepKernelINS0_6detail5radix10policy_hubIhmjE10Policy1000ELb1ELb0EhmjNS2_21identity_decomposer_tEEEvPKT2_PS8_PKT3_PSC_PT4_SG_iiNS0_13GridEvenShareISG_EET5_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 23552 bytes smem, 445 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86030DeviceRadixSortDownsweepKernelINS0_6detail5radix10policy_hubIhmjE10Policy1000ELb0ELb0EhmjNS2_21identity_decomposer_tEEEvPKT2_PS8_PKT3_PSC_PT4_SG_iiNS0_13GridEvenShareISG_EET5_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 116 registers, used 1 barriers, 45056 bytes smem, 445 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86023RadixSortScanBinsKernelINS0_6detail5radix10policy_hubIhmjE10Policy1000EjEEvPT0_i' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 79 registers, used 1 barriers, 47120 bytes smem, 364 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86028DeviceRadixSortUpsweepKernelINS0_6detail5radix10policy_hubIhmjE10Policy1000ELb1ELb0EhjNS2_21identity_decomposer_tEEEvPKT2_PT3_SB_iiNS0_13GridEvenShareISB_EET4_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 4096 bytes smem, 421 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86028DeviceRadixSortUpsweepKernelINS0_6detail5radix10policy_hubIhmjE10Policy1000ELb0ELb0EhjNS2_21identity_decomposer_tEEEvPKT2_PT3_SB_iiNS0_13GridEvenShareISB_EET4_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 33 registers, used 1 barriers, 8192 bytes smem, 421 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86031DeviceRadixSortSingleTileKernelINS0_6detail5radix10policy_hubIhmjE10Policy1000ELb0EhmjNS2_21identity_decomposer_tEEEvPKT1_PS8_PKT2_PSC_T3_iiT4_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 87 registers, used 1 barriers, 18432 bytes smem, 397 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86011EmptyKernelIvEEvv' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers, 352 bytes cmem[0]
+## GpuIndex.cu
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52710packKernelIjEEvPKT_mjPmm' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52710packKernelImEEvPKT_mjPmm' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52711placeKernelEmPKjS1_S1_S1_S1_PKmPm' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52717segmentHeadKernelEmPKjPj' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52719scatterCountsKernelEmPKjS1_S1_PjS2_S2_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers, 408 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52715mphfFinalKernelEPKjmS1_mmPjS2_S2_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52714mphfRankKernelEmPKhPKmS3_S3_S3_PjS4_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52716levelTotalKernelEPKmS1_mPy' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52714popcountKernelEPKmmPm' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52718mphfClassifyKernelEPKjmPKmS3_iPhPc' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers, 408 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52712andNotKernelEPmPKyS2_m' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52716mphfInsertKernelEPKjmS1_imPyS2_Pm' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 19 registers, used 0 barriers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52710iotaKernelEPjm' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 8 registers, used 0 barriers, 368 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52716unpackFlagKernelEPKmjS1_jmjjjPjPmPc' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, used 0 barriers, 432 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52715histogramKernelEPKmjmjPy' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff52712unpackKernelEPKmjS1_jmPjPm' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, used 0 barriers, 408 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86016DeviceScanKernelINS0_6detail4scan10policy_hubIjjjjN4cuda3std3__44plusIvEEE10Policy1000EPjSC_NS0_13ScanTileStateIjLb1EEES9_NS2_10InputValueIjSC_EEjjLb0EEEvT0_T1_T2_iT3_T4_T5_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 7696 bytes smem, 404 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86016DeviceScanKernelINS0_6detail4scan10policy_hubIjjjjN44_GLOBAL__N__e983d3c8_11_GpuIndex_cu_a91ff5275MaxOpEE10Policy1000EPjS9_NS0_13ScanTileStateIjLb1EEES6_NS0_8NullTypeEjjLb0EEEvT0_T1_T2_iT3_T4_T5_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 7696 bytes smem, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86020DeviceScanInitKernelINS0_13ScanTileStateIjLb1EEEEEvT_i' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers, 364 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86016DeviceScanKernelINS0_6detail4scan10policy_hubImmmjN4cuda3std3__44plusIvEEE10Policy1000EPmSC_NS0_13ScanTileStateImLb1EEES9_NS2_10InputValueImSC_EEjmLb0EEEvT0_T1_T2_iT3_T4_T5_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 7184 bytes smem, 404 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86020DeviceScanInitKernelINS0_13ScanTileStateImLb1EEEEEvT_i' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers, 364 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86023DeviceSelectSweepKernelINS0_6detail6select10policy_hubImciLb0ELb0ELb0EE10Policy1000EPmPcS7_PxNS0_13ScanTileStateIiLb1EEENS0_8NullTypeESC_iNS3_19streaming_context_tIlLb1EEELb0ELb0EEEvT0_T1_T2_T3_T4_T5_T6_T7_iT8_NS2_7vsmem_tE' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 5120 bytes smem, 456 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86023DeviceSelectSweepKernelINS0_6detail6select10policy_hubIjciLb0ELb0ELb0EE10Policy1000EPjPcS7_PxNS0_13ScanTileStateIiLb1EEENS0_8NullTypeESC_iNS3_19streaming_context_tIlLb1EEELb0ELb0EEEvT0_T1_T2_T3_T4_T5_T6_T7_iT8_NS2_7vsmem_tE' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 5120 bytes smem, 456 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86023DeviceCompactInitKernelINS0_13ScanTileStateIiLb1EEEPxEEvT_iT0_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86023DeviceReduceByKeyKernelINS0_6detail3rle6encode10policy_hubIjjE10Policy1000EPjS8_N6thrust23THRUST_200802_SM_860_NS17constant_iteratorIjiNSA_11use_defaultEEES8_PxNS0_24ReduceByKeyScanTileStateIjiLb1EEEN4cuda3std3__48equal_toIvEENSJ_4plusIvEEijEEvT0_T1_T2_T3_T4_T5_iT6_T7_T8_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 6160 bytes smem, 412 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86023DeviceCompactInitKernelINS0_24ReduceByKeyScanTileStateIjiLb1EEEPxEEvT_iT0_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86029DeviceRadixSortOnesweepKernelINS0_6detail5radix10policy_hubIjmjE10Policy1000ELb0EjmjiiNS2_21identity_decomposer_tEEEvPT5_S9_PT3_PKSA_PT1_PKSE_PT2_PKSI_T4_iiT6_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers, 31744 bytes smem, 429 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86033DeviceRadixSortExclusiveSumKernelINS0_6detail5radix10policy_hubIjmjE10Policy1000EjEEvPT0_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 23 registers, used 1 barriers, 1184 bytes smem, 360 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86030DeviceRadixSortHistogramKernelINS0_6detail5radix10policy_hubIjmjE10Policy1000ELb0EjjNS2_21identity_decomposer_tEEEvPT2_PKT1_S8_iiT3_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 4096 bytes smem, 381 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86031DeviceRadixSortSingleTileKernelINS0_6detail5radix10policy_hubIjmjE10Policy1000ELb0EjmjNS2_21identity_decomposer_tEEEvPKT1_PS8_PKT2_PSC_T3_iiT4_' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 96 registers, used 1 barriers, 33856 bytes smem, 397 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_86011EmptyKernelIvEEvv' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers, 352 bytes cmem[0]

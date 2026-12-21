@@ -1,0 +1,30 @@
+In file included from runs/gpu-verify/post-g8-tests/log2zero-probe/probe.cpp:2:
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/include/sdsl/int_vector.hpp:846:45: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  846 | class int_vector_iterator_base: public std::iterator<std::random_access_iterator_tag, typename t_int_vector::value_type, typename t_int_vector::difference_type>
+      |                                             ^~~~~~~~
+In file included from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/stl_iterator_base_funcs.h:66,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/string:47,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/locale_classes.h:40,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/ios_base.h:41,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/ios:44,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/ostream:40,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/iostream:41,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/include/sdsl/bits.hpp:25,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/include/sdsl/int_vector.hpp:24:
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/stl_iterator_base_types.h:127:34: note: declared here
+  127 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+In file included from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/include/sdsl/int_vector_buffer.hpp:25,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/include/sdsl/int_vector.hpp:1560:
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/include/sdsl/iterators.hpp:33:49: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+   33 | class random_access_const_iterator: public std::iterator<std::random_access_iterator_tag, typename t_rac::value_type, typename t_rac::difference_type>
+      |                                                 ^~~~~~~~
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/stl_iterator_base_types.h:127:34: note: declared here
+  127 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/include/sdsl/int_vector_buffer.hpp:489:37: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+  489 |         class iterator: public std::iterator<std::random_access_iterator_tag, value_type, difference_type, value_type*, reference>
+      |                                     ^~~~~~~~
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/stl_iterator_base_types.h:127:34: note: declared here
+  127 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~

@@ -1,0 +1,10 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting full-339-all-t20-r01
+Finished full-339-all-t20-r01: 46.3 s, 27.47 GiB
+Traceback (most recent call last):
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 320, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 240, in main
+    raise RuntimeError(f"GPUIDX summary line missing in {directory} (finish() not reached?)")
+RuntimeError: GPUIDX summary line missing in /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-assess-g8g/g7b-ref-r3/full-339-all-t20-r01 (finish() not reached?)

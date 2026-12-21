@@ -1,0 +1,59 @@
+{
+  "idxb": [],
+  "gpuidx": [],
+  "verify_ok": 0,
+  "verify_fail": [],
+  "mode_line": "GAINDEX mode=original verify=0 buckets=20",
+  "gpu_init": null,
+  "gpu_summary": null,
+  "fallbacks": [],
+  "minimizer": {
+    "stream": null,
+    "stream_check": null,
+    "gen": null,
+    "gpu": null,
+    "verify_ok": 0,
+    "order_ok": 0,
+    "fail": []
+  },
+  "graphbuild": {
+    "fast": null,
+    "laps": {
+      "gg_load_gfa": 17881.9,
+      "gb_breakpoints": 170.2,
+      "gb_add_nodes": 76239.0,
+      "gb_add_edges": 345.5,
+      "fin_asserts_pre": 68.5,
+      "fin_renumber_ambiguous": 301.8,
+      "fin_dinode_mapping": 10.9,
+      "fin_component_order": 186.4,
+      "fin_find_chains": 1751.7,
+      "fin_sparsen_components": 254.7,
+      "fin_replace_edges": 461.6,
+      "fin_asserts_post": 1968.0,
+      "gb_finalize": 5003.6,
+      "gg_build_from_gfa": 81781.9,
+      "gg_get_graph_total": 99727.4
+    },
+    "verify_ok": 0,
+    "fail": []
+  },
+  "gfaload": {
+    "fast": null,
+    "verify_ok": 0,
+    "fail": [],
+    "fallback": []
+  },
+  "indexextra": {
+    "node_offsets": null,
+    "frequencies": null,
+    "verify_ok": 0,
+    "fail": [],
+    "fallback": []
+  },
+  "totals": {},
+  "gpu_fallback": 0,
+  "pcie": {
+    "min_gbps": null
+  }
+}

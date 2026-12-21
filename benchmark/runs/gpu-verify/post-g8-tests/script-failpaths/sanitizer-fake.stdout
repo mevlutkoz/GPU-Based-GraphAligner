@@ -1,0 +1,9 @@
+memcheck test_gpu_index rc=255 passed_line=1 sanitizer_errors=0 FAIL seconds=0 summary: 
+memcheck test_gpu_minimizer rc=255 passed_line=0 sanitizer_errors=0 FAIL seconds=1 summary: 
+racecheck test_gpu_index rc=255 passed_line=1 sanitizer_errors=0 FAIL seconds=0 summary: 
+racecheck test_gpu_minimizer rc=255 passed_line=0 sanitizer_errors=0 FAIL seconds=0 summary: 
+initcheck test_gpu_index rc=255 passed_line=1 sanitizer_errors=0 FAIL seconds=0 summary: 
+initcheck test_gpu_minimizer rc=255 passed_line=0 sanitizer_errors=0 FAIL seconds=0 summary: 
+synccheck test_gpu_index rc=255 passed_line=1 sanitizer_errors=0 FAIL seconds=0 summary: 
+synccheck test_gpu_minimizer rc=255 passed_line=0 sanitizer_errors=0 FAIL seconds=0 summary: 
+overall: FAIL

@@ -1,0 +1,24 @@
+21 runs ok, 18 excluded or missing; /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/post-g8-tests/summarize-fixtures-2/gpu-final-summary.csv
+  excluded: fx-main/M5/full-339-all-t20-r17 excluded: binary_mismatch h2d=10.77
+  excluded: fx-main/M6/full-339-all-t20-r16 excluded: mode_mismatch h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r02 excluded: gaf_differs_archive;gaf_differs_m1 h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r03 excluded: gaf_compare_error h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r04 excluded: gaf_compare_error h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r05 excluded: missing_metrics h2d=
+  excluded: fx-main/M7/full-339-all-t20-r06 excluded: pcie_degraded h2d=1.09
+  excluded: fx-main/M7/full-339-all-t20-r07 excluded: gpu_degraded_or_fallback h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r08 excluded: gpu_leak h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r09 excluded: missing_gpu_stats h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r10 excluded: missing_phase h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r11 excluded: gpu_capacity_retry h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r13 excluded: input_mismatch h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r14 excluded: gaf_m1_missing h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r15 excluded: run_gpu_not_accepted h2d=10.87
+  excluded: fx-main/M7/full-339-all-t20-r18.pcie-degraded excluded: pcie_degraded_renamed h2d=
+  excluded: fx-main-rerun/M7/full-339-all-t20-r01 excluded: duplicate_run h2d=10.87
+  excluded: fx-verifyon/M7/full-339-all-t20-r01 excluded: verify_on h2d=10.87
+full-339   t20 M1   n=16 wall   350.03 [350.03-350.03] load 17.6176 build 81.4033 index 229.8109 align 21.046 rss 30.1775 vram 0.0 x1.0 gaf 16/16/16/16
+full-339   t20 M2   n=1 wall   109.39 [109.39-109.39] load 4.2796 build 3.5302 index 80.0413 align 21.3635 rss 46.7067 vram 0.0 x3.1999 gaf 1/1/1/1
+full-339   t20 M7   n=2 wall    38.67 [38.67-38.67] load 4.2546 build 3.5261 index 9.4367 align 21.1275 rss 25.3364 vram 7797.2 x9.052 gaf 2/2/2/2
+full-339   t20 M7n  n=1 wall    37.80 [37.80-37.80] load 4.2289 build 3.57 index 9.3736 align 20.3189 rss 25.0917 vram 7797.2 x9.2608 gaf 1/1/1/1
+full-339   t20 M7   n=1 wall    38.67 [38.67-38.67] load 4.2546 build 3.5261 index 9.4367 align 21.1275 rss 25.3364 vram 7797.2 x gaf 1/1/0/0

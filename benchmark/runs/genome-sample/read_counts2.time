@@ -1,0 +1,5 @@
+awk: line 2: function and never defined
+
+real	0m0,016s
+user	0m0,006s
+sys	0m0,011s

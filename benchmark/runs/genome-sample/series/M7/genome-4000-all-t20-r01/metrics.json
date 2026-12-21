@@ -1,0 +1,61 @@
+{
+  "workload": "genome-4000",
+  "placement": "all",
+  "workers": 20,
+  "cpus": "0-19",
+  "repetition": 1,
+  "reads": 4000,
+  "bases": 31393210,
+  "graph_sha256": "550ee634e1ae70c8345e7fea35601b6a1b25a99d319ebab413d82ad6c533f092",
+  "reads_sha256": "afe9ac4f0c13a0fc119febc60d85972ee7abcf683568048f78d6145831cb6573",
+  "wall_s": 243.2978794440005,
+  "cpu_s": 4469.238303,
+  "peak_rss_kib": 26354532,
+  "major_page_faults": 0,
+  "voluntary_switches": 64633,
+  "involuntary_switches": 350114,
+  "phases": {
+    "load_graph": {
+      "wall_s": 4.261383217999537,
+      "cpu_s": 18.65,
+      "sampled_peak_rss_kib": 2398736.0
+    },
+    "build_graph": {
+      "wall_s": 3.5290371470000537,
+      "cpu_s": 13.96,
+      "sampled_peak_rss_kib": 4603964.0
+    },
+    "minimizer_index": {
+      "wall_s": 9.426786171000458,
+      "cpu_s": 58.43000000000001,
+      "sampled_peak_rss_kib": 25872444.0
+    },
+    "alignment": {
+      "wall_s": 225.753046928,
+      "cpu_s": 4377.87,
+      "sampled_peak_rss_kib": 18795328.0
+    }
+  },
+  "aligned_reads": 4000,
+  "gaf_records": 47469,
+  "sorted_gaf_sha256": "0fbad941400b5b4958d56b913ea187d13122e81163dce514bb213e38eb3aff67",
+  "sorted_path_cigar_sha256": "94cc703e494048093c07e61272044eddbb48fa4c1480981859e210fc800cf42f",
+  "alignment_bases_per_s": 139059.96143658835,
+  "end_to_end_bases_per_s": 129031.99186010878,
+  "command": [
+    "taskset",
+    "--cpu-list",
+    "0-19",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/runs/gpu-build-g8n/GraphAligner.gpu",
+    "-g",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz",
+    "-f",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/inputs/HG00096-genome-4000.fa.gz",
+    "-a",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/runs/genome-sample/series/M7/genome-4000-all-t20-r01/alignment.gaf",
+    "-x",
+    "vg",
+    "-t",
+    "20"
+  ]
+}

@@ -1,0 +1,5 @@
+6 runs ok, 1 excluded or missing; runs/genome-sample/genome-sample-summary.csv
+  excluded: series/M2/genome-4000-all-t20-r03 excluded: gaf_m1_missing h2d=
+genome-4000 t20 M1   n=2 wall   548.12 [544.05-552.20] load 17.7091 build 81.5828 index 226.6045 align 222.0576 rss 30.1903 vram 0.0 x1.0 gaf 0/0/2/2
+genome-4000 t20 M2   n=2 wall   317.88 [309.83-325.94] load 4.4625 build 3.6232 index 82.5714 align 227.068 rss 46.6762 vram 0.0 x1.7243 gaf 0/0/2/2
+genome-4000 t20 M7   n=2 wall   243.17 [243.05-243.30] load 4.2651 build 3.5338 index 9.6518 align 225.3864 rss 25.1667 vram 7797.2 x2.2541 gaf 0/0/2/2

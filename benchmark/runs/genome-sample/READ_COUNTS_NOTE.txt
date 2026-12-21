@@ -1,0 +1,5 @@
+read_counts.txt is INVALID: that first count decoded only the FLAG field (required_fields=0x2), so RNAME was not
+decoded and about half of the reads appear as "*". Its primary-record total (10,112,631) is still correct.
+read_counts2.time / read_counts2.stderr belong to a first attempt of the recount that failed (mawk has no and());
+read_counts2.txt was then written by separate samtools -c calls and per-RNAME counts (required_fields=0x7) and is the
+file every document uses: 10,112,631 primary, 9,534,180 mapped, 578,451 unmapped (sum of per-chromosome counts = mapped).

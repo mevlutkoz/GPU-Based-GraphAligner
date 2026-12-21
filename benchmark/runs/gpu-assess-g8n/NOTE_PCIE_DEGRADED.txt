@@ -1,0 +1,7 @@
+Bu seri sırasında GPU'nun PCIe bağlantısı Gen1'de (2.5 GT/s) takılı kaldı; yük altında da yükselmedi.
+Kanıt: runs/gpu-profile/pcie-bw/pcie_bw_700_32_3_degraded_1639.txt (pinned H2D 1.60 GB/s; önceki ölçüm 24.35 GB/s,
+pcie_bw_700_32_3.txt) ve link_state_degraded.txt. Bu yüzden iki kipte de indeks ~41 s (önceki seriler ~10 s).
+Duvar süreleri ve GPU aşamaları KULLANILMAZ. Yalnız CPU'da kalan grafik kurma adımlarının karşılaştırması
+(fin_find_chains, build_s) iç içe aynı koşullarda alındığı için yön göstergesi olarak not edildi; kesin sonuç
+PCIe düzelince tekrarlanacak seriden alınacak.
+Son sağlam seri: runs/gpu-assess-g8l-native (15:52-15:56). Bozulma 15:56 ile 16:29 arasında başladı.

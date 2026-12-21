@@ -1,0 +1,9 @@
+pass1 candidates=9534180 chosen=4000
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 9534180 reads
+{"reads": 4000, "bases": 31393210, "read_length": {"min": 967, "median": 4650, "max": 113700, "mean": 7848.3}, "sha256": "afe9ac4f0c13a0fc119febc60d85972ee7abcf683568048f78d6145831cb6573"}
+
+real	3m36,805s
+user	19m9,845s
+sys	1m37,034s
+rc=0

@@ -1,0 +1,61 @@
+{
+  "workload": "full-339",
+  "placement": "p-smt",
+  "workers": 16,
+  "cpus": "0-15",
+  "repetition": 1,
+  "reads": 339,
+  "bases": 3063371,
+  "graph_sha256": "550ee634e1ae70c8345e7fea35601b6a1b25a99d319ebab413d82ad6c533f092",
+  "reads_sha256": "5c811194e22dc1f7bf8e3e97605613b4ceb52ca7e3fd67c60e7e4a55a620b30c",
+  "wall_s": 70.78263045899985,
+  "cpu_s": 490.25541,
+  "peak_rss_kib": 29300248,
+  "major_page_faults": 0,
+  "voluntary_switches": 13152,
+  "involuntary_switches": 4856,
+  "phases": {
+    "load_graph": {
+      "wall_s": 4.180358255000101,
+      "cpu_s": 18.73,
+      "sampled_peak_rss_kib": 2404888.0
+    },
+    "build_graph": {
+      "wall_s": 3.498953422998966,
+      "cpu_s": 12.809999999999999,
+      "sampled_peak_rss_kib": 4599684.0
+    },
+    "minimizer_index": {
+      "wall_s": 38.13133022200054,
+      "cpu_s": 82.57,
+      "sampled_peak_rss_kib": 29273404.0
+    },
+    "alignment": {
+      "wall_s": 24.649611143000584,
+      "cpu_s": 375.82,
+      "sampled_peak_rss_kib": 17211648.0
+    }
+  },
+  "aligned_reads": 339,
+  "gaf_records": 2647,
+  "sorted_gaf_sha256": "6ed2aaff9745fdb54ded4e0097abfbc147c67eda3076063e369461cbca9ddee6",
+  "sorted_path_cigar_sha256": "313830cac0b2280ae36da614186cb01a4aebb3b06f0628073b338186c2e82cbb",
+  "alignment_bases_per_s": 124276.6460788516,
+  "end_to_end_bases_per_s": 43278.569617081805,
+  "command": [
+    "taskset",
+    "--cpu-list",
+    "0-15",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/runs/gpu-build-g8n/GraphAligner.gpu",
+    "-g",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz",
+    "-f",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/data/HG00096/HG00096.chr22-20000001-20100000.fa.gz",
+    "-a",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/runs/gpu-final-scaling/M7/full-339-p-smt-t16-r01/alignment.gaf",
+    "-x",
+    "vg",
+    "-t",
+    "16"
+  ]
+}

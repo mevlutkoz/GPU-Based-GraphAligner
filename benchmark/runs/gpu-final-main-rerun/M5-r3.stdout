@@ -1,0 +1,10 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting full-339-p-physical-t08-r03
+Finished full-339-p-physical-t08-r03: 169.9 s, 28.96 GiB
+Traceback (most recent call last):
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 360, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 272, in main
+    raise RuntimeError(f"A GPU stage fell back to the CPU in {directory}: {stats['fallbacks'][:3]}")
+RuntimeError: A GPU stage fell back to the CPU in /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-final-main-rerun/M5/full-339-p-physical-t08-r03: ['GPUIDX degraded reason=full_pipeline_does_not_fit n=352420231 unique=37966343: grouping only (MPHF and positions on the CPU)', 'GPUIDX degraded reason=full_pipeline_does_not_fit n=355240980 unique=41384953: grouping only (MPHF and positions on the CPU)']

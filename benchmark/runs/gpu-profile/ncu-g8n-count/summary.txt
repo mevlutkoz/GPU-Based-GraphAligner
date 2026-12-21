@@ -1,0 +1,7 @@
+duration column unit: ns (converted to ms)
+id | kernel | dur_ms | mem% | dram% | sm% | occ% | theo% | regs | thr/warp | l2hit% | bankconf
+0 | void stripedKernel<15, 20, 0> | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |  |  | nan | 0.0 | nan
+
+per kernel (duration-weighted means)
+kernel | launches | total_ms | mem% | dram% | sm% | occ% | theo% | regs | thr/warp | l2hit% | bankconf
+void stripedKernel<15, 20, 0> | 1 | 0.00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | nan | 0.0 | nan

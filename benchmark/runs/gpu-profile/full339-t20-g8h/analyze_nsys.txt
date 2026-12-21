@@ -1,0 +1,47 @@
+index window (first index range start .. last index range end): 11.48 s
+gg_get_graph_total           n=  1 thr=  1 dur[min/med/max]=  13.667/  13.667/  13.667 sum=    13.67 covered=  13.667 window=[ -13.808,   -0.141] s
+gg_load_gfa                  n=  1 thr=  1 dur[min/med/max]=   4.451/   4.451/   4.451 sum=     4.45 covered=   4.451 window=[ -13.808,   -9.357] s
+gg_build_from_gfa            n=  1 thr=  1 dur[min/med/max]=   9.150/   9.150/   9.150 sum=     9.15 covered=   9.150 window=[  -9.357,   -0.207] s
+gb_breakpoints               n=  1 thr=  1 dur[min/med/max]=   0.173/   0.173/   0.173 sum=     0.17 covered=   0.173 window=[  -9.357,   -9.183] s
+gb_add_nodes                 n=  1 thr=  1 dur[min/med/max]=   0.848/   0.848/   0.848 sum=     0.85 covered=   0.848 window=[  -9.183,   -8.335] s
+gb_fast_add_nodes            n=  1 thr=  1 dur[min/med/max]=   0.848/   0.848/   0.848 sum=     0.85 covered=   0.848 window=[  -9.183,   -8.335] s
+gb_add_edges                 n=  1 thr=  1 dur[min/med/max]=   0.445/   0.445/   0.445 sum=     0.44 covered=   0.445 window=[  -8.335,   -7.890] s
+gb_finalize                  n=  1 thr=  1 dur[min/med/max]=   7.635/   7.635/   7.635 sum=     7.63 covered=   7.635 window=[  -7.890,   -0.256] s
+fin_asserts_pre              n=  1 thr=  1 dur[min/med/max]=   0.076/   0.076/   0.076 sum=     0.08 covered=   0.076 window=[  -7.890,   -7.814] s
+fin_renumber_ambiguous       n=  1 thr=  1 dur[min/med/max]=   0.963/   0.963/   0.963 sum=     0.96 covered=   0.963 window=[  -7.814,   -6.851] s
+fin_dinode_mapping           n=  1 thr=  1 dur[min/med/max]=   0.010/   0.010/   0.010 sum=     0.01 covered=   0.010 window=[  -6.851,   -6.841] s
+fin_component_order          n=  1 thr=  1 dur[min/med/max]=   0.259/   0.259/   0.259 sum=     0.26 covered=   0.259 window=[  -6.841,   -6.582] s
+fin_find_chains              n=  1 thr=  1 dur[min/med/max]=   2.857/   2.857/   2.857 sum=     2.86 covered=   2.857 window=[  -6.582,   -3.725] s
+fin_sparsen_components       n=  1 thr=  1 dur[min/med/max]=   0.305/   0.305/   0.305 sum=     0.31 covered=   0.305 window=[  -3.725,   -3.420] s
+fin_replace_edges            n=  1 thr=  1 dur[min/med/max]=   0.656/   0.656/   0.656 sum=     0.66 covered=   0.656 window=[  -3.420,   -2.764] s
+fin_asserts_post             n=  1 thr=  1 dur[min/med/max]=   2.508/   2.508/   2.508 sum=     2.51 covered=   2.508 window=[  -2.764,   -0.256] s
+gb_untimed                   n=  3 thr=  1 dur[min/med/max]=   0.000/   0.049/  33.730 sum=    33.78 covered=  33.779 window=[  -0.256,   33.589] s
+gg_free_gfa                  n=  1 thr=  1 dur[min/med/max]=   0.066/   0.066/   0.066 sum=     0.07 covered=   0.066 window=[  -0.207,   -0.141] s
+index_node_offsets           n=  1 thr=  1 dur[min/med/max]=   0.403/   0.403/   0.403 sum=     0.40 covered=   0.403 window=[   0.000,    0.403] s
+index_minimizer_generate     n=  1 thr=  1 dur[min/med/max]=   5.349/   5.349/   5.349 sum=     5.35 covered=   5.349 window=[   0.713,    6.063] s
+min_build_stream             n=  1 thr=  1 dur[min/med/max]=   1.887/   1.887/   1.887 sum=     1.89 covered=   1.887 window=[   0.713,    2.600] s
+gpu_minimizer_generate       n=  1 thr=  1 dur[min/med/max]=   3.367/   3.367/   3.367 sum=     3.37 covered=   3.367 window=[   2.600,    5.967] s
+gpu_min_upload               n=  1 thr=  1 dur[min/med/max]=   0.494/   0.494/   0.494 sum=     0.49 covered=   0.494 window=[   2.600,    3.094] s
+gpu_min_count                n=  1 thr=  1 dur[min/med/max]=   0.608/   0.608/   0.608 sum=     0.61 covered=   0.608 window=[   3.095,    3.703] s
+gpu_min_chunk                n= 33 thr=  1 dur[min/med/max]=   0.012/   0.059/   0.065 sum=     1.88 covered=   1.878 window=[   3.914,    5.793] s
+cub::DeviceScan::ExclusiveSum n= 73 thr= 21 dur[min/med/max]=   0.000/   0.000/   0.000 sum=     0.00 covered=   0.003 window=[   3.914,   10.883] s
+cub::DeviceRadixSort         n= 53 thr= 21 dur[min/med/max]=   0.000/   0.000/   0.000 sum=     0.01 covered=   0.007 window=[   3.922,   10.771] s
+index_generate_distribute    n= 20 thr= 20 dur[min/med/max]=   0.000/   0.002/   0.003 sum=     0.03 covered=   0.003 window=[   6.063,    6.066] s
+index_wait_drain             n= 20 thr= 20 dur[min/med/max]=   0.000/   0.010/   0.011 sum=     0.19 covered=   0.014 window=[   6.063,    6.077] s
+index_bucket_build           n= 20 thr= 20 dur[min/med/max]=   1.162/   3.013/   4.971 sum=    61.03 covered=   4.971 window=[   6.066,   11.037] s
+prepare_register             n= 20 thr= 20 dur[min/med/max]=   0.506/   0.736/   0.943 sum=    14.67 covered=   0.943 window=[   6.066,    7.009] s
+gpu_lock_wait                n= 20 thr= 20 dur[min/med/max]=   0.000/   1.930/   3.709 sum=    40.11 covered=   4.098 window=[   6.581,   10.719] s
+gpu_process_bucket           n= 20 thr= 20 dur[min/med/max]=   0.197/   0.254/   0.607 sum=     5.25 covered=   4.422 window=[   6.581,   11.002] s
+cub::DeviceRunLengthEncode::Encode n= 20 thr= 20 dur[min/med/max]=   0.000/   0.000/   0.004 sum=     0.00 covered=   0.005 window=[   7.061,   10.827] s
+cub::DeviceSelect::Flagged   n=333 thr= 20 dur[min/med/max]=   0.000/   0.000/   0.000 sum=     0.00 covered=   0.002 window=[   7.064,   10.875] s
+cub::DeviceScan::ExclusiveScan n=500 thr= 20 dur[min/med/max]=   0.000/   0.000/   0.000 sum=     0.00 covered=   0.004 window=[   7.072,   10.875] s
+cub::DeviceScan::InclusiveScan n= 20 thr= 20 dur[min/med/max]=   0.000/   0.000/   0.000 sum=     0.00 covered=   0.000 window=[   7.098,   10.903] s
+locator_load                 n= 20 thr= 20 dur[min/med/max]=   0.001/   0.002/   0.004 sum=     0.03 covered=   0.035 window=[   7.221,   11.018] s
+index_frequencies            n=  1 thr=  1 dur[min/med/max]=   0.128/   0.128/   0.128 sum=     0.13 covered=   0.128 window=[  11.353,   11.480] s
+
+GPU busy (union of kernels+memcpy+memset): 6.397 s; kernels only: 3.308 s
+memcpy Device-to-Host Device->Pinned: n=126 28.40 GB in 2.042 s = 13.9 GB/s
+memcpy Host-to-Device Pinned->Device: n=140 17.29 GB in 0.752 s = 23.0 GB/s
+memcpy Host-to-Device Pageable->Device: n=59 4.92 GB in 0.492 s = 10.0 GB/s
+memcpy Device-to-Device Device->Device: n=20 1.15 GB in 0.007 s = 164.1 GB/s
+memcpy Device-to-Host Device->Pageable: n=968 0.27 GB in 0.029 s = 9.3 GB/s

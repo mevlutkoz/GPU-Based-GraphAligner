@@ -1,0 +1,59 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz
+GFALOADFAST file=/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz gzip=1 threads=8 encoders=6 bytes=4027036900 chunks=61 s_lines=1350064 l_lines=1987038 nodes=1350064 edges=3974076 inflate_ms=2552.7 parse_ms=1776.8 queue_wait_ms=1787.5 encode_tail_ms=0.0 move_ms=24.3 finish_ms=448.4 total_ms=4037.3
+GBUILD gg_load_gfa ms=4138.4
+Build alignment graph
+GBUILD gb_breakpoints ms=150.0
+GBUILDFAST threads=8 bigraph_nodes=2700128 intermediates=2700136 normal_dinodes=121229790 ambiguous_dinodes=87366 count_ms=55.9 size_ms=522.5 fill_ms=199.5 total_ms=792.5
+GBUILD gb_add_nodes ms=795.8
+GBUILD gb_add_edges ms=343.6
+GBUILD fin_asserts_pre ms=69.6
+GBUILD fin_renumber_ambiguous ms=299.5
+GBUILD fin_dinode_mapping ms=10.9
+GBUILD fin_component_order ms=186.2
+GBUILD fc_tips ms=338.9
+GBUILD fc_cycles ms=23.1
+GBUILD fc_bubbles_parallel ms=130.9
+GBUILD fc_bubbles_merge ms=49.3
+GBUILD fc_tip_merges ms=29.0
+GBUILD fc_approx_pos ms=84.1
+GBUILDCHAINS bubbles=494773 tip_chainers=899738 threads=8
+GBUILD fin_find_chains ms=723.0
+GBUILD fin_sparsen_components ms=252.5
+GBUILD fin_replace_edges ms=458.6
+GBUILD fin_asserts_post ms=275.1
+GBUILD gb_finalize ms=2275.5
+GBUILD gg_build_from_gfa ms=3588.6
+GBUILD gg_get_graph_total ms=7782.4
+Build minimizer seeder from the graph
+INDEXEXTRA node_offsets threads=8 dinodes=121317156 keys=2700128 parallel_ms=257.6 total_ms=299.9
+GAINDEX mode=cpu verify=0 buckets=8
+MINSTREAM nodes=2700128 positions=7670395074 invalid=8291210 slots=121317156 bytes=4921183064 build_ms=1140.8 zero_ms=243.7 zero=parallel
+MINGEN mode=cpu buckets=8 records=2195162877 stream_ms=1140.8 generate_ms=30198.5 total_ms=31339.3
+IDXB bucket=6 mode=cpu full=0 n=189426760 unique=27740178 prepare_wait_ms=0.000 prepare_ms=0.000 register_ms=0.000 group_ms=21938.571 bbhash_ms=4483.923 lookup_ms=8246.619 scatter_ms=8201.396 verify_ms=0.000 total_ms=43026.096 fallback=none
+IDXB bucket=1 mode=cpu full=0 n=197006841 unique=32901305 prepare_wait_ms=0.000 prepare_ms=0.000 register_ms=0.000 group_ms=23384.403 bbhash_ms=6231.482 lookup_ms=9875.981 scatter_ms=9534.303 verify_ms=0.000 total_ms=49192.782 fallback=none
+IDXB bucket=5 mode=cpu full=0 n=262599138 unique=36744820 prepare_wait_ms=0.000 prepare_ms=0.000 register_ms=0.000 group_ms=31971.007 bbhash_ms=7728.834 lookup_ms=10427.579 scatter_ms=10194.315 verify_ms=0.000 total_ms=60512.592 fallback=none
+IDXB bucket=2 mode=cpu full=0 n=261712537 unique=36885389 prepare_wait_ms=0.000 prepare_ms=0.000 register_ms=0.000 group_ms=32252.635 bbhash_ms=7751.796 lookup_ms=10340.163 scatter_ms=10577.173 verify_ms=0.000 total_ms=61119.511 fallback=none
+IDXB bucket=3 mode=cpu full=0 n=288774909 unique=36183956 prepare_wait_ms=0.000 prepare_ms=0.000 register_ms=0.000 group_ms=36464.663 bbhash_ms=7181.226 lookup_ms=9537.489 scatter_ms=10152.915 verify_ms=0.000 total_ms=63564.711 fallback=none
+IDXB bucket=4 mode=cpu full=0 n=287981481 unique=38565402 prepare_wait_ms=0.000 prepare_ms=0.000 register_ms=0.000 group_ms=36435.953 bbhash_ms=7830.261 lookup_ms=10293.164 scatter_ms=10133.278 verify_ms=0.000 total_ms=64914.237 fallback=none
+IDXB bucket=0 mode=cpu full=0 n=352420231 unique=37966343 prepare_wait_ms=0.000 prepare_ms=0.000 register_ms=0.000 group_ms=44274.036 bbhash_ms=7053.682 lookup_ms=9517.130 scatter_ms=8162.107 verify_ms=0.000 total_ms=69230.172 fallback=none
+IDXB bucket=7 mode=cpu full=0 n=355240980 unique=41384953 prepare_wait_ms=0.000 prepare_ms=0.000 register_ms=0.000 group_ms=45150.943 bbhash_ms=7654.653 lookup_ms=9978.169 scatter_ms=8172.086 verify_ms=0.000 total_ms=71203.719 fallback=none
+INDEXEXTRA frequencies threads=8 counts=288372338 large=730 index=288083965 max_count=298 total_ms=123.1
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-final-main/M2/full-339-p-physical-t08-r02/alignment.gaf
+Align
+Alignment finished
+Input reads: 339 (3063371bp)
+Seeds found: 25499500
+Seeds extended: 1695
+Reads with a seed: 339 (3063371bp)
+Reads with an alignment: 339 (3009750bp)
+Alignments: 2647 (3039852bp) (3118 additional alignments discarded)
+End-to-end alignments: 30 (200696bp)

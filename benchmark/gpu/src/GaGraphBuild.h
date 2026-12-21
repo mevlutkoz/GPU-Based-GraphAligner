@@ -17,6 +17,7 @@
 #define GaGraphBuild_h
 
 #include <algorithm>
+#include <cassert>
 #include <atomic>
 #include <chrono>
 #include <cstdint>
@@ -29,10 +30,13 @@
 #include <string>
 #include <thread>
 #include <vector>
+#include <tuple>
+#include <unordered_set>
 #include "AlignmentGraph.h"
 #include "BigraphToDigraph.h"
 #include "GfaGraph.h"
 #include "GaNvtx.h"
+#include "GaTiming.h"
 
 bool isNumber(const std::string name); // AlignmentGraph.cpp
 
@@ -541,12 +545,241 @@ struct GaGraphBuild
 	{
 		if (reference()) reference()->AddEdgeNodeId(from, to, overlap);
 	}
+	// G8: while verifyFinal finalizes the reference graph, Finalize takes the upstream path (serial findChains and asserts),
+	// so GA_GRAPHBUILD_VERIFY=1 compares the fast Finalize steps against upstream code.
+	static bool& forceUpstream() { static bool value = false; return value; }
+	static bool fastFinalize() { return mode() == Cpu && !forceUpstream(); }
+
+	// G8: AlignmentGraph::findChains (fin_find_chains 1.87 s on one thread, full graph t20). Same result bit for bit:
+	// - chainTips / chainCycles: upstream member functions, unchanged.
+	// - bubbles: findBubble and the traversal in chainBubble only read the graph and ignorableTip (final after
+	//   chainCycles), so for every node the bubble end and the visit order are computed on all threads; the merges are
+	//   then applied serially in the upstream order (node by node, visit order), giving the same parent/rank state.
+	// - union-find: the same union by rank and full path compression as upstream find/merge, without the heap stack.
+	// - chainApproxPos: fixChainApproxPos only visits nodes of the start node's chain, so chains are independent; each
+	//   chain is processed on one thread with its nodes in increasing index order, as in the upstream loop.
+	static size_t ufFind(std::vector<size_t>& parent, size_t item)
+	{
+		size_t root = item;
+		while (parent[root] != root) root = parent[root];
+		while (parent[item] != root)
+		{
+			const size_t next = parent[item];
+			parent[item] = root;
+			item = next;
+		}
+		return root;
+	}
+	static void ufMerge(std::vector<size_t>& parent, std::vector<size_t>& rank, size_t left, size_t right)
+	{
+		left = ufFind(parent, left);
+		right = ufFind(parent, right);
+		if (rank[left] < rank[right]) std::swap(left, right);
+		parent[right] = left;
+		if (rank[left] == rank[right]) rank[left] += 1;
+	}
+	static void findChains(AlignmentGraph& g)
+	{
+		GaLapTimer timer("fc_tips");
+		g.chainNumber.resize(g.BigraphNodeCount(), std::numeric_limits<size_t>::max());
+		for (size_t i = 0; i < g.chainNumber.size(); i++) g.chainNumber[i] = i;
+		std::vector<bool> ignorableTip;
+		ignorableTip.resize(g.intermediateInEdges.size(), false);
+		std::vector<size_t> rank;
+		rank.resize(g.chainNumber.size(), 0);
+		auto tipChainers = g.chainTips(rank, ignorableTip);
+		timer.lap("fc_tips", "fc_cycles");
+		g.chainCycles(rank, ignorableTip);
+		timer.lap("fc_cycles", "fc_bubbles_parallel");
+		const size_t nodes = g.bigraphIntermediateList.size();
+		// visits[i]: empty = no bubble; otherwise bubbleEnd followed by the nodes chainBubble merges, in its order
+		std::vector<std::vector<size_t>> visits(nodes);
+		parallelRange(nodes, 1024, [&](size_t i)
+		{
+			const size_t start = g.bigraphIntermediateList[i].back();
+			bool hasBubble;
+			size_t bubbleEnd;
+			std::tie(hasBubble, bubbleEnd) = g.findBubble(start, ignorableTip);
+			if (!hasBubble) return;
+			auto& out = visits[i];
+			out.push_back(bubbleEnd);
+			std::unordered_set<size_t> visited;
+			std::vector<size_t> stack;
+			stack.push_back(start);
+			while (stack.size() > 0)
+			{
+				const size_t top = stack.back();
+				stack.pop_back();
+				if (visited.count(top) == 1) continue;
+				if (ignorableTip[top]) continue;
+				visited.insert(top);
+				out.push_back(top);
+				for (const auto neighbor : g.intermediateOutEdges[top])
+				{
+					if (visited.count(neighbor) == 1) continue;
+					if (neighbor == bubbleEnd) continue;
+					stack.push_back(neighbor);
+				}
+			}
+		});
+		timer.lap("fc_bubbles_parallel", "fc_bubbles_merge");
+		size_t bubbles = 0;
+		for (size_t i = 0; i < nodes; i++)
+		{
+			const auto& out = visits[i];
+			if (out.empty()) continue;
+			bubbles++;
+			const size_t startNode = g.intermediateBigraphNodeIDs[g.bigraphIntermediateList[i].back()];
+			ufMerge(g.chainNumber, rank, startNode, g.intermediateBigraphNodeIDs[out[0]]);
+			for (size_t j = 1; j < out.size(); j++) ufMerge(g.chainNumber, rank, startNode, g.intermediateBigraphNodeIDs[out[j]]);
+		}
+		std::vector<std::vector<size_t>>().swap(visits);
+		timer.lap("fc_bubbles_merge", "fc_tip_merges");
+		for (auto& pair : tipChainers)
+		{
+			size_t uniqueNeighbor = std::numeric_limits<size_t>::max();
+			for (auto n : pair.second)
+			{
+				if (uniqueNeighbor == std::numeric_limits<size_t>::max()) uniqueNeighbor = n;
+				if (uniqueNeighbor != n)
+				{
+					uniqueNeighbor = std::numeric_limits<size_t>::max()-1;
+					break;
+				}
+			}
+			assert(uniqueNeighbor != std::numeric_limits<size_t>::max());
+			if (uniqueNeighbor == std::numeric_limits<size_t>::max()-1) continue;
+			ufMerge(g.chainNumber, rank, pair.first, *pair.second.begin());
+		}
+		for (size_t i = 0; i < g.chainNumber.size(); i++) ufFind(g.chainNumber, i);
+		timer.lap("fc_tip_merges", "fc_approx_pos");
+		const size_t count = g.BigraphNodeCount();
+		g.chainApproxPos.resize(count, std::numeric_limits<size_t>::max());
+		// nodes grouped by chain (counting sort, stable: increasing index inside a chain); chain ids are roots < count
+		std::vector<size_t> chainBegin(count + 1, 0), members(count);
+		for (size_t i = 0; i < count; i++) chainBegin[g.chainNumber[i] + 1]++;
+		for (size_t c = 0; c < count; c++) chainBegin[c + 1] += chainBegin[c];
+		{
+			std::vector<size_t> fill(chainBegin.begin(), chainBegin.end() - 1);
+			for (size_t i = 0; i < count; i++) members[fill[g.chainNumber[i]]++] = i;
+		}
+		parallelRange(count, 4096, [&](size_t chain)
+		{
+			for (size_t k = chainBegin[chain]; k < chainBegin[chain + 1]; k++)
+			{
+				const size_t i = members[k];
+				if (g.chainApproxPos[i] == std::numeric_limits<size_t>::max()) g.fixChainApproxPos(i);
+			}
+		});
+		timer.lap("fc_approx_pos");
+		std::fprintf(stderr, "GBUILDCHAINS bubbles=%zu tip_chainers=%zu threads=%zu\n", bubbles, tipChainers.size(), threads());
+	}
+
+	// G8 (profile full339-t20-g8h: fin_asserts_post 2.1 s on one thread). The read-only consistency checks at the end of
+	// AlignmentGraph::Finalize, the same assert() expressions as upstream, spread over threads (dynamic blocks). The
+	// state is final and not modified; only which failing assert fires first may differ. Used in GA_GRAPHBUILD_MODE=cpu.
+	template <typename F>
+	static void parallelRange(size_t count, size_t block, F function)
+	{
+		std::atomic<size_t> next { 0 };
+		std::vector<std::thread> pool;
+		const size_t threadCount = std::min(threads(), std::max<size_t>(1, (count + block - 1) / block));
+		for (size_t t = 0; t < threadCount; t++)
+		{
+			pool.emplace_back([&]()
+			{
+				for (size_t begin = next.fetch_add(block); begin < count; begin = next.fetch_add(block))
+				{
+					const size_t end = std::min(count, begin + block);
+					for (size_t i = begin; i < end; i++) function(i);
+				}
+			});
+		}
+		for (auto& thread : pool) thread.join();
+	}
+	static void parallelPostAsserts(const AlignmentGraph& g)
+	{
+		assert(g.chainNumber.size() == g.BigraphNodeCount());
+		assert(g.chainApproxPos.size() == g.BigraphNodeCount());
+		assert(g.nodeSequences.size() + g.ambiguousNodeSequences.size() == g.NodeSize());
+		assert(g.firstOfIntermediates.size() == g.NodeSize()+1);
+		assert(g.originalNodeName.size() == g.BigraphNodeCount());
+		assert(g.bigraphIntermediateList.size() == g.BigraphNodeCount());
+		assert(g.originalNodeSize.size() == g.BigraphNodeCount());
+		assert(g.chainNumber.size() == g.BigraphNodeCount());
+		assert(g.chainApproxPos.size() == g.BigraphNodeCount());
+		assert(g.reverse.size() == g.BigraphNodeCount());
+		assert(g.componentNumber.size() == g.lastDinodeLength.size());
+		assert(g.componentNumber.size() == g.firstDinodeOffset.size());
+		assert(g.componentNumber.size() == g.intermediateBigraphNodeIDs.size());
+		assert(g.componentNumber.size() == g.intermediateDinodesStart.size());
+		assert(g.componentNumber.size() == g.intermediateInEdges.size());
+		assert(g.componentNumber.size() == g.intermediateOutEdges.size());
+		parallelRange(g.BigraphNodeCount(), 1 << 14, [&](size_t i)
+		{
+			size_t intermediateLenSum = 0;
+			for (auto interNode : g.bigraphIntermediateList[i])
+			{
+				assert(g.intermediateBigraphNodeIDs[interNode] == i);
+				intermediateLenSum += g.intermediateNodeLength(interNode);
+			}
+			for (size_t j = 1; j < g.bigraphIntermediateList[i].size(); j++)
+			{
+				assert(g.firstDinodeOffset[g.bigraphIntermediateList[i][j]] > g.firstDinodeOffset[g.bigraphIntermediateList[i][j-1]]);
+			}
+			assert(intermediateLenSum == g.BigraphNodeSize(i));
+			(void)intermediateLenSum;
+		});
+		parallelRange(g.intermediateBigraphNodeIDs.size(), 1 << 14, [&](size_t i)
+		{
+			assert(i == 0 || g.intermediateDinodesStart[i] > g.intermediateDinodesStart[i-1]);
+			size_t bigraphNodeId = g.intermediateBigraphNodeIDs[i];
+			assert(std::find(g.bigraphIntermediateList[bigraphNodeId].begin(), g.bigraphIntermediateList[bigraphNodeId].end(), i) != g.bigraphIntermediateList[bigraphNodeId].end());
+			for (auto neighborDinode : g.intermediateOutEdges[i])
+			{
+				size_t neighbor = g.digraphToIntermediate(neighborDinode);
+				assert(g.componentNumber[neighbor] >= g.componentNumber[i]);
+				size_t last = g.intermediateLastDinode(i);
+				assert(std::find(g.intermediateInEdges[neighbor].begin(), g.intermediateInEdges[neighbor].end(), last) != g.intermediateInEdges[neighbor].end());
+				(void)neighbor; (void)last;
+			}
+			for (auto neighborDinode : g.intermediateInEdges[i])
+			{
+				size_t neighbor = g.digraphToIntermediate(neighborDinode);
+				assert(g.componentNumber[neighbor] <= g.componentNumber[i]);
+				size_t first = g.intermediateDinodesStart[i];
+				assert(std::find(g.intermediateOutEdges[neighbor].begin(), g.intermediateOutEdges[neighbor].end(), first) != g.intermediateOutEdges[neighbor].end());
+				(void)neighbor; (void)first;
+			}
+			assert(g.lastDinodeLength[i] == g.NodeLength(g.intermediateLastDinode(i)));
+			(void)bigraphNodeId;
+		});
+		parallelRange(g.NodeSize(), 1 << 16, [&](size_t i)
+		{
+			for (auto neighbor : g.OutNeighbors(i))
+			{
+				assert(neighbor < g.NodeSize());
+				auto other = g.InNeighbors(neighbor);
+				assert(std::find(other.begin(), other.end(), i) != other.end());
+				(void)other;
+			}
+			for (auto neighbor : g.InNeighbors(i))
+			{
+				assert(neighbor < g.NodeSize());
+				auto other = g.OutNeighbors(neighbor);
+				assert(std::find(other.begin(), other.end(), i) != other.end());
+				(void)other;
+			}
+		});
+	}
 	static void verifyFinal(const AlignmentGraph& result)
 	{
 		auto& ref = reference();
 		if (!ref) return;
 		GA_RANGE("gb_verify_upstream_finalize");
+		forceUpstream() = true;
 		ref->Finalize(64);
+		forceUpstream() = false;
 		compare("finalize", result, *ref);
 		ref.reset();
 	}

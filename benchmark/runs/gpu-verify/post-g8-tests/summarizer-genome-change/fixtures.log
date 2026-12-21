@@ -1,0 +1,45 @@
+OK   fx-main/M1/full-339-all-t20-r01                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r02                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r03                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r04                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r05                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r06                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r07                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r08                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r09                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r10                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r11                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r12                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r13                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r15                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r16                         expected=accepted                   got=accepted
+OK   fx-main/M1/full-339-all-t20-r17                         expected=accepted                   got=accepted
+OK   fx-main/M2/full-339-all-t20-r01                         expected=accepted                   got=accepted
+OK   fx-main/M5/full-339-all-t20-r17                         expected=binary_mismatch            got=binary_mismatch
+OK   fx-main/M6/full-339-all-t20-r16                         expected=mode_mismatch              got=mode_mismatch
+OK   fx-main/M7/full-339-all-t20-r01                         expected=accepted                   got=accepted
+OK   fx-main/M7/full-339-all-t20-r02                         expected=gaf_differs_archive        got=gaf_differs_archive;gaf_differs_m1
+OK   fx-main/M7/full-339-all-t20-r03                         expected=gaf_compare_error          got=gaf_compare_error
+OK   fx-main/M7/full-339-all-t20-r04                         expected=gaf_compare_error          got=gaf_compare_error
+OK   fx-main/M7/full-339-all-t20-r05                         expected=missing_metrics            got=missing_metrics
+OK   fx-main/M7/full-339-all-t20-r06                         expected=pcie_degraded              got=pcie_degraded
+OK   fx-main/M7/full-339-all-t20-r07                         expected=gpu_degraded_or_fallback   got=gpu_degraded_or_fallback
+OK   fx-main/M7/full-339-all-t20-r08                         expected=gpu_leak                   got=gpu_leak
+OK   fx-main/M7/full-339-all-t20-r09                         expected=missing_gpu_stats          got=missing_gpu_stats
+OK   fx-main/M7/full-339-all-t20-r10                         expected=missing_phase              got=missing_phase
+OK   fx-main/M7/full-339-all-t20-r11                         expected=gpu_capacity_retry         got=gpu_capacity_retry
+OK   fx-main/M7/full-339-all-t20-r12                         expected=accepted                   got=accepted
+OK   fx-main/M7/full-339-all-t20-r13                         expected=input_mismatch             got=input_mismatch
+OK   fx-main/M7/full-339-all-t20-r14                         expected=gaf_m1_missing             got=gaf_m1_missing
+OK   fx-main/M7/full-339-all-t20-r15                         expected=run_gpu_not_accepted       got=run_gpu_not_accepted
+OK   fx-main/M7/full-339-all-t20-r18.pcie-degraded           expected=pcie_degraded_renamed      got=pcie_degraded_renamed
+OK   fx-main/M7n/full-339-all-t20-r01                        expected=accepted                   got=accepted
+OK   fx-main-rerun/M7/full-339-all-t20-r01                   expected=duplicate_run              got=duplicate_run
+OK   fx-scaling/M7/full-339-all-t20-r01                      expected=accepted                   got=accepted
+OK   fx-verifyon/M7/full-339-all-t20-r01                     expected=verify_on                  got=verify_on
+OK   M7 median group fx-main n=2 expected 2 (main family: r01 + planned multi-batch r12)
+OK   M7 median group fx-scaling n=1 expected 1 (scaling family kept apart)
+OK   M2 bucket classes cpu=20 partial_gpu=0 (expected 20 / 0)
+OK   planned multi-batch bucket labelled: multibatch=1 partial=1
+OK   scaling series GAF vs M1: not applicable
+PASSED: 0 failure(s)

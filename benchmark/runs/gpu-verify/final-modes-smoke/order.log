@@ -1,0 +1,10 @@
+=== rep 1 order: M4 M7 M2 M6 M7n M1 M5 M3 23:19:45
+M4 r1 rc=0 seconds=12 23:19:57
+M7 r1 rc=0 seconds=7 23:20:04
+M2 r1 rc=0 seconds=9 23:20:13
+M6 r1 rc=0 seconds=9 23:20:22
+M7n r1 rc=0 seconds=7 23:20:29
+M1 r1 rc=0 seconds=13 23:20:42
+M5 r1 rc=0 seconds=11 23:20:53
+M3 r1 rc=0 seconds=11 23:21:04
+=== done 23:21:04

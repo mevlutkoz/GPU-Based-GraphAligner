@@ -1,0 +1,6 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-384-all-t20-r01
+Finished chr22-384-all-t20-r01: 8.2 s, 1.71 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 3.6, 'size_ms': 21.8, 'fill_ms': 7.9, 'total_ms': 34.5}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 56.3, 'generate_ms': 406.6, 'total_ms': 462.8}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=839 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=2288.4 idxb_full_sum=20 idxb_group_ms_sum=3328.9

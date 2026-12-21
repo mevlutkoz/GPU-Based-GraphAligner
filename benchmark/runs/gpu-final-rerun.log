@@ -1,0 +1,21 @@
+pcie_check 20:31:02 h2d_best_gbps=23.43
+M4 r3 rc=1 20:34:58
+pcie_check 20:34:58 h2d_best_gbps=24.39
+M5 r3 rc=1 20:37:49
+=== rep 1 order: M7n M7 20:37:49
+pcie_check 20:37:50 h2d_best_gbps=24.01
+M7n r1 rc=0 seconds=282 20:42:32
+pcie_check 20:42:32 h2d_best_gbps=24.38
+M7 r1 rc=0 seconds=289 20:47:21
+=== rep 2 order: M7n M7 20:47:21
+pcie_check 20:47:22 h2d_best_gbps=24.18
+M7n r2 rc=0 seconds=283 20:52:05
+pcie_check 20:52:05 h2d_best_gbps=24.40
+M7 r2 rc=0 seconds=288 20:56:53
+=== rep 3 order: M7n M7 20:56:53
+pcie_check 20:56:53 h2d_best_gbps=24.41
+M7n r3 rc=0 seconds=281 21:01:34
+pcie_check 21:01:35 h2d_best_gbps=24.40
+M7 r3 rc=0 seconds=289 21:06:24
+=== done 21:06:24
+EXIT 0

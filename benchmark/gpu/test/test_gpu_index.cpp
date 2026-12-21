@@ -10,6 +10,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <atomic>
 #include <map>
 #include <random>
 #include <sstream>
@@ -19,7 +20,12 @@
 
 typedef boomphf::mphf<uint64_t, boomphf::SingleHashFunctor<uint64_t>> Locator;
 
-static int failures = 0;
+static std::atomic<int> failures{0}; // incremented by the concurrent stress threads too
+
+// Expected path of a case (G8 post-review): the test checks the path it asked for, not the path that came back.
+// -1 = not checked. maxBatches -1 = no upper bound.
+struct Expect { int full; long minBatches; long maxBatches; int retries; };
+static const Expect kFull{1, 1, 1, 0}, kGroup{0, 1, 1, 0}, kMultiBatch{0, 2, -1, 0}, kEmpty{0, 0, 0, 0};
 #define EXPECT(cond, ...) do { if (!(cond)) { std::printf("  FAIL: " __VA_ARGS__); std::printf("\n"); failures++; return false; } } while (0)
 
 struct Packed
@@ -78,9 +84,11 @@ static std::string save(const Locator& locator)
 }
 
 static bool runCase(const char* name, const std::vector<uint32_t>& keys, const std::vector<uint64_t>& values, unsigned keyWidth, unsigned posWidth,
-	const char* pipeline, const char* maxRecords)
+	const char* pipeline, const char* maxRecords, const Expect& expect)
 {
 	const size_t n = keys.size();
+	// Test of the test: TEST_FORCE_PIPELINE=group sends every case down the grouping path; the [full] expectations must fail.
+	if (const char* force = std::getenv("TEST_FORCE_PIPELINE")) pipeline = force;
 	if (pipeline) setenv("GA_GPU_PIPELINE", pipeline, 1); else unsetenv("GA_GPU_PIPELINE");
 	if (maxRecords) setenv("GA_GPU_MAX_RECORDS", maxRecords, 1); else unsetenv("GA_GPU_MAX_RECORDS");
 	Packed keyPacked, posPacked, positions;
@@ -113,6 +121,10 @@ static bool runCase(const char* name, const std::vector<uint32_t>& keys, const s
 		(unsigned long long)stats.bucketCacheHits, (unsigned long long)stats.bucketCacheMisses);
 	EXPECT(!result.fallback, "unexpected fallback (%s)", result.fallbackReason ? result.fallbackReason : "?");
 	EXPECT(result.unique == u, "unique %zu != %zu", result.unique, u);
+	EXPECT(expect.full < 0 || int(result.full) == expect.full, "path full=%d, expected %d", int(result.full), expect.full);
+	EXPECT(expect.minBatches < 0 || long(stats.batches) >= expect.minBatches, "batches %zu < expected %ld", stats.batches, expect.minBatches);
+	EXPECT(expect.maxBatches < 0 || long(stats.batches) <= expect.maxBatches, "batches %zu > expected %ld", stats.batches, expect.maxBatches);
+	EXPECT(expect.retries < 0 || stats.retries == expect.retries, "retries %d, expected %d", stats.retries, expect.retries);
 	if (result.full)
 	{
 		const std::string expected = save(reference);
@@ -199,8 +211,8 @@ int main(int argc, char** argv)
 	{
 		make(spec.n, std::min(spec.distinct, spec.n), spec.kw, spec.pw, keys, values, spec.skewed);
 		std::string base(spec.name);
-		runCase((base + " [full]").c_str(), keys, values, spec.kw, spec.pw, nullptr, nullptr);
-		runCase((base + " [group]").c_str(), keys, values, spec.kw, spec.pw, "group", nullptr);
+		runCase((base + " [full]").c_str(), keys, values, spec.kw, spec.pw, nullptr, nullptr, kFull);
+		runCase((base + " [group]").c_str(), keys, values, spec.kw, spec.pw, "group", nullptr, kGroup);
 		if (spec.n >= 1000)
 		{
 			// A key group cannot be split across batches: capacity must be at least the largest 16-bit key bin.
@@ -209,15 +221,30 @@ int main(int argc, char** argv)
 			size_t largest = 0;
 			for (auto& bin : bins) largest = std::max(largest, bin.second);
 			const size_t capacity = std::max(spec.n / 7 + 1, largest);
-			if (capacity < spec.n) runCase((base + " [multi-batch]").c_str(), keys, values, spec.kw, spec.pw, nullptr, std::to_string(capacity).c_str());
+			if (capacity < spec.n) runCase((base + " [multi-batch]").c_str(), keys, values, spec.kw, spec.pw, nullptr, std::to_string(capacity).c_str(), kMultiBatch);
 		}
 	}
 	// ---------------------------------------------------------------- G8 boundary, fallback, lifetime and concurrency
+	// Sizes around powers of two: the start-position width log2(n)+1 changes at n = 2^k (G8 post-review).
+	for (size_t n : {size_t(3), size_t(4), size_t(5), size_t(7), size_t(8), size_t(9), size_t(1023), size_t(1024), size_t(1025),
+		size_t(65535), size_t(65536), size_t(65537)})
+	{
+		make(n, std::max<size_t>(1, n / 3), 30, 33, keys, values, false);
+		runCase(("pow2 boundary n=" + std::to_string(n) + " [full]").c_str(), keys, values, 30, 33, nullptr, nullptr, kFull);
+		runCase(("pow2 boundary n=" + std::to_string(n) + " [group]").c_str(), keys, values, 30, 33, "group", nullptr, kGroup);
+	}
+	{
+		// Identical positions under different and equal keys: the stable order of equal keys must still be kept.
+		make(10000, 700, 30, 33, keys, values, true);
+		for (auto& v : values) v = 12345;
+		runCase("identical positions [full]", keys, values, 30, 33, nullptr, nullptr, kFull);
+		runCase("identical positions [group]", keys, values, 30, 33, "group", nullptr, kGroup);
+	}
 	{
 		// Empty bucket: nothing to do, no fallback, no device work.
 		std::vector<uint32_t> none;
 		std::vector<uint64_t> noValues;
-		runCase("empty bucket (n = 0)", none, noValues, 30, 33, nullptr, nullptr);
+		runCase("empty bucket (n = 0)", none, noValues, 30, 33, nullptr, nullptr, kEmpty);
 	}
 	{
 		// Unsupported shapes must come back as a fallback, never abort.
@@ -260,7 +287,7 @@ int main(int argc, char** argv)
 		// Two failures: keysA fails, the cache flush + retry fails too -> single batch impossible -> batches of n/2.
 		setenv("GA_GPUIDX_FAULT_OOM", "0:2", 1);
 		GpuIndex::init();
-		runCase("OOM on single batch: multi-batch", keys, values, 30, 33, nullptr, nullptr);
+		runCase("OOM on single batch: multi-batch", keys, values, 30, 33, nullptr, nullptr, Expect{0, 2, -1, 1});
 		GpuIndex::finish();
 		// Every allocation fails: CPU fallback.
 		setenv("GA_GPUIDX_FAULT_OOM", "0:100000", 1);
@@ -282,7 +309,7 @@ int main(int argc, char** argv)
 		// The MPHF arrays fail (after the 8 single-batch blocks): GPU grouping + CPU tail, a correct non-fallback result.
 		setenv("GA_GPUIDX_FAULT_OOM", "8:2", 1);
 		GpuIndex::init();
-		runCase("OOM on MPHF arrays: group only", keys, values, 30, 33, nullptr, nullptr);
+		runCase("OOM on MPHF arrays: group only", keys, values, 30, 33, nullptr, nullptr, kGroup);
 		unsetenv("GA_GPUIDX_FAULT_OOM");
 		GpuIndex::finish();
 		GpuIndex::init();
@@ -294,7 +321,7 @@ int main(int argc, char** argv)
 		if (live != 0) failures++;
 		GpuIndex::init();
 		make(200000, 30000, 30, 33, keys, values, true);
-		runCase("second init: skewed [full]", keys, values, 30, 33, nullptr, nullptr);
+		runCase("second init: skewed [full]", keys, values, 30, 33, nullptr, nullptr, kFull);
 		const size_t live2 = GpuIndex::finish();
 		std::printf("%-34s live_after_finish=%zu %s\n", "finish() after second init", live2, live2 == 0 ? "OK" : "FAIL");
 		if (live2 != 0) failures++;
@@ -320,16 +347,16 @@ int main(int argc, char** argv)
 				for (size_t r = 0; r < perThread; r++)
 				{
 					const size_t i = t * perThread + r;
-					runCase(("concurrent t" + std::to_string(t) + " b" + std::to_string(r)).c_str(), threadKeys[i], threadValues[i], 30, 33, nullptr, nullptr);
+					runCase(("concurrent t" + std::to_string(t) + " b" + std::to_string(r)).c_str(), threadKeys[i], threadValues[i], 30, 33, nullptr, nullptr, kFull);
 				}
 			});
 		}
 		for (auto& thread : pool) thread.join();
 		const size_t live = GpuIndex::finish();
 		std::printf("%-34s threads=%zu buckets=%zu new_failures=%d live_after_finish=%zu %s\n", "concurrent stress", threads, threads * perThread,
-			failures - before, live, (failures == before && live == 0) ? "OK" : "FAIL");
+			failures.load() - before, live, (failures.load() == before && live == 0) ? "OK" : "FAIL");
 		if (live != 0) failures++;
 	}
-	std::printf("%s: %d failure(s)\n", failures ? "FAILED" : "PASSED", failures);
-	return failures ? 1 : 0;
+	std::printf("%s: %d failure(s)\n", failures.load() ? "FAILED" : "PASSED", failures.load());
+	return failures.load() ? 1 : 0;
 }

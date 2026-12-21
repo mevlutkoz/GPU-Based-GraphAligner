@@ -242,11 +242,12 @@ namespace
 
 	// ---------------------------------------------------------------- placement (MinimizerSeeder.cpp 444-474)
 
-	// G8 (A4): bijection check on every run. countByMinimal is zeroed and every run-length count is >= 1, so a slot that is
-	// already non-zero means two keys got the same minimal index. Invalid indices are reported and never written; the host
-	// checks the error word before any later kernel uses minimal[] (placement), and aborts if it is set.
+	// G8 (A4, g8i): bijection check on every run. Invalid indices are reported and never written; the host checks the error
+	// word before any later kernel uses minimal[] (placement), and aborts if it is set. Every run-length count is >= 1 (bit
+	// 16 otherwise) and the counts sum to n, so a duplicate minimal index leaves at least one slot of countByMinimal zero and
+	// the host's sum over countByMinimal comes out below n ("total != n"); plain stores replace the g8a-g8h CAS check.
 	// Error bits: 1 rank >= unique, 2 final-hash rank >= unique, 4 minimal index out of range (also: key never settled),
-	// 8 duplicate minimal index, 16 zero run-length count.
+	// 16 zero run-length count. (Bit 8, duplicate index by CAS, is no longer set.)
 	__global__ void scatterCountsKernel(size_t unique, const uint32_t* minimal, const uint32_t* counts, const uint32_t* keys,
 		uint32_t* countByMinimal, uint32_t* kmerByMinimal, unsigned int* error)
 	{
@@ -256,7 +257,10 @@ namespace
 			if (m >= unique) { atomicOr(error, 4u); continue; }
 			const uint32_t count = counts[j];
 			if (count == 0) { atomicOr(error, 16u); continue; }
-			if (atomicCAS(&countByMinimal[m], 0u, count) != 0u) { atomicOr(error, 8u); continue; }
+			// G8 profile (runs/gpu-profile/full339-t20-g8h): an atomicCAS duplicate check here cost 217 -> 354 ms over 20 buckets.
+			// Plain stores suffice: every count is >= 1 (checked above), so two ranks mapping to the same m lose a count and
+			// the host check total == n fails (the review mutant corrupt_dup + no CAS was caught exactly this way).
+			countByMinimal[m] = count;
 			kmerByMinimal[m] = keys[j];
 		}
 	}
@@ -555,10 +559,11 @@ namespace
 	} pinnedPool;
 	std::atomic<uint64_t> fallbackCount { 0 }, retryCount { 0 }, registerFailures { 0 };
 
-	// G8 (C): single-batch upload. GA_GPUIDX_UPLOAD=overlap (default): the packed key / position words go straight into the
+	// G8 (C): single-batch upload. GA_GPUIDX_UPLOAD=overlap: the packed key / position words go straight into the
 	// not yet used sort buffers keysB / valuesB on a non-blocking copy stream, piece by piece, and the unpack of piece i
 	// (legacy stream, waits on the piece's event) overlaps the copy of piece i + 1; no host synchronisation per piece.
-	// sync: the G7 path (staging buffers, copy, unpack and cudaDeviceSynchronize per piece).
+	// sync (default): the G7 path (staging buffers, copy, unpack and cudaDeviceSynchronize per piece). Full graph t20,
+	// 3 interleaved repetitions (runs/gpu-assess-g8g): overlap made the copies slower (event H2D 807-853 -> 960-977 ms), no gain.
 	struct UploadPipeline
 	{
 		cudaStream_t stream = nullptr;
@@ -582,7 +587,7 @@ namespace
 			stream = nullptr;
 		}
 	} uploadPipeline;
-	bool overlapUpload = true;
+	bool overlapUpload = false; // G8 assess (runs/gpu-assess-g8g): overlap gave no gain, sync stays the default
 
 	size_t upload(const uint64_t* hostWords, unsigned width, size_t first, size_t count, uint64_t* deviceWords)
 	{
@@ -838,11 +843,11 @@ namespace GpuIndex
 				std::abort();
 			}
 			if (const char* cache = std::getenv("GA_GPUIDX_CACHE")) deviceCache.enabled = std::strcmp(cache, "0") != 0;
-			overlapUpload = true;
+			overlapUpload = false;
 			if (const char* upload = std::getenv("GA_GPUIDX_UPLOAD"))
 			{
-				if (std::strcmp(upload, "sync") == 0) overlapUpload = false;
-				else if (std::strcmp(upload, "overlap") != 0) { std::fprintf(stderr, "GA_GPUIDX_UPLOAD must be overlap or sync\n"); std::abort(); }
+				if (std::strcmp(upload, "overlap") == 0) overlapUpload = true;
+				else if (std::strcmp(upload, "sync") != 0) { std::fprintf(stderr, "GA_GPUIDX_UPLOAD must be overlap or sync\n"); std::abort(); }
 			}
 			deviceCache.reset();
 			deviceCache.faultSkip = deviceCache.faultCount = 0;
@@ -1307,7 +1312,7 @@ namespace GpuIndex
 		CK(cudaMemcpy(&error, errorFlag, sizeof(unsigned int), cudaMemcpyDeviceToHost));
 		if (error != 0 || checkTotal != n)
 		{
-			std::fprintf(stderr, "GPUIDX mphf/placement check failed: error=%u total=%u n=%zu (1 rank, 2 final rank, 4 index range, 8 duplicate, 16 zero count)\n", error, checkTotal, n);
+			std::fprintf(stderr, "GPUIDX mphf/placement check failed: error=%u total=%u n=%zu (1 rank, 2 final rank, 4 index range, 16 zero count; a duplicate rank shows as total != n)\n", error, checkTotal, n);
 			std::abort();
 		}
 		// startByMinimal occupies keys.Current() [0, unique]; segment ids need n entries: put them in keys.Alternate()

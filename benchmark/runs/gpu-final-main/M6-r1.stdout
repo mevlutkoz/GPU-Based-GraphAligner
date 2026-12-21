@@ -1,0 +1,21 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-384-all-t20-r01
+Finished chr22-384-all-t20-r01: 7.6 s, 1.71 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 2.9, 'size_ms': 21.8, 'fill_ms': 7.5, 'total_ms': 33.2}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 50.1, 'generate_ms': 373.2, 'total_ms': 423.3}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=830 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=2056.0 idxb_full_sum=20 idxb_group_ms_sum=3027.1
+Starting chr22-1536-all-t20-r01
+Finished chr22-1536-all-t20-r01: 23.8 s, 1.82 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 3.7, 'size_ms': 21.7, 'fill_ms': 7.4, 'total_ms': 33.7}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 50.4, 'generate_ms': 376.2, 'total_ms': 426.6}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=818 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=1966.1 idxb_full_sum=20 idxb_group_ms_sum=2949.2
+Starting full-339-p-physical-t08-r01
+Finished full-339-p-physical-t08-r01: 72.5 s, 26.58 GiB
+  graphbuild: verify_ok=0 {'threads': 8, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 57.9, 'size_ms': 528.4, 'fill_ms': 201.3, 'total_ms': 802.3}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 8, 'records': 2195162877, 'stream_ms': 1166.2, 'generate_ms': 3283.8, 'total_ms': 4450.1}
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=11172 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=15873.4 idxb_full_sum=8 idxb_group_ms_sum=24743.2
+Starting full-339-all-t20-r01
+Finished full-339-all-t20-r01: 62.8 s, 24.77 GiB
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 52.6, 'size_ms': 527.6, 'fill_ms': 194.6, 'total_ms': 789.4}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 1006.3, 'generate_ms': 3197.9, 'total_ms': 4204.2}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=5779 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=36625.3 idxb_full_sum=20 idxb_group_ms_sum=55486.8

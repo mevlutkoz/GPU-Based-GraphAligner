@@ -1,0 +1,4 @@
+pcie_check 20:31:02 h2d_best_gbps=23.43
+M4 r3 rc=1 20:34:58
+pcie_check 20:34:58 h2d_best_gbps=24.39
+M5 r3 rc=1 20:37:49

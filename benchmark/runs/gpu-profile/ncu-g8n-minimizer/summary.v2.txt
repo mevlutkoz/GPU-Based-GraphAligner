@@ -1,0 +1,16 @@
+duration column unit: ms (converted to ms)
+id | kernel | dur_ms | mem% | dram% | sm% | occ% | theo% | regs | thr/warp | l2hit% | bankconf
+0 | packRunsKernel | 2.7 | 86.3 | 86.3 | 67.0 | 62.0 | 66.7 | 54.0 | 32.0 | 34.1 | 0.0
+1 | void bitmapEmitKernel<15> | 10.9 | 46.1 | 20.5 | 70.8 | 74.5 | 100.0 | 26.0 | 11.2 | 84.3 | 317060.0
+2 | packRunsKernel | 3.6 | 63.2 | 63.2 | 73.9 | 62.9 | 66.7 | 54.0 | 22.0 | 32.0 | 0.0
+3 | packRunsKernel | 2.7 | 86.1 | 86.1 | 67.0 | 61.9 | 66.7 | 54.0 | 32.0 | 34.2 | 0.0
+4 | void bitmapEmitKernel<15> | 10.9 | 46.1 | 20.5 | 70.8 | 74.5 | 100.0 | 26.0 | 11.2 | 84.3 | 317680.0
+5 | packRunsKernel | 3.6 | 62.5 | 62.5 | 73.9 | 62.9 | 66.7 | 54.0 | 22.0 | 32.2 | 0.0
+6 | packRunsKernel | 2.7 | 85.9 | 85.9 | 67.0 | 61.9 | 66.7 | 54.0 | 32.0 | 34.3 | 0.0
+7 | void bitmapEmitKernel<15> | 11.0 | 45.3 | 20.4 | 69.5 | 74.6 | 100.0 | 26.0 | 11.2 | 84.3 | 318246.0
+8 | packRunsKernel | 3.6 | 63.2 | 63.2 | 73.9 | 62.9 | 66.7 | 54.0 | 22.0 | 31.9 | 0.0
+
+per kernel (duration-weighted means over valid launches; n/a = no valid value)
+kernel | launches | invalid | total_ms | mem% | dram% | sm% | occ% | theo% | regs | thr/warp | l2hit% | bankconf
+void bitmapEmitKernel<15> | 3 | 0 | 32.80 | 45.9 | 20.4 | 70.3 | 74.5 | 100.0 | 26.0 | 11.2 | 84.3 | 317662.5
+packRunsKernel | 6 | 0 | 18.95 | 72.9 | 72.9 | 70.9 | 62.5 | 66.7 | 54.0 | 26.3 | 33.0 | 0.0

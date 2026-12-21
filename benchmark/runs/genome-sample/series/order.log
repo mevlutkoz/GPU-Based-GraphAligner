@@ -1,0 +1,20 @@
+=== binaries runs/gpu-build-g8n/GraphAligner.gpu runs/gpu-build-g8n-native/GraphAligner.gpu output runs/genome-sample/series matrix gpu/matrices/final_genome.json 2026-12-21T20:13:21+03:00
+=== rep 1 order: M2 M7 M1 20:13:21
+pcie_check 20:13:22 h2d_best_gbps=23.13
+M2 r1 rc=0 seconds=311 20:18:33
+pcie_check 20:18:33 h2d_best_gbps=24.24
+M7 r1 rc=0 seconds=244 20:22:37
+pcie_check 20:22:38 h2d_best_gbps=24.19
+M1 r1 rc=0 seconds=553 20:31:51
+=== rep 2 order: M2 M7 M1 20:31:51
+pcie_check 20:31:51 h2d_best_gbps=24.06
+M2 r2 rc=0 seconds=327 20:37:18
+pcie_check 20:37:19 h2d_best_gbps=24.12
+M7 r2 rc=0 seconds=244 20:41:23
+pcie_check 20:41:23 h2d_best_gbps=24.07
+M1 r2 rc=0 seconds=545 20:50:28
+=== rep 3 order: M2 M7 M1 20:50:28
+pcie_check 20:50:29 h2d_best_gbps=24.13
+M2 r3 rc=0 seconds=315 20:55:44
+pcie_check 20:55:46 h2d_best_gbps=1.64
+PCIe degraded, stopping

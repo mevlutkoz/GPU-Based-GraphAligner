@@ -1,0 +1,67 @@
+--- "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/runs/gpu-build-g8l/source/GaMinimizer.h"	2026-12-19 15:34:29.730317067 +0300
++++ /tmp/claude-1000/s/885607583208/scratchpad/review-g8hl/root/benchmark/gpu/src/GaMinimizer.h	2026-12-19 16:09:21.917393779 +0300
+@@ -221,6 +221,17 @@
+ 			zeroResize(stream.slotRank, words64 + 1, threads);
+ 			zeroResize(stream.slotDinode, stream.slots, threads);
+ 			zeroResize(stream.slotMinOffset, stream.slots, threads);
++			// REVIEW MUTANT (g8hl-review): skip_<array> = uninitialised resize without memset; poke_<array> = one word in the middle set to all ones.
++			if (const char* mut = std::getenv("REVIEW_MUT_ZERO"))
++			{
++				auto skip = [](auto& v) { const size_t n = v.size(); v.clear(); v.shrink_to_fit(); v.resize(n); };
++				auto poke = [](auto& v) { if (!v.empty()) std::memset(&v[v.size() / 2], 0xFF, sizeof(v[0])); };
++				const std::string m(mut);
++				if (m == "skip_seq") skip(stream.seq); else if (m == "skip_invalid") skip(stream.invalid); else if (m == "skip_slotStart") skip(stream.slotStart);
++				else if (m == "poke_seq") poke(stream.seq); else if (m == "poke_invalid") poke(stream.invalid); else if (m == "poke_slotStart") poke(stream.slotStart);
++				else { std::fprintf(stderr, "bad REVIEW_MUT_ZERO\n"); std::abort(); }
++				std::fprintf(stderr, "REVIEW_MUT_ZERO=%s applied\n", mut);
++			}
+ 		}
+ 		else
+ 		{
+--- "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/runs/gpu-build-g8l/source/GaGraphBuild.h"	2026-12-19 15:34:29.730317067 +0300
++++ /tmp/claude-1000/s/885607583208/scratchpad/review-g8hl/root/benchmark/gpu/src/GaGraphBuild.h	2026-12-19 16:09:21.925394150 +0300
+@@ -566,6 +566,11 @@
+ 	}
+ 	static void parallelPostAsserts(const AlignmentGraph& g)
+ 	{
++		// REVIEW MUTANT (g8hl-review)
++		const char* mutText = std::getenv("REVIEW_MUT_ASSERT");
++		const int mutAssert = mutText == nullptr ? 0 : std::string(mutText) == "last_inter" ? 1 : std::string(mutText) == "first_bigraph" ? 2 : -1;
++		if (mutAssert != 0) std::fprintf(stderr, "REVIEW_MUT_ASSERT=%s (%d) in parallelPostAsserts\n", mutText, mutAssert);
++		(void)mutAssert;
+ 		assert(g.chainNumber.size() == g.BigraphNodeCount());
+ 		assert(g.chainApproxPos.size() == g.BigraphNodeCount());
+ 		assert(g.nodeSequences.size() + g.ambiguousNodeSequences.size() == g.NodeSize());
+@@ -594,7 +599,7 @@
+ 			{
+ 				assert(g.firstDinodeOffset[g.bigraphIntermediateList[i][j]] > g.firstDinodeOffset[g.bigraphIntermediateList[i][j-1]]);
+ 			}
+-			assert(intermediateLenSum == g.BigraphNodeSize(i));
++			assert(intermediateLenSum + ((mutAssert == 2 && i == 0) ? 1 : 0) == g.BigraphNodeSize(i));
+ 			(void)intermediateLenSum;
+ 		});
+ 		parallelRange(g.intermediateBigraphNodeIDs.size(), 1 << 14, [&](size_t i)
+@@ -618,7 +623,7 @@
+ 				assert(std::find(g.intermediateOutEdges[neighbor].begin(), g.intermediateOutEdges[neighbor].end(), first) != g.intermediateOutEdges[neighbor].end());
+ 				(void)neighbor; (void)first;
+ 			}
+-			assert(g.lastDinodeLength[i] == g.NodeLength(g.intermediateLastDinode(i)));
++			assert(g.lastDinodeLength[i] + ((mutAssert == 1 && i + 1 == g.intermediateBigraphNodeIDs.size()) ? 1 : 0) == g.NodeLength(g.intermediateLastDinode(i)));
+ 			(void)bigraphNodeId;
+ 		});
+ 		parallelRange(g.NodeSize(), 1 << 16, [&](size_t i)
+--- "/home/ubuntu/Masa\303\274st\303\274/moolut/benchmark/runs/gpu-build-g8l/source/GpuIndex.cu"	2026-12-19 15:34:29.730317067 +0300
++++ /tmp/claude-1000/s/885607583208/scratchpad/review-g8hl/root/benchmark/gpu/src/GpuIndex.cu	2026-12-19 16:09:21.925394150 +0300
+@@ -1295,6 +1295,12 @@
+ 		// ------------------------------------------------ startPos, kmerCheck and positions in upstream order
+ 		step = Clock::now();
+ 		CK(cudaMemsetAsync(countByMinimal, 0, (unique + 1) * sizeof(uint32_t), 0));
++		if (std::getenv("REVIEW_MUT_DUP") != nullptr && unique >= 2)
++		{
++			// REVIEW MUTANT (g8hl-review): minimal[unique-1] = minimal[0] -> two ranks share one slot.
++			CK(cudaMemcpy(minimal + (unique - 1), minimal, sizeof(uint32_t), cudaMemcpyDeviceToDevice));
++			std::fprintf(stderr, "REVIEW_MUT_DUP applied unique=%zu n=%zu\n", unique, n);
++		}
+ 		scatterCountsKernel<<<gridFor(unique), kThreads>>>(unique, minimal, countsD, runKeys, countByMinimal, kmerByMinimal, errorFlag);
+ 		CK(cudaGetLastError());
+ 		uint32_t* startByMinimal = keys.Current(); // sorted keys are no longer needed (runKeys hold the distinct keys)

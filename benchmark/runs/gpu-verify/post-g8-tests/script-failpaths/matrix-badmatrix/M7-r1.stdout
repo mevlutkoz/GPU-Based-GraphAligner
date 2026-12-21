@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 365, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 237, in main
+    matrix = json.loads(args.matrix.read_text())
+  File "/home/ubuntu/miniconda3/lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ubuntu/miniconda3/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)

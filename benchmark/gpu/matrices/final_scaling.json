@@ -1,0 +1,5 @@
+{
+  "full-339": {"graph": "full_graph", "reads": "pilot_reads", "repetitions": 3,
+               "configurations": [["p-physical", 4, "0,2,4,6,8,10,12,14"], ["p-and-e-physical", 12, "0,2,4,6,8,10,12,14,16,17,18,19"], ["p-smt", 16, "0-15"]]},
+  "full-1536": {"graph": "full_graph", "reads": "chr22_reads_1536", "repetitions": 3, "configurations": [["all", 20, "0-19"]]}
+}

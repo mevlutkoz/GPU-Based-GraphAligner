@@ -1,0 +1,1 @@
+Superseded (21 Dec 2026): built before a comment-only edit of GaIndexAlt.h (citation of the log2(0) probe). Not used for any check; use runs/gpu-build-g8q.

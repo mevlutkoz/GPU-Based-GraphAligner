@@ -1,0 +1,32 @@
+assert_first_bigraph: allverify run_rc=1 gaf_exact_rc=missing ok_lines=2 fail_lines=0 seconds=4 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ASSERT=first_bigraph (2) in parallelPostAsserts
+    GraphAligner.gpu: src/GaGraphBuild.h:602: GaGraphBuild::parallelPostAsserts(const AlignmentGraph&)::<lambda(size_t)>: Assertion `intermediateLenSum + ((mutAssert == 2 && i == 0) ? 1 : 0) == g.BigraphNodeSize(i)' failed.
+assert_last_inter: allverify run_rc=1 gaf_exact_rc=missing ok_lines=2 fail_lines=0 seconds=3 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ASSERT=last_inter (1) in parallelPostAsserts
+    GraphAligner.gpu: src/GaGraphBuild.h:626: GaGraphBuild::parallelPostAsserts(const AlignmentGraph&)::<lambda(size_t)>: Assertion `g.lastDinodeLength[i] + ((mutAssert == 1 && i + 1 == g.intermediateBigraphNodeIDs.size()) ? 1 : 0) == g.NodeLength(g.intermediateLastDinode(i))' failed.
+control: allverify run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=31 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+dup: allverify run_rc=1 gaf_exact_rc=missing ok_lines=33 fail_lines=0 seconds=8 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_DUP applied unique=779201 n=2678516
+    GPUIDX mphf/placement check failed: error=0 total=2677862 n=2678516 (1 rank, 2 final rank, 4 index range, 16 zero count; a duplicate rank shows as total != n)
+junk_g8l_clean: allverify run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=33 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+junk_skip_invalid: allverify run_rc=1 gaf_exact_rc=missing ok_lines=4 fail_lines=1 seconds=5 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ZERO=skip_invalid applied
+    MINSTREAMCHECK positions=233178118 sequence_mismatch=116588613 mapping_mismatch=0 separator_mismatch=0 check_ms=303.6 result=FAIL
+junk_skip_seq: allverify run_rc=1 gaf_exact_rc=missing ok_lines=4 fail_lines=1 seconds=5 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ZERO=skip_seq applied
+    MINSTREAMCHECK positions=233178118 sequence_mismatch=116583703 mapping_mismatch=0 separator_mismatch=0 check_ms=363.7 result=FAIL
+poke_invalid: allverify run_rc=1 gaf_exact_rc=missing ok_lines=4 fail_lines=1 seconds=4 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ZERO=poke_invalid applied
+    MINSTREAMCHECK positions=233178118 sequence_mismatch=64 mapping_mismatch=0 separator_mismatch=0 check_ms=295.8 result=FAIL
+poke_seq: allverify run_rc=1 gaf_exact_rc=missing ok_lines=4 fail_lines=1 seconds=4 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ZERO=poke_seq applied
+    MINSTREAMCHECK positions=233178118 sequence_mismatch=28 mapping_mismatch=0 separator_mismatch=0 check_ms=296.0 result=FAIL
+poke_slotStart: allverify run_rc=1 gaf_exact_rc=missing ok_lines=4 fail_lines=0 seconds=5 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ZERO=poke_slotStart applied
+    GaMinimizer: slot count mismatch 3741817 != 3741754
+skip_invalid: allverify run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=32 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ZERO=skip_invalid applied
+skip_seq: allverify run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=32 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ZERO=skip_seq applied
+skip_slotStart: allverify run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=32 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+    REVIEW_MUT_ZERO=skip_slotStart applied

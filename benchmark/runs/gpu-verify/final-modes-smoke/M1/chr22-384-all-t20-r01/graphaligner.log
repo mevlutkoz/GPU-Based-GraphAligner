@@ -1,0 +1,38 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from /home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz
+GBUILD gg_load_gfa ms=618.8
+Build alignment graph
+GBUILD gb_breakpoints ms=10.4
+GBUILD gb_add_nodes ms=2310.3
+GBUILD gb_add_edges ms=18.4
+GBUILD fin_asserts_pre ms=3.5
+GBUILD fin_renumber_ambiguous ms=0.3
+GBUILD fin_dinode_mapping ms=0.4
+GBUILD fin_component_order ms=7.7
+GBUILD fin_find_chains ms=114.7
+GBUILD fin_sparsen_components ms=12.5
+GBUILD fin_replace_edges ms=19.0
+GBUILD fin_asserts_post ms=75.0
+GBUILD gb_finalize ms=233.2
+GBUILD gg_build_from_gfa ms=2573.9
+GBUILD gg_get_graph_total ms=3195.3
+Build minimizer seeder from the graph
+GAINDEX mode=original verify=0 buckets=20
+Minimizer seeds, length 15, window size 20, density 10
+Seed cluster size 1
+Extend up to 5 seed clusters
+Alignment bandwidth 10
+Clip alignment ends with identity < 66%
+X-drop DP score cutoff 14705
+Backtrace from 10 highest scoring local maxima per cluster
+write alignments to /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-verify/final-modes-smoke/M1/chr22-384-all-t20-r01/alignment.gaf
+Align
+Alignment finished
+Input reads: 384 (3182374bp)
+Seeds found: 15413041
+Seeds extended: 1920
+Reads with a seed: 384 (3182374bp)
+Reads with an alignment: 384 (3094456bp)
+Alignments: 2902 (4431275bp) (1643 additional alignments discarded)
+End-to-end alignments: 77 (497902bp)

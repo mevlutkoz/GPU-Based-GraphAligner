@@ -1,0 +1,29 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-384-all-t20-r03
+Finished chr22-384-all-t20-r03: 7.9 s, 2.22 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 3741754, 'keys': 173300, 'parallel_ms': 6.0, 'total_ms': 9.2} {'threads': 20, 'counts': 16531904, 'large': 8, 'index': 16515372, 'max_count': 378, 'total_ms': 8.5}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 129226296, 'chunks': 2, 's_lines': 86650, 'l_lines': 127681, 'nodes': 86650, 'edges': 255362, 'inflate_ms': 111.9, 'parse_ms': 58.4, 'queue_wait_ms': 99.5, 'encode_tail_ms': 12.1, 'move_ms': 1.8, 'finish_ms': 24.2, 'total_ms': 196.5}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 2.4, 'size_ms': 18.6, 'fill_ms': 7.3, 'total_ms': 29.3}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 50.7, 'generate_ms': 905.1, 'total_ms': 955.8}
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=10817.8
+Starting chr22-1536-all-t20-r03
+Finished chr22-1536-all-t20-r03: 23.5 s, 2.21 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 3741754, 'keys': 173300, 'parallel_ms': 5.8, 'total_ms': 8.7} {'threads': 20, 'counts': 16531904, 'large': 8, 'index': 16515372, 'max_count': 378, 'total_ms': 8.2}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/benchmark/inputs/hprc-chm13-chr22.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 129226296, 'chunks': 2, 's_lines': 86650, 'l_lines': 127681, 'nodes': 86650, 'edges': 255362, 'inflate_ms': 105.0, 'parse_ms': 56.6, 'queue_wait_ms': 92.8, 'encode_tail_ms': 12.3, 'move_ms': 1.8, 'finish_ms': 24.3, 'total_ms': 188.2}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 173300, 'intermediates': 173300, 'normal_dinodes': 3741754, 'ambiguous_dinodes': 0, 'count_ms': 2.4, 'size_ms': 20.4, 'fill_ms': 7.3, 'total_ms': 31.1}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 50.3, 'generate_ms': 896.8, 'total_ms': 947.1}
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=10826.6
+Starting full-339-p-physical-t08-r03
+Finished full-339-p-physical-t08-r03: 139.7 s, 43.00 GiB
+  indexextra: verify_ok=0 {'threads': 8, 'dinodes': 121317156, 'keys': 2700128, 'parallel_ms': 257.5, 'total_ms': 298.9} {'threads': 8, 'counts': 288372338, 'large': 730, 'index': 288083965, 'max_count': 298, 'total_ms': 122.7}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz', 'gzip': 1, 'threads': 8, 'encoders': 6, 'bytes': 4027036900, 'chunks': 61, 's_lines': 1350064, 'l_lines': 1987038, 'nodes': 1350064, 'edges': 3974076, 'inflate_ms': 2510.5, 'parse_ms': 1699.9, 'queue_wait_ms': 1753.8, 'encode_tail_ms': 0.0, 'move_ms': 23.8, 'finish_ms': 441.4, 'total_ms': 3919.2}
+  graphbuild: verify_ok=0 {'threads': 8, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 55.1, 'size_ms': 511.0, 'fill_ms': 197.0, 'total_ms': 777.2}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 8, 'records': 2195162877, 'stream_ms': 1120.2, 'generate_ms': 30324.9, 'total_ms': 31445.1}
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=268071.7
+Starting full-339-all-t20-r03
+Finished full-339-all-t20-r03: 108.3 s, 46.09 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 121317156, 'keys': 2700128, 'parallel_ms': 167.3, 'total_ms': 209.3} {'threads': 20, 'counts': 288372326, 'large': 730, 'index': 288083953, 'max_count': 298, 'total_ms': 105.5}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 4027036900, 'chunks': 61, 's_lines': 1350064, 'l_lines': 1987038, 'nodes': 1350064, 'edges': 3974076, 'inflate_ms': 2673.6, 'parse_ms': 1720.8, 'queue_wait_ms': 1886.1, 'encode_tail_ms': 0.0, 'move_ms': 25.5, 'finish_ms': 443.4, 'total_ms': 4076.3}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 53.1, 'size_ms': 522.7, 'fill_ms': 192.7, 'total_ms': 782.3}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 996.9, 'generate_ms': 25691.4, 'total_ms': 26688.3}
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=539338.8

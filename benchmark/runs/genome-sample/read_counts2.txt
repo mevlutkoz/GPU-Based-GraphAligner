@@ -1,0 +1,28 @@
+primary_all 10112631
+primary_mapped 9534180
+unmapped 578451
+chrom chr1 794208
+chrom chr2 782082
+chrom chr3 650142
+chrom chr4 616516
+chrom chr5 590733
+chrom chr6 557856
+chrom chr7 514439
+chrom chr8 468195
+chrom chr9 436715
+chrom chr10 435623
+chrom chr11 436724
+chrom chr12 430834
+chrom chr13 343955
+chrom chr14 320045
+chrom chr15 305777
+chrom chr16 287307
+chrom chr17 259637
+chrom chr18 256553
+chrom chr19 186943
+chrom chr20 208439
+chrom chr21 138637
+chrom chr22 165968
+chrom chrX 253063
+chrom chrY 85150
+chrom chrM 8639

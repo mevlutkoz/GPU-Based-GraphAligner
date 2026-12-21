@@ -1,0 +1,50 @@
+{
+  "command": [
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/runs/gpu-build-g8q/GraphAligner.gpu",
+    "-g",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/runs/gpu-verify/g8q-w05/w05.gfa",
+    "-f",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/runs/gpu-verify/g8q-w05/w05.fa",
+    "-a",
+    "/home/ubuntu/Masa\u00fcst\u00fc/moolut/benchmark/runs/gpu-verify/g8q-w05/alignment.gaf",
+    "-x",
+    "vg",
+    "-t",
+    "2"
+  ],
+  "fixture_seed": 53005,
+  "inputs_sha256": {
+    "w05.gfa": "2b61958cad07d75baa5b5ecd075c11f81f3d3103abcf6f1a5b640844ff1d4bed",
+    "w05.fa": "eadc143e7bb5d4d753b8944e7c7574948f40bd0ce35aa712a13b0d70b28d5ae4"
+  },
+  "expected_paths": {
+    "forward": [
+      ">1>2>4"
+    ],
+    "alternative": [
+      ">1>3>4"
+    ],
+    "reverse": [
+      "<4<2<1"
+    ],
+    "equal_score": [
+      ">4>5",
+      ">4>6"
+    ]
+  },
+  "validated_oriented_paths": 4,
+  "observed_exact_paths": {
+    "alternative": [
+      ">1>3>4"
+    ],
+    "equal_score": [
+      ">4>6"
+    ],
+    "forward": [
+      ">1>2>4"
+    ],
+    "reverse": [
+      "<4<2<1"
+    ]
+  }
+}

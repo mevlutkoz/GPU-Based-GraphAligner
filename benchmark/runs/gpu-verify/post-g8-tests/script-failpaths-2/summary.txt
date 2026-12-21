@@ -1,0 +1,2 @@
+run_g8_checks fake rc=1
+run_g8_checks real rc=0

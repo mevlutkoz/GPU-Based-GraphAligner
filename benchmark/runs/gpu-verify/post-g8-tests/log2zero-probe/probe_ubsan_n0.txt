@@ -1,0 +1,2 @@
+runs/gpu-verify/post-g8-tests/log2zero-probe/probe.cpp:10:24: runtime error: -inf is outside the range of representable values of type 'unsigned char'
+ubsan n=0 rc=1

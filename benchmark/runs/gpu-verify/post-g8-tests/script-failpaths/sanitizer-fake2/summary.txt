@@ -1,0 +1,9 @@
+memcheck test_gpu_index rc=1 passed_line=1 sanitizer_errors=0 FAIL seconds=0 summary: ========= LEAK SUMMARY: 0 bytes leaked in 0 allocations ========= ERROR SUMMARY: 0 errors 
+memcheck test_gpu_minimizer rc=0 passed_line=0 sanitizer_errors=0 FAIL seconds=0 summary: ========= LEAK SUMMARY: 0 bytes leaked in 0 allocations ========= ERROR SUMMARY: 0 errors 
+racecheck test_gpu_index rc=1 passed_line=1 sanitizer_errors=0 FAIL seconds=1 summary: ========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings) 
+racecheck test_gpu_minimizer rc=0 passed_line=0 sanitizer_errors=0 FAIL seconds=0 summary: ========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings) 
+initcheck test_gpu_index rc=1 passed_line=1 sanitizer_errors=0 FAIL seconds=0 summary: ========= ERROR SUMMARY: 0 errors 
+initcheck test_gpu_minimizer rc=0 passed_line=0 sanitizer_errors=0 FAIL seconds=1 summary: ========= ERROR SUMMARY: 0 errors 
+synccheck test_gpu_index rc=1 passed_line=1 sanitizer_errors=0 FAIL seconds=0 summary: ========= ERROR SUMMARY: 0 errors 
+synccheck test_gpu_minimizer rc=0 passed_line=0 sanitizer_errors=0 FAIL seconds=0 summary: ========= ERROR SUMMARY: 0 errors 
+overall: FAIL

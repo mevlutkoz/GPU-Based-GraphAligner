@@ -36,3 +36,12 @@ benchmark/runs/**/nodeoffsets_test
 benchmark/runs/**/test_gpu_index
 benchmark/runs/**/test_gpu_minimizer
 benchmark/runs/**/third_party/
+
+
+# Ham profil dosyaları depoya gitmez: nsys raporları sürecin bütün ortam değişkenlerini (oturum token'ları dahil),
+# ncu raporları bilgisayar adını ve yerel IP adreslerini saklıyor. Özetleri (analyze_nsys.txt, stats_*.csv,
+# summary*.txt, raw CSV) depoda.
+*.nsys-rep
+*.qdrep
+*.ncu-rep
+benchmark/runs/**/*.sqlite

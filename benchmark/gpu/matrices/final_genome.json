@@ -1,0 +1,8 @@
+{
+  "genome-4000": {
+    "graph": "full_graph",
+    "reads": "genome_reads_4000",
+    "repetitions": 3,
+    "configurations": [["all", 20, "0-19"]]
+  }
+}

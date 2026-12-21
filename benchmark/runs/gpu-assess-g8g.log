@@ -1,0 +1,31 @@
+=== g7b-ref r1 14:32:36
+rc=1
+=== zero-sync r1 14:33:23
+rc=0
+=== assign-sync r1 14:34:11
+rc=0
+=== zero-overlap r1 14:34:59
+rc=0
+=== assign-overlap r1 14:35:47
+rc=0
+=== g7b-ref r2 14:36:33
+rc=1
+=== zero-sync r2 14:37:20
+rc=0
+=== assign-sync r2 14:38:06
+rc=0
+=== zero-overlap r2 14:38:52
+rc=0
+=== assign-overlap r2 14:39:38
+rc=0
+=== g7b-ref r3 14:40:24
+rc=1
+=== zero-sync r3 14:41:11
+rc=0
+=== assign-sync r3 14:41:57
+rc=0
+=== zero-overlap r3 14:42:43
+rc=0
+=== assign-overlap r3 14:43:29
+rc=0
+=== done 14:44:15

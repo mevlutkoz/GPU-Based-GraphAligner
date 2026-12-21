@@ -1,0 +1,8 @@
+upstream rc=0 empty_buckets=0 buckets=0 verify_ok=0 fail=0
+gpu-verify rc=0 empty_buckets=1 buckets=20 verify_ok=20 fail=0
+gpu rc=0 empty_buckets=1 buckets=20 verify_ok=0 fail=0
+cpu-verify rc=0 empty_buckets=1 buckets=20 verify_ok=20 fail=0
+gaf gpu-verify vs upstream rc=0 rows="candidate_rows": 1
+gaf gpu vs upstream rc=0 rows="candidate_rows": 1
+gaf cpu-verify vs upstream rc=0 rows="candidate_rows": 1
+overall: OK

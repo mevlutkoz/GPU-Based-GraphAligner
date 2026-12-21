@@ -41,7 +41,7 @@ def main():
          "\tassert(result.FirstAmbiguous() < estimatedDigraphNodes);\n"),
     ])
     patch(build / "src/AlignmentGraph.cpp", [
-        ('#include "AlignmentGraph.h"\n', '#include "AlignmentGraph.h"\n#include "GaTiming.h"\n'),
+        ('#include "AlignmentGraph.h"\n', '#include "AlignmentGraph.h"\n#include "GaTiming.h"\n#include "GaGraphBuild.h"\n'),
         ("void AlignmentGraph::Finalize(int wordSize)\n{\n",
          'void AlignmentGraph::Finalize(int wordSize)\n{\n\tGaLapTimer fTimer("fin_asserts_pre");\n'),
         ("\tRenumberAmbiguousToEnd();\n\tmakeDinodeIntermediateMapping();\n\tdoComponentOrder();\n\tfindChains();\n"
@@ -50,10 +50,15 @@ def main():
          '\tRenumberAmbiguousToEnd();\n\tfTimer.lap("fin_renumber_ambiguous", "fin_dinode_mapping");\n'
          '\tmakeDinodeIntermediateMapping();\n\tfTimer.lap("fin_dinode_mapping", "fin_component_order");\n'
          '\tdoComponentOrder();\n\tfTimer.lap("fin_component_order", "fin_find_chains");\n'
+         '\tif (GaGraphBuild::fastFinalize()) GaGraphBuild::findChains(*this); else\n'
          '\tfindChains();\n\tfTimer.lap("fin_find_chains", "fin_sparsen_components");\n'
          '\tsparsenComponentNumbers();\n\tfTimer.lap("fin_sparsen_components", "fin_replace_edges");\n'
          '\treplaceIntermediateEdgesWithDinodes();\n\tfTimer.lap("fin_replace_edges", "fin_asserts_post");\n'
-         "\tfinalized = true;\n"),
+         "\tfinalized = true;\n"
+         "\tif (GaGraphBuild::fastFinalize())\n\t{\n"
+         "\t\t// G8: the same read-only checks as below, on all threads (GaGraphBuild::parallelPostAsserts).\n"
+         "\t\tGaGraphBuild::parallelPostAsserts(*this);\n"
+         '\t\tfTimer.lap("fin_asserts_post");\n\t\treturn;\n\t}\n'),
         ("\t\t\tassert(std::find(other.begin(), other.end(), i) != other.end());\n\t\t}\n\t}\n}\n\nvoid AlignmentGraph::makeDinodeIntermediateMapping()",
          "\t\t\tassert(std::find(other.begin(), other.end(), i) != other.end());\n\t\t}\n\t}\n"
          '\tfTimer.lap("fin_asserts_post");\n}\n\nvoid AlignmentGraph::makeDinodeIntermediateMapping()'),

@@ -1,0 +1,5 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting full-339-all-t20-r03
+Finished full-339-all-t20-r03: 140.7 s, 24.57 GiB
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'gpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 1036.8, 'generate_ms': 3177.6, 'total_ms': 4214.5}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=6112 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=33162.3 idxb_full_sum=20 idxb_group_ms_sum=53618.5

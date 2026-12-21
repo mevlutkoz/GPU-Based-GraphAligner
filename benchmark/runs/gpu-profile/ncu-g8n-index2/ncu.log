@@ -1,0 +1,105 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from hprc-v2.0-mc-chm13.sv.gfa.gz
+GFALOADFAST file=hprc-v2.0-mc-chm13.sv.gfa.gz gzip=1 threads=20 encoders=18 bytes=4027036900 chunks=61 s_lines=1350064 l_lines=1987038 nodes=1350064 edges=3974076 inflate_ms=2766.6 parse_ms=1894.2 queue_wait_ms=1923.4 encode_tail_ms=0.0 move_ms=24.7 finish_ms=479.8 total_ms=4322.7
+GBUILD gg_load_gfa ms=4496.3
+Build alignment graph
+GBUILD gb_breakpoints ms=196.1
+GBUILDFAST threads=20 bigraph_nodes=2700128 intermediates=2700136 normal_dinodes=121229790 ambiguous_dinodes=87366 count_ms=62.8 size_ms=550.7 fill_ms=211.0 total_ms=839.8
+GBUILD gb_add_nodes ms=842.9
+GBUILD gb_add_edges ms=445.7
+GBUILD fin_asserts_pre ms=76.0
+GBUILD fin_renumber_ambiguous ms=962.8
+GBUILD fin_dinode_mapping ms=9.2
+GBUILD fin_component_order ms=248.8
+GBUILD fc_tips ms=517.9
+GBUILD fc_cycles ms=79.0
+GBUILD fc_bubbles_parallel ms=119.4
+GBUILD fc_bubbles_merge ms=56.1
+GBUILD fc_tip_merges ms=38.8
+GBUILD fc_approx_pos ms=104.4
+GBUILDCHAINS bubbles=494773 tip_chainers=899738 threads=20
+GBUILD fin_find_chains ms=1225.9
+GBUILD fin_sparsen_components ms=319.7
+GBUILD fin_replace_edges ms=666.4
+GBUILD fin_asserts_post ms=278.4
+GBUILD gb_finalize ms=3787.1
+GBUILD gg_build_from_gfa ms=5322.3
+GBUILD gg_get_graph_total ms=9879.8
+Build minimizer seeder from the graph
+INDEXEXTRA node_offsets threads=20 dinodes=121317156 keys=2700128 parallel_ms=196.7 total_ms=356.8
+GAINDEX mode=gpu verify=0 buckets=20
+==PROF== Connected to process 42526 (/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-build-prof-g8n/GraphAligner.gpu)
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=416 pipeline=full cache=1 upload=sync init_ms=447.294
+MINSTREAM nodes=2700128 positions=7670395074 invalid=8291210 slots=121317156 bytes=4921183064 build_ms=1062.8 zero_ms=246.7 zero=parallel
+GPUMIN chunks=33 chunk_records=67108837 records=2195162877 h2d_ms=506.6 count_ms=611.8 alloc_ms=0.8 plan_ms=224.1 gen_ms=1659.4 partition_ms=51.1 pack_ms=150.2 d2h_ms=77.6 merge_ms=1700.8 free_ms=92.4 total_ms=3382.7 h2d_bytes=4921183064 d2h_bytes=17286917840 device_used_peak_mib=8241 overlap=1 event_upload_ms=506.4 event_count_ms=606.7 event_gen_ms=278.1 event_partition_ms=171.8 event_pack_ms=189.3 event_d2h_ms=1536.6 gpu_window_ms=3259.3 gpu_busy_ms=3019.9 gpu_idle_ms=239.4 copy_compute_overlap_ms=269.1 process_peak_mib=7797.2 pinned_mib=1008.0 malloc_ms=217.0 retries=0 kernel=2 dest=1
+MINGEN mode=gpu buckets=20 records=2195162877 stream_ms=1062.8 generate_ms=3383.3 total_ms=4446.1
+GAINDEX prepare_slots=2
+==PROF== Profiling "unpackKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "unpackKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "unpackKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceReduceByKeyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfRankKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "scatterCountsKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "segmentHeadKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "placeKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "packKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "packKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "packKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "unpackKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "unpackKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "unpackKernel": 0%IDXB bucket=17 mode=gpu full=1 n=97670112 unique=13927669 prepare_wait_ms=0.035 prepare_ms=114.174 register_ms=26143.605 group_ms=113580.908 bbhash_ms=3.377 lookup_ms=0.000 scatter_ms=0.000 verify_ms=0.000 total_ms=113599.647 fallback=none
+GPUIDX bucket=17 n=97670112 unique=13927669 full=1 batches=1 capacity=447237300 wait_ms=0.000 plan_ms=1.966 hist_ms=0.000 h2d_ms=74.872 unpack_ms=9592.440 sort_ms=52.648 rle_ms=6823.132 mphf_ms=8704.528 place_ms=27920.111 pack_ms=34043.103 d2h_ms=69.241 free_ms=0.004 gpu_total_ms=87323.031 h2d_bytes=769152136 d2h_bytes=513605960 device_used_peak_mib=3609 final_hash_keys=0 copy_out_ms=37.347 cache_hits=0 cache_misses=29 bucket_cache_hits=0 bucket_cache_misses=29 bucket_mallocs=29 bucket_frees=0 bucket_malloc_ms=1.864 process_live_peak_mib=3185.7 process_reserved_peak_mib=3185.7 event_h2d_ms=35.556 event_kernel_ms=87095.918 event_d2h_ms=58.723 retries=0 fallback=none
+....50%....100% - 40 passes
+==PROF== Profiling "DeviceReduceByKeyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfRankKernel": 0%....50%....100% - 40 passes
+==PROF== Trying to shutdown target application
+==WARNING== Failed to import the following source files:
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/crt/math_functions.hpp
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/crt/sm_70_rt.hpp
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_radix_sort_histogram.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_radix_sort_onesweep.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_reduce_by_key.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_select_if.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/single_pass_scan_operators.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_discontinuity.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_exchange.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_load.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_radix_rank.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_radix_sort.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_raking_layout.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_store.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/radix_rank_sort_operations.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/specializations/block_scan_raking.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/specializations/block_scan_warp_scans.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/detail/array_utils.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/detail/strong_load.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/detail/strong_store.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/detail/uninitialized_copy.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/device/dispatch/dispatch_radix_sort.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/device/dispatch/dispatch_reduce_by_key.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/device/dispatch/dispatch_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/device/dispatch/dispatch_select_if.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/iterator/cache_modified_input_iterator.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_load.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_operators.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_reduce.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_store.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/util_device.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/util_ptx.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/util_type.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/warp/specializations/warp_reduce_shfl.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/warp/specializations/warp_scan_shfl.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/warp/warp_reduce.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/warp/warp_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cuda/__cmath/ceil_div.h
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cuda/__ptx/instructions/generated/get_sreg.h
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cuda/std/__functional/operations.h
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/device_atomic_functions.hpp
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/sm_30_intrinsics.hpp
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/sm_32_atomic_functions.hpp
+==PROF== Report: /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-profile/ncu-g8n-index2/profile.ncu-rep
+ncu exit status 0 (non-zero expected after --kill) seconds=170

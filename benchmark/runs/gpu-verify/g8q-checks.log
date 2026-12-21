@@ -1,0 +1,13 @@
+=== chr22 19:16:32
+allverify run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=31 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+junk-alloc run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=33 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]
+multichunk-multibatch run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=32 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify --max-chunk-records 499979 --max-records 1000003]
+prepare-one run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=31 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify --gpuidx-prepare-slots 1]
+prepare-unlimited run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=32 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify --gpuidx-prepare-slots 0]
+chr22 rc=0
+=== w05 19:19:11
+w05 rc=0
+=== full 19:19:11
+full rc=0
+full gaf rc=0
+=== done 19:26:29

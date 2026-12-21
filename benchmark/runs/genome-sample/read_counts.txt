@@ -1,0 +1,27 @@
+primary_records 10112631
+chrom chr22 93676
+chrom chr4 313712
+chrom chrX 128454
+chrom chr13 181937
+chrom chr3 331699
+chrom chr16 156163
+chrom chr19 98900
+chrom chr5 302336
+chrom chrY 55576
+chrom chr12 217785
+chrom chr15 169697
+chrom chr1 419592
+chrom chr8 240119
+chrom chr18 135067
+chrom chr20 108123
+chrom chr6 282090
+chrom chr11 222503
+chrom chr14 170553
+chrom chr2 398113
+chrom chr9 243639
+chrom chr17 134255
+chrom chr21 78976
+chrom chr7 263120
+chrom chrM 4022
+chrom * 5141390
+chrom chr10 221134

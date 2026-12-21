@@ -1,0 +1,18 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-384-all-t20-r03
+Finished chr22-384-all-t20-r03: 10.4 s, 2.31 GiB
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 49.7, 'generate_ms': 924.6, 'total_ms': 974.3}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=845 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=1709.5 idxb_full_sum=20 idxb_group_ms_sum=2284.6
+Starting chr22-1536-all-t20-r03
+Finished chr22-1536-all-t20-r03: 26.3 s, 2.30 GiB
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 50.4, 'generate_ms': 907.6, 'total_ms': 958.0}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=847 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=1540.7 idxb_full_sum=20 idxb_group_ms_sum=2150.1
+Starting full-339-p-physical-t08-r03
+Finished full-339-p-physical-t08-r03: 197.3 s, 30.09 GiB
+Traceback (most recent call last):
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 360, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/Masaüstü/moolut/benchmark/gpu/run_gpu.py", line 272, in main
+    raise RuntimeError(f"A GPU stage fell back to the CPU in {directory}: {stats['fallbacks'][:3]}")
+RuntimeError: A GPU stage fell back to the CPU in /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-final-main-rerun/M4/full-339-p-physical-t08-r03: ['GPUIDX degraded reason=full_pipeline_does_not_fit n=355240980 unique=41384953: grouping only (MPHF and positions on the CPU)', 'GPUIDX degraded reason=full_pipeline_does_not_fit n=352420231 unique=37966343: grouping only (MPHF and positions on the CPU)']

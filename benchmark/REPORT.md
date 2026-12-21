@@ -324,15 +324,25 @@ Ayrıntı [GPU planında](gpu/PLAN.md), bölüm 10–12. Üç adımda da sonuç 
 
 **Zamanlama:** son zamanlama serisi henüz koşmadı. Önceki seri dış yük nedeniyle gürültülü. Temiz tekrarda tam grafik t20 47,43 sn ölçüldü (G4 71,62 sn), ama bunu kesin sonuç olarak kullanmıyorum.
 
-### G8: doğruluk sağlamlaştırma, yeni minimizer çekirdeği, bellek ve aktarım (18–19 Aralık 2026, sürüyor)
+### G8: doğruluk sağlamlaştırma, yeni minimizer çekirdeği, bellek ve aktarım (18–20 Aralık 2026)
 
-Ayrıntı [GPU planında](gpu/PLAN.md), bölüm 13. G8 ikilileri henüz zamanlama serisine girmedi; aşağıdaki süreler CUDA olaylarıyla ölçülen cihaz süreleri.
+Ayrıntı [GPU planında](gpu/PLAN.md), bölüm 13; sonuçlar [OPTIMIZATION_RESULTS](gpu/OPTIMIZATION_RESULTS.md), doğrulama [VALIDATION](gpu/VALIDATION.md), çekirdek denetimi [CUDA_AUDIT](gpu/CUDA_AUDIT.md), yeniden üretim [REPRODUCE](gpu/REPRODUCE.md). Bu alt başlıktaki ilk paragrafların süreleri CUDA olaylarıyla ölçülen cihaz süreleri; uçtan uca sonuçlar aşağıda "Son matris"te.
 
 **Doğruluk:** boş kova, bellek yetmezliği, MPHF bozulması ve eşzamanlı kullanım için korumalar eklendi. GPU yetmezse daha küçük partilerle yeniden deneniyor, olmazsa CPU'ya geçiliyor ve bu loglanıyor; böyle bir koşu ölçüm betiğinde reddediliyor. Birim testleri, compute-sanitizer'ın dört aracı (0 hata, 0 sızıntı), chr22'de 9 senaryo ve tam grafikte bütün doğrulamalar açık koşu (MINORDER/MINVERIFY/IDXVERIFY 20/20, GAF 2647/2647 tam eşit) geçti. Bağımsız agent incelemesi ölçülen yolda hata bulmadı; verdiği 1 orta, 5 düşük önemli bulgu düzeltildi. [İnceleme](runs/gpu-verify/g8-review/REVIEW.md)
 
 **Minimizer çekirdeği:** yeni "bitmap" çekirdeğinde konumlar bank çakışmasız düzende işleniyor, sıra warp ballot ile korunuyor, yerel bellek kullanımı 48 bayttan 0'a indi ve ikinci geçiş yalnız aday konumları okuyor. Tam grafikte (2 tekrar) üretim çekirdeği 1.243–1.249 ms → 267–271 ms, sayım 1.106–1.111 ms → 603–604 ms, GPU meşgul süresi 3,52–3,57 sn → 2,98–2,99 sn. Bedeli ~915 MiB daha fazla VRAM (6.883 → 7.797 MiB). Çıktı CPU üreticiyle sıra dahil aynı. [Ham koşular](runs/gpu-assess-g8d/)
 
 **Bellek ve aktarım:** minimizer sonuçlarının yazıldığı host dizileri artık önceden sıfırlanmıyor (ilk sözcük koşullu atanıyor); kova kurulumunda yükleme ile açma ayrı stream'de örtüşüyor. İkisi de doğrulandı, zamanlaması yapılmadı. PCIe ölçümü: pinned 24–26 GB/s, pageable ~10 GB/s. [PCIe](runs/gpu-profile/pcie-bw/pcie_bw_700_32_3.txt) · [host belleği seçenekleri](runs/gpu-profile/hostreg/hostreg_4g_t20.txt)
+
+**Bellek ve aktarım (zamanlama sonrası):** hedefin sıfırlanmaması MINGEN'i ~0,8 sn kısalttı; yükleme/açma örtüşmesi kazanç vermedi, varsayılanı kapatıldı (sync). [Seri](runs/gpu-assess-g8g/assess_summary.csv)
+
+**CPU'da kalan seri adımlar:** profilde tek iş parçacığında görünen üç adım paralelleştirildi, hepsi upstream'le alan alan karşılaştırılarak: Finalize sonu kontrolleri 2,1 → 0,21 sn, minimizer akış dizilerinin sıfırlanması (akış kurulumu 1,9 → 1,05 sn), `findChains` 1,9 → 0,73 sn. Ayrıca aynı anda hazırlanan kova sayısı 2 ile sınırlandı (ilk kova 473 → 155 ms, tepe RSS 28,0 → 25,2 GiB). [Seriler](runs/gpu-assess-g8l/assess_summary.csv) · [g8n](runs/gpu-assess-g8n2/assess_summary.csv)
+
+**Son matris (20 Aralık, `runs/gpu-final-main`, 3 tekrar, kipler iç içe, doğrulama kapalı):** tam grafik 339 okuma t20'de upstream 340,22 sn → son hibrit 38,67 sn (**8,80×**), t8'de 444,66 → 48,22 sn (**9,22×**). `-march=native` derlemesiyle 37,73 / 47,17 sn. Yalnız CPU optimizasyonları (GPU'suz) 108,93 sn (3,12×). Bütün geçerli koşularda GAF upstream CPU çıktısıyla tam eşit. Kalan sürenin yarısından fazlası hizalama (21,29 sn). Tablolar [OPTIMIZATION_RESULTS §1](gpu/OPTIMIZATION_RESULTS.md) ve `GraphAligner_CPU_GPU_Ozet.xlsx`. [Özet CSV](runs/gpu-final-summary.csv)
+
+**PCIe arızası:** 19 ve 20 Aralık'ta GPU bağlantısı iki kez uzun yük altında Gen1'e düştü (H2D ~24 → ~1,5 GB/s; çekirdek günlüğünde iz yok, yeniden başlatma düzeltiyor). Etkilenen koşular log içindeki H2D hızıyla bulunup dışlandı; `run_gpu.py` artık böyle bir koşuyu reddediyor, ölçüm betiği her kipten önce PCIe hızını kontrol ediyor.
+
+**Ölçekleme (yeniden başlatmadan sonra, `runs/gpu-final-scaling2`):** son hibrit tam grafikte 4 / 8 / 12 / 16 / 20 iş parçacığında 122,81 / 48,22 / 42,02 / 42,66 / 38,67 sn (t4 → t20 3,18×; upstream 2,05×). 1.536 okumada (t20) 79,94 sn, %78'i hizalama. t4'te indeks kovaları ekran kartına tek partide sığmadığı için MPHF ve konumlar CPU'da kalıyor (tasarım gereği). t8'de iki kipin bir tekrarı VRAM yetmediği için reddedildi; ekranı da süren 12 GB'lık kartta t8 sınırda. [Tablo](gpu/OPTIMIZATION_RESULTS.md)
 
 **Düzeltilen iki rapor sayısı:** G2 tavanı aralık birleşimiyle 1,905× (eski 2,18× hatalıydı, yukarıda düzeltildi); CPU koşu sayısı 121 + 6 A0 = 127.
 

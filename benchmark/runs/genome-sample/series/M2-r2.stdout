@@ -1,0 +1,8 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting genome-4000-all-t20-r02
+Finished genome-4000-all-t20-r02: 325.9 s, 46.77 GiB
+  indexextra: verify_ok=0 {'threads': 20, 'dinodes': 121317156, 'keys': 2700128, 'parallel_ms': 169.7, 'total_ms': 211.5} {'threads': 20, 'counts': 288372326, 'large': 730, 'index': 288083953, 'max_count': 298, 'total_ms': 106.7}
+  gfaload: verify_ok=0 {'file': '/home/ubuntu/Masaüstü/moolut/hprc-v2.0-mc-chm13.sv.gfa.gz', 'gzip': 1, 'threads': 20, 'encoders': 18, 'bytes': 4027036900, 'chunks': 61, 's_lines': 1350064, 'l_lines': 1987038, 'nodes': 1350064, 'edges': 3974076, 'inflate_ms': 2763.5, 'parse_ms': 1913.6, 'queue_wait_ms': 1925.1, 'encode_tail_ms': 0.0, 'move_ms': 25.6, 'finish_ms': 462.9, 'total_ms': 4327.9}
+  graphbuild: verify_ok=0 {'threads': 20, 'bigraph_nodes': 2700128, 'intermediates': 2700136, 'normal_dinodes': 121229790, 'ambiguous_dinodes': 87366, 'count_ms': 52.5, 'size_ms': 545.8, 'fill_ms': 206.5, 'total_ms': 819.4}
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 1054.0, 'generate_ms': 27213.7, 'total_ms': 28267.7}
+  index: verify_ok=0 idxb_full_sum=0 idxb_group_ms_sum=584161.3

@@ -18,6 +18,8 @@
 #define GaMinimizer_h
 
 #include <algorithm>
+#include <memory>
+#include <utility>
 #include <sys/mman.h>
 #include <atomic>
 #include <chrono>
@@ -94,7 +96,37 @@ namespace GaMinimizer
 		for (auto& thread : pool) thread.join();
 	}
 
-	inline void orBits(std::vector<uint64_t>& words, uint64_t bitOffset, uint64_t value, unsigned bits)
+	template <typename V>
+	void zeroResize(V& vector, size_t count, size_t threads)
+	{
+		using Element = typename V::value_type;
+		vector.clear();
+		vector.shrink_to_fit();
+		vector.resize(count);
+		const size_t perBlock = (size_t(1) << 20) / sizeof(Element);
+		char* bytes = reinterpret_cast<char*>(vector.data());
+		parallelFor(threads, (count + perBlock - 1) / perBlock, 1, [&](size_t block)
+		{
+			const size_t begin = block * perBlock, end = std::min(count, begin + perBlock);
+			std::memset(bytes + begin * sizeof(Element), 0, (end - begin) * sizeof(Element));
+		});
+	}
+
+	// G8: vectors whose elements are not value-initialised on resize; the stream arrays (~4.9 GB on the full graph) are
+	// zeroed by zeroResize() on all threads instead of one serial assign() (first touch and page faults in parallel).
+	template <typename T>
+	struct UninitAllocator : std::allocator<T>
+	{
+		template <typename U> struct rebind { using other = UninitAllocator<U>; };
+		UninitAllocator() = default;
+		template <typename U> UninitAllocator(const UninitAllocator<U>&) noexcept {}
+		template <typename U> void construct(U* pointer) noexcept { ::new (static_cast<void*>(pointer)) U; }
+		template <typename U, typename... A> void construct(U* pointer, A&&... args) { ::new (static_cast<void*>(pointer)) U(std::forward<A>(args)...); }
+	};
+	template <typename T> using RawVector = std::vector<T, UninitAllocator<T>>;
+
+	template <typename V>
+	inline void orBits(V& words, uint64_t bitOffset, uint64_t value, unsigned bits)
 	{
 		if (bits == 0) return;
 		if (bits < 64) value &= (uint64_t(1) << bits) - 1;
@@ -104,18 +136,33 @@ namespace GaMinimizer
 		if (shift != 0 && shift + bits > 64) __atomic_fetch_or(&words[word + 1], value >> (64 - shift), __ATOMIC_RELAXED);
 	}
 
+	inline bool parallelStreamZero()
+	{
+		static const bool value = []
+		{
+			const char* text = std::getenv("GA_MINSTREAM_ZERO");
+			if (text == nullptr || std::strcmp(text, "parallel") == 0) return true;
+			if (std::strcmp(text, "serial") == 0) return false;
+			std::fprintf(stderr, "GA_MINSTREAM_ZERO must be parallel or serial\n");
+			std::abort();
+		}();
+		return value;
+	}
+
+	// Resize to `count` zero elements: serial assign (G3-G7) or uninitialised resize + memset of 1 MiB blocks on all threads.
 	struct Stream
 	{
 		uint64_t length = 0;
 		uint64_t nodes = 0;
 		uint64_t slots = 0;
 		uint64_t invalidPositions = 0;
-		std::vector<uint64_t> seq;
-		std::vector<uint64_t> invalid;
-		std::vector<uint64_t> slotStart;
-		std::vector<uint32_t> slotRank;
-		std::vector<uint32_t> slotDinode;
-		std::vector<uint8_t> slotMinOffset;
+		double zeroMs = 0; // G8: time to allocate and zero the arrays
+		RawVector<uint64_t> seq;
+		RawVector<uint64_t> invalid;
+		RawVector<uint64_t> slotStart;
+		RawVector<uint32_t> slotRank;
+		RawVector<uint32_t> slotDinode;
+		RawVector<uint8_t> slotMinOffset;
 		std::vector<uint64_t> nodeBase; // only kept for verification
 		size_t bytes() const
 		{
@@ -165,12 +212,26 @@ namespace GaMinimizer
 			std::abort();
 		}
 		const size_t words64 = (stream.length + 63) / 64;
-		stream.seq.assign((stream.length + 31) / 32 + 1, 0);
-		stream.invalid.assign(words64 + 1, 0);
-		stream.slotStart.assign(words64 + 1, 0);
-		stream.slotRank.assign(words64 + 1, 0);
-		stream.slotDinode.assign(stream.slots, 0);
-		stream.slotMinOffset.assign(stream.slots, 0);
+		const auto zeroStart = std::chrono::steady_clock::now();
+		if (parallelStreamZero())
+		{
+			zeroResize(stream.seq, (stream.length + 31) / 32 + 1, threads);
+			zeroResize(stream.invalid, words64 + 1, threads);
+			zeroResize(stream.slotStart, words64 + 1, threads);
+			zeroResize(stream.slotRank, words64 + 1, threads);
+			zeroResize(stream.slotDinode, stream.slots, threads);
+			zeroResize(stream.slotMinOffset, stream.slots, threads);
+		}
+		else
+		{
+			stream.seq.assign((stream.length + 31) / 32 + 1, 0);
+			stream.invalid.assign(words64 + 1, 0);
+			stream.slotStart.assign(words64 + 1, 0);
+			stream.slotRank.assign(words64 + 1, 0);
+			stream.slotDinode.assign(stream.slots, 0);
+			stream.slotMinOffset.assign(stream.slots, 0);
+		}
+		stream.zeroMs = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - zeroStart).count();
 		std::atomic<uint64_t> invalidCount { 0 };
 		parallelFor(threads, nodeCount, 4096, [&](size_t node)
 		{
@@ -441,9 +502,9 @@ namespace GaMinimizer
 		auto step = Clock::now();
 		Stream stream = buildStream(graph, nodeMinimizerStart, numThreads, verify());
 		const double streamMs = msSince(step);
-		std::printf("MINSTREAM nodes=%llu positions=%llu invalid=%llu slots=%llu bytes=%llu build_ms=%.1f\n",
+		std::printf("MINSTREAM nodes=%llu positions=%llu invalid=%llu slots=%llu bytes=%llu build_ms=%.1f zero_ms=%.1f zero=%s\n",
 			(unsigned long long)stream.nodes, (unsigned long long)stream.length, (unsigned long long)stream.invalidPositions,
-			(unsigned long long)stream.slots, (unsigned long long)stream.bytes(), streamMs);
+			(unsigned long long)stream.slots, (unsigned long long)stream.bytes(), streamMs, stream.zeroMs, parallelStreamZero() ? "parallel" : "serial");
 		std::fflush(stdout);
 		if (verify()) checkStream(graph, nodeMinimizerStart, stream, numThreads);
 		step = Clock::now();

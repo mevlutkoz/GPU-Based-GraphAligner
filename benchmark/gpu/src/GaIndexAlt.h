@@ -14,6 +14,8 @@
 
 #include <algorithm>
 #include <chrono>
+#include <condition_variable>
+#include <mutex>
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
@@ -45,6 +47,63 @@ namespace GaIndex
 		std::fflush(stderr);
 		std::abort();
 	}
+
+	// G8 (profile full339-t20-g8h): all 20 bucket threads touched and page-locked their arrays at once (~11 GB of memset and
+	// cudaHostRegister in parallel), so the first bucket reached the GPU only after 0.51 s. GA_GPUIDX_PREPARE_SLOTS limits how
+	// many buckets prepare at the same time (default 2, runs/gpu-assess-g8i; 0 = unlimited, the G7 behaviour); later buckets prepare while the GPU
+	// works on earlier ones (one bucket takes ~0.22 s on the GPU).
+	struct PrepareSlots
+	{
+		std::mutex mutex;
+		std::condition_variable changed;
+		size_t used = 0;
+		static size_t limit()
+		{
+			static const size_t value = []
+			{
+				const char* text = std::getenv("GA_GPUIDX_PREPARE_SLOTS");
+				size_t parsed = 2;
+				if (text != nullptr)
+				{
+					char* end = nullptr;
+					parsed = size_t(std::strtoull(text, &end, 10));
+					if (*text == 0 || end == nullptr || *end != 0 || *text == '-')
+					{
+						std::fprintf(stderr, "GAINDEX GA_GPUIDX_PREPARE_SLOTS must be a non-negative integer (0 = unlimited), got '%s'\n", text);
+						std::abort();
+					}
+				}
+				std::fprintf(stderr, "GAINDEX prepare_slots=%zu%s\n", parsed, parsed == 0 ? " (unlimited)" : "");
+				return parsed;
+			}();
+			return value;
+		}
+		void acquire()
+		{
+			if (limit() == 0) return;
+			std::unique_lock<std::mutex> lock(mutex);
+			changed.wait(lock, [&]() { return used < limit(); });
+			used++;
+		}
+		void release()
+		{
+			if (limit() == 0) return;
+			std::lock_guard<std::mutex> lock(mutex);
+			used--;
+			changed.notify_one();
+		}
+	};
+	inline PrepareSlots& prepareSlots() { static PrepareSlots value; return value; }
+	// Scope guard: the slot is released on every path out of the prepare block (review g8hl L3).
+	struct PrepareSlotGuard
+	{
+		bool held = true;
+		PrepareSlotGuard() { prepareSlots().acquire(); }
+		void release() { if (held) { held = false; prepareSlots().release(); } }
+		~PrepareSlotGuard() { release(); }
+		PrepareSlotGuard(const PrepareSlotGuard&) = delete;
+		PrepareSlotGuard& operator=(const PrepareSlotGuard&) = delete;
+	};
 
 	inline Mode mode()
 	{
@@ -91,7 +150,8 @@ namespace GaIndex
 
 	// G8 (A2): upstream line 444 computes log2(n)+1 as a double and narrows it to uint8_t. For n == 0 that is -inf, an
 	// undefined conversion; with the measured compiler (gcc 14.1 -O3, x86-64) it yields 0 and sdsl then picks width 64
-	// (tested: runs/gpu-verify/g8-boundary). The same width, without the undefined conversion.
+	// (tested: runs/gpu-verify/post-g8-tests/log2zero-probe, run-time n, -O3 -> 64; UBSan flags n == 0). The same width,
+	// without the undefined conversion.
 	inline unsigned startPosWidthFor(size_t n)
 	{
 		if (n == 0) return 64;
@@ -236,7 +296,7 @@ namespace GaIndex
 		BucketSink<Bucket> sink(bucket, startPosWidth, kmerWidth);
 		size_t unique = 0;
 		bool full = false;
-		double prepareMs = 0, registerMs = 0;
+		double prepareMs = 0, registerMs = 0, prepareWaitMs = 0;
 		const char* fallbackReason = nullptr;
 		if (n > 0 && mode() == Cpu)
 		{
@@ -246,8 +306,11 @@ namespace GaIndex
 		{
 			// Outside the GPU lock (in parallel over buckets): allocate and touch the output, page-lock
 			// inputs and output so that the copies inside the lock run at full PCIe speed.
-			GA_RANGE_PUSH("prepare_register");
 			auto step = Clock::now();
+			PrepareSlotGuard slot;
+			const double slotWaitMs = msSince(step);
+			GA_RANGE_PUSH("prepare_register");
+			step = Clock::now();
 			bucket.positions.resize(n);
 			std::memset(bucket.positions.data(), 0, packedBytes(bucket.positions));
 			prepareMs = msSince(step);
@@ -257,6 +320,8 @@ namespace GaIndex
 			const bool registeredOutput = GpuIndex::registerHost(bucket.positions.data(), packedBytes(bucket.positions));
 			registerMs = msSince(step);
 			GA_RANGE_POP();
+			slot.release();
+			prepareWaitMs = slotWaitMs;
 			const GpuIndex::Result result = GpuIndex::processBucket(kmers.data(), kmers.width(), positionsIn.data(), positionsIn.width(), n,
 				startPosWidth, bucket.positions.data(), sink, sortedPos.get(), uniqueKeys.get(), counts.get(), gpu);
 			step = Clock::now();
@@ -388,7 +453,10 @@ namespace GaIndex
 			}
 			// Upstream lines 444-474 on the same inputs with the reference locator.
 			sdsl::int_vector<0> startPos, kmerCheck, positions;
-			startPos.width(log2(kmers.size())+1);
+			// Independent copy of upstream line 444 for n >= 1. For n == 0 upstream narrows -inf to uint8_t (undefined);
+			// the reference uses the width that conversion gave with the measured compiler (64), stated explicitly.
+			if (kmers.size() == 0) startPos.width(64);
+			else startPos.width(log2(kmers.size())+1);
 			startPos.resize(reference->nbKeys() + 1);
 			kmerCheck.width(minimizerLength * 2);
 			kmerCheck.resize(reference->nbKeys());
@@ -426,8 +494,8 @@ namespace GaIndex
 			kmers.swap(emptyKmers);
 			positionsIn.swap(emptyPositions);
 		}
-		std::fprintf(stderr, "IDXB bucket=%zu mode=%s full=%d n=%zu unique=%zu prepare_ms=%.3f register_ms=%.3f group_ms=%.3f bbhash_ms=%.3f lookup_ms=%.3f scatter_ms=%.3f verify_ms=%.3f total_ms=%.3f fallback=%s\n",
-			thread, mode() == Cpu ? "cpu" : "gpu", full ? 1 : 0, n, unique, prepareMs, registerMs, groupMs, bbhashMs, lookupMs, scatterMs, verifyMs, msSince(start),
+		std::fprintf(stderr, "IDXB bucket=%zu mode=%s full=%d n=%zu unique=%zu prepare_wait_ms=%.3f prepare_ms=%.3f register_ms=%.3f group_ms=%.3f bbhash_ms=%.3f lookup_ms=%.3f scatter_ms=%.3f verify_ms=%.3f total_ms=%.3f fallback=%s\n",
+			thread, mode() == Cpu ? "cpu" : "gpu", full ? 1 : 0, n, unique, prepareWaitMs, prepareMs, registerMs, groupMs, bbhashMs, lookupMs, scatterMs, verifyMs, msSince(start),
 			fallbackReason ? fallbackReason : "none");
 		if (mode() == Gpu && n > 0)
 		{

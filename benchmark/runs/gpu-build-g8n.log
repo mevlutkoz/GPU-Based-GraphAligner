@@ -1,0 +1,292 @@
+GPU staging directory /tmp/moolut-gpu-build.jo9Qw3XP
+3c048f29519e9818640332dc5d93b721b4e8547b
+x86_64-conda-linux-gnu-c++ (conda-forge gcc 14.1.0-0) 14.1.0
+Cuda compilation tools, release 12.9, V12.9.86
+Build cuda_12.9.r12.9/compiler.36037853_0
+make: Entering directory '/tmp/moolut-gpu-build.jo9Qw3XP'
+/home/ubuntu/Masaüstü/moolut/.graphaligner-cuda-env/bin/nvcc -c -o obj/GpuIndex.o src/GpuIndex.cu -O3 -std=c++17 -arch=sm_86 -lineinfo -ccbin /home/ubuntu/Masaüstü/moolut/.graphaligner-cuda-env/bin/x86_64-conda-linux-gnu-g++
+/home/ubuntu/Masaüstü/moolut/.graphaligner-cuda-env/bin/nvcc -c -o obj/GpuMinimizer.o src/GpuMinimizer.cu -O3 -std=c++17 -arch=sm_86 -lineinfo -ccbin /home/ubuntu/Masaüstü/moolut/.graphaligner-cuda-env/bin/x86_64-conda-linux-gnu-g++
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/Aligner.o src/Aligner.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/vg.pb.o src/vg.pb.cc -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/fastqloader.o src/fastqloader.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/BigraphToDigraph.o src/BigraphToDigraph.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/ThreadReadAssertion.o src/ThreadReadAssertion.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/AlignmentGraph.o src/AlignmentGraph.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+In file included from src/BigraphToDigraph.cpp:11:
+src/stream.hpp:58: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+   58 | #pragma omp critical (stream_out)
+src/stream.hpp:70: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+   70 | #pragma omp critical (stream_out)
+src/stream.hpp:153: warning: ignoring '#pragma omp parallel' [-Wunknown-pragmas]
+  153 | #pragma omp parallel shared(more_input, more_objects, objects, count, in, lambda, handle_count, raw_in, gzip_in, coded_in)
+src/stream.hpp:158: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  158 | #pragma omp critical (objects)
+src/stream.hpp:171: warning: ignoring '#pragma omp master' [-Wunknown-pragmas]
+  171 | #pragma omp master
+src/stream.hpp:186: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  186 | #pragma omp critical (objects)
+src/stream.hpp:196: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  196 | #pragma omp critical (objects)
+In file included from src/Aligner.cpp:14:
+src/stream.hpp:58: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+   58 | #pragma omp critical (stream_out)
+src/stream.hpp:70: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+   70 | #pragma omp critical (stream_out)
+src/stream.hpp:153: warning: ignoring '#pragma omp parallel' [-Wunknown-pragmas]
+  153 | #pragma omp parallel shared(more_input, more_objects, objects, count, in, lambda, handle_count, raw_in, gzip_in, coded_in)
+src/stream.hpp:158: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  158 | #pragma omp critical (objects)
+src/stream.hpp:171: warning: ignoring '#pragma omp master' [-Wunknown-pragmas]
+  171 | #pragma omp master
+src/stream.hpp:186: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  186 | #pragma omp critical (objects)
+src/stream.hpp:196: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  196 | #pragma omp critical (objects)
+In file included from BBHash/ParallelBB.h:7,
+                 from src/MinimizerSeeder.h:9,
+                 from src/Aligner.cpp:21:
+BBHash/BooPHF.h:39: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+   39 | #pragma mark -
+BBHash/BooPHF.h:40: warning: ignoring '#pragma mark utils' [-Wunknown-pragmas]
+   40 | #pragma mark utils
+BBHash/BooPHF.h:335: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  335 | #pragma mark -
+BBHash/BooPHF.h:336: warning: ignoring '#pragma mark hasher' [-Wunknown-pragmas]
+  336 | #pragma mark hasher
+BBHash/BooPHF.h:512: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  512 | #pragma mark -
+BBHash/BooPHF.h:513: warning: ignoring '#pragma mark iterators' [-Wunknown-pragmas]
+  513 | #pragma mark iterators
+BBHash/BooPHF.h:540: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  540 | #pragma mark -
+BBHash/BooPHF.h:541: warning: ignoring '#pragma mark BitVector' [-Wunknown-pragmas]
+  541 | #pragma mark BitVector
+BBHash/BooPHF.h:795: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  795 | #pragma mark -
+BBHash/BooPHF.h:796: warning: ignoring '#pragma mark level' [-Wunknown-pragmas]
+  796 | #pragma mark level
+BBHash/BooPHF.h:829: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  829 | #pragma mark -
+BBHash/BooPHF.h:830: warning: ignoring '#pragma mark mphf' [-Wunknown-pragmas]
+  830 | #pragma mark mphf
+BBHash/BooPHF.h:1530: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+ 1530 | #pragma mark -
+BBHash/BooPHF.h:1531: warning: ignoring '#pragma mark threading' [-Wunknown-pragmas]
+ 1531 | #pragma mark threading
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/CommonUtils.o src/CommonUtils.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+In file included from src/CommonUtils.cpp:2:
+src/stream.hpp:58: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+   58 | #pragma omp critical (stream_out)
+src/stream.hpp:70: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+   70 | #pragma omp critical (stream_out)
+src/stream.hpp:153: warning: ignoring '#pragma omp parallel' [-Wunknown-pragmas]
+  153 | #pragma omp parallel shared(more_input, more_objects, objects, count, in, lambda, handle_count, raw_in, gzip_in, coded_in)
+src/stream.hpp:158: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  158 | #pragma omp critical (objects)
+src/stream.hpp:171: warning: ignoring '#pragma omp master' [-Wunknown-pragmas]
+  171 | #pragma omp master
+src/stream.hpp:186: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  186 | #pragma omp critical (objects)
+src/stream.hpp:196: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  196 | #pragma omp critical (objects)
+BBHash/BooPHF.h:46:44: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+   46 |         class bfile_iterator : public std::iterator<std::forward_iterator_tag, basetype>{
+      |                                            ^~~~~~~~
+In file included from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/stl_iterator_base_funcs.h:66,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/string:47,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/locale_classes.h:40,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/ios_base.h:41,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/ios:44,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/istream:40,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/sstream:40,
+                 from src/Aligner.cpp:1:
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/stl_iterator_base_types.h:127:34: note: declared here
+  127 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+BBHash/BooPHF.h: In member function 'void boomphf::Progress::finish_threaded()':
+BBHash/BooPHF.h:241:32: warning: unused variable 'rem' [-Wunused-variable]
+  241 |                         double rem = 0;
+      |                                ^~~
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/GraphAlignerWrapper.o src/GraphAlignerWrapper.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/GfaGraph.o src/GfaGraph.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/ReadCorrection.o src/ReadCorrection.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/MinimizerSeeder.o src/MinimizerSeeder.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/AlignmentSelection.o src/AlignmentSelection.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+In file included from BBHash/ParallelBB.h:7,
+                 from src/MinimizerSeeder.h:9,
+                 from src/MinimizerSeeder.cpp:6:
+BBHash/BooPHF.h:39: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+   39 | #pragma mark -
+BBHash/BooPHF.h:40: warning: ignoring '#pragma mark utils' [-Wunknown-pragmas]
+   40 | #pragma mark utils
+BBHash/BooPHF.h:335: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  335 | #pragma mark -
+BBHash/BooPHF.h:336: warning: ignoring '#pragma mark hasher' [-Wunknown-pragmas]
+  336 | #pragma mark hasher
+BBHash/BooPHF.h:512: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  512 | #pragma mark -
+BBHash/BooPHF.h:513: warning: ignoring '#pragma mark iterators' [-Wunknown-pragmas]
+  513 | #pragma mark iterators
+BBHash/BooPHF.h:540: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  540 | #pragma mark -
+BBHash/BooPHF.h:541: warning: ignoring '#pragma mark BitVector' [-Wunknown-pragmas]
+  541 | #pragma mark BitVector
+BBHash/BooPHF.h:795: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  795 | #pragma mark -
+BBHash/BooPHF.h:796: warning: ignoring '#pragma mark level' [-Wunknown-pragmas]
+  796 | #pragma mark level
+BBHash/BooPHF.h:829: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+  829 | #pragma mark -
+BBHash/BooPHF.h:830: warning: ignoring '#pragma mark mphf' [-Wunknown-pragmas]
+  830 | #pragma mark mphf
+BBHash/BooPHF.h:1530: warning: ignoring '#pragma mark ' [-Wunknown-pragmas]
+ 1530 | #pragma mark -
+BBHash/BooPHF.h:1531: warning: ignoring '#pragma mark threading' [-Wunknown-pragmas]
+ 1531 | #pragma mark threading
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/EValue.o src/EValue.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/MEMSeeder.o src/MEMSeeder.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/DNAString.o src/DNAString.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+BBHash/BooPHF.h:46:44: warning: 'template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator' is deprecated [-Wdeprecated-declarations]
+   46 |         class bfile_iterator : public std::iterator<std::forward_iterator_tag, basetype>{
+      |                                            ^~~~~~~~
+In file included from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/stl_algobase.h:65,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/deque:62,
+                 from /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/queue:62,
+                 from src/MinimizerSeeder.cpp:1:
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/gcc/x86_64-conda-linux-gnu/14.1.0/include/c++/bits/stl_iterator_base_types.h:127:34: note: declared here
+  127 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+BBHash/BooPHF.h: In member function 'void boomphf::Progress::finish_threaded()':
+BBHash/BooPHF.h:241:32: warning: unused variable 'rem' [-Wunused-variable]
+  241 |                         double rem = 0;
+      |                                ^~~
+BBHash/BooPHF.h: In instantiation of 'void boomphf::mphf<elem_t, Hasher_t>::setup() [with elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]':
+BBHash/BooPHF.h:901:4:   required from 'boomphf::mphf<elem_t, Hasher_t>::mphf(size_t, const Range&, int, double, bool, bool, float) [with Range = std::vector<long unsigned int>; elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>; size_t = long unsigned int]'
+  901 |                         setup();
+      |                         ^~~~~
+src/MinimizerSeeder.cpp:467:130:   required from here
+  467 |                                 buckets[thread].locator = new boomphf::mphf<uint64_t,KmerBucket::hasher_t>(locatorKeys.size(), locatorKeys, 1, 2, true, false);
+      |                                                                                                                                                              ^
+BBHash/BooPHF.h:1270:32: warning: unused variable 'sum_geom' [-Wunused-variable]
+ 1270 |                         double sum_geom =_gamma * ( 1.0 +  _proba_collision / (1.0 - _proba_collision));
+      |                                ^~~~~~~~
+BBHash/BooPHF.h: In instantiation of 'boomphf::bfile_iterator<basetype>::bfile_iterator(FILE*) [with basetype = long unsigned int; FILE = FILE]':
+BBHash/BooPHF.h:158:11:   required from 'boomphf::bfile_iterator<type_elem> boomphf::file_binary<type_elem>::begin() const [with type_elem = long unsigned int]'
+  158 |                         return bfile_iterator<type_elem>(_is);
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+BBHash/BooPHF.h:1415:110:   required from 'void boomphf::mphf<elem_t, Hasher_t>::processLevel(const Range&, int) [with Range = std::vector<long unsigned int>; elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]'
+ 1415 |                                 t_arg.it_p = std::static_pointer_cast<void>(std::make_shared<disklevel_it_type>(data_iterator_level.begin()));
+      |                                                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~^~
+BBHash/BooPHF.h:932:17:   required from 'boomphf::mphf<elem_t, Hasher_t>::mphf(size_t, const Range&, int, double, bool, bool, float) [with Range = std::vector<long unsigned int>; elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>; size_t = long unsigned int]'
+  932 |                                 processLevel(input_range,ii);
+      |                                 ~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+src/MinimizerSeeder.cpp:467:130:   required from here
+  467 |                                 buckets[thread].locator = new boomphf::mphf<uint64_t,KmerBucket::hasher_t>(locatorKeys.size(), locatorKeys, 1, 2, true, false);
+      |                                                                                                                                                              ^
+BBHash/BooPHF.h:74:29: warning: unused variable 'reso' [-Wunused-variable]
+   74 |                         int reso = fseek(_is,0,SEEK_SET);
+      |                             ^~~~
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/DiploidHeuristic.o src/DiploidHeuristic.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include
+src/DiploidHeuristic.cpp: In member function 'phmap::flat_hash_set<std::tuple<long unsigned int, int, int> > DiploidHeuristicSplitterOneK::getForbiddenNodes(std::string) const':
+src/DiploidHeuristic.cpp:317:33: warning: loop variable 'pos' creates a copy from type 'const std::pair<int, int>' [-Wrange-loop-construct]
+  317 |                 for (const auto pos : pair.second)
+      |                                 ^~~
+src/DiploidHeuristic.cpp:317:33: note: use reference type to prevent copying
+  317 |                 for (const auto pos : pair.second)
+      |                                 ^~~
+      |                                 &
+In member function 'uint64_t boomphf::XorshiftHashFunctors<Item, SingleHasher_t>::next(boomphf::hash_pair_t&) [with Item = long unsigned int; SingleHasher_t = boomphf::SingleHashFunctor<long unsigned int>]',
+    inlined from 'uint64_t boomphf::mphf<elem_t, Hasher_t>::getLevel(boomphf::hash_pair_t&, elem_t, int*, int, int) [with elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]' at BBHash/BooPHF.h:1323:29,
+    inlined from 'uint64_t boomphf::mphf<elem_t, Hasher_t>::lookup(elem_t) [with elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]' at BBHash/BooPHF.h:967:34:
+BBHash/BooPHF.h:483:89: warning: 'bbhash.std::array<long unsigned int, 2>::_M_elems[1]' may be used uninitialized [-Wmaybe-uninitialized]
+  483 |                         return ( s[ 1 ] = ( s1 ^ s0 ^ ( s1 >> 17 ) ^ ( s0 >> 26 ) ) ) + s0; // b, c
+      |                                                                                         ^~
+BBHash/BooPHF.h: In member function 'uint64_t boomphf::mphf<elem_t, Hasher_t>::lookup(elem_t) [with elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]':
+BBHash/BooPHF.h:966:37: note: 'bbhash.std::array<long unsigned int, 2>::_M_elems[1]' was declared here
+  966 |                         hash_pair_t bbhash;  int level;
+      |                                     ^~~~~~
+In member function 'uint64_t boomphf::XorshiftHashFunctors<Item, SingleHasher_t>::next(boomphf::hash_pair_t&) [with Item = long unsigned int; SingleHasher_t = boomphf::SingleHashFunctor<long unsigned int>]',
+    inlined from 'uint64_t boomphf::mphf<elem_t, Hasher_t>::getLevel(boomphf::hash_pair_t&, elem_t, int*, int, int) [with elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]' at BBHash/BooPHF.h:1323:29,
+    inlined from 'void boomphf::mphf<elem_t, Hasher_t>::pthread_processLevel(std::vector<_Tp>&, std::shared_ptr<_Yp>, std::shared_ptr<_Yp>, int) [with Iterator = boomphf::bfile_iterator<long unsigned int>; elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]' at BBHash/BooPHF.h:1061:15:
+BBHash/BooPHF.h:483:89: warning: 'bbhash.std::array<long unsigned int, 2>::_M_elems[1]' may be used uninitialized [-Wmaybe-uninitialized]
+  483 |                         return ( s[ 1 ] = ( s1 ^ s0 ^ ( s1 >> 17 ) ^ ( s0 >> 26 ) ) ) + s0; // b, c
+      |                                                                                         ^~
+BBHash/BooPHF.h: In member function 'void boomphf::mphf<elem_t, Hasher_t>::pthread_processLevel(std::vector<_Tp>&, std::shared_ptr<_Yp>, std::shared_ptr<_Yp>, int) [with Iterator = boomphf::bfile_iterator<long unsigned int>; elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]':
+BBHash/BooPHF.h:1056:53: note: 'bbhash.std::array<long unsigned int, 2>::_M_elems[1]' was declared here
+ 1056 |                                         hash_pair_t bbhash;  int level;
+      |                                                     ^~~~~~
+In member function 'uint64_t boomphf::XorshiftHashFunctors<Item, SingleHasher_t>::next(boomphf::hash_pair_t&) [with Item = long unsigned int; SingleHasher_t = boomphf::SingleHashFunctor<long unsigned int>]',
+    inlined from 'uint64_t boomphf::mphf<elem_t, Hasher_t>::getLevel(boomphf::hash_pair_t&, elem_t, int*, int, int) [with elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]' at BBHash/BooPHF.h:1323:29,
+    inlined from 'void boomphf::mphf<elem_t, Hasher_t>::pthread_processLevel(std::vector<_Tp>&, std::shared_ptr<_Yp>, std::shared_ptr<_Yp>, int) [with Iterator = __gnu_cxx::__normal_iterator<long unsigned int*, std::vector<long unsigned int> >; elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]' at BBHash/BooPHF.h:1061:15:
+BBHash/BooPHF.h:483:89: warning: 'bbhash.std::array<long unsigned int, 2>::_M_elems[1]' may be used uninitialized [-Wmaybe-uninitialized]
+  483 |                         return ( s[ 1 ] = ( s1 ^ s0 ^ ( s1 >> 17 ) ^ ( s0 >> 26 ) ) ) + s0; // b, c
+      |                                                                                         ^~
+BBHash/BooPHF.h: In member function 'void boomphf::mphf<elem_t, Hasher_t>::pthread_processLevel(std::vector<_Tp>&, std::shared_ptr<_Yp>, std::shared_ptr<_Yp>, int) [with Iterator = __gnu_cxx::__normal_iterator<long unsigned int*, std::vector<long unsigned int> >; elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]':
+BBHash/BooPHF.h:1056:53: note: 'bbhash.std::array<long unsigned int, 2>::_M_elems[1]' was declared here
+ 1056 |                                         hash_pair_t bbhash;  int level;
+      |                                                     ^~~~~~
+In member function 'uint64_t boomphf::XorshiftHashFunctors<Item, SingleHasher_t>::next(boomphf::hash_pair_t&) [with Item = long unsigned int; SingleHasher_t = boomphf::SingleHashFunctor<long unsigned int>]',
+    inlined from 'uint64_t boomphf::mphf<elem_t, Hasher_t>::getLevel(boomphf::hash_pair_t&, elem_t, int*, int, int) [with elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]' at BBHash/BooPHF.h:1323:29,
+    inlined from 'void boomphf::mphf<elem_t, Hasher_t>::pthread_processLevel(std::vector<_Tp>&, std::shared_ptr<_Yp>, std::shared_ptr<_Yp>, int) [with Iterator = __gnu_cxx::__normal_iterator<const long unsigned int*, std::vector<long unsigned int> >; elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]' at BBHash/BooPHF.h:1061:15:
+BBHash/BooPHF.h:483:89: warning: 'bbhash.std::array<long unsigned int, 2>::_M_elems[1]' may be used uninitialized [-Wmaybe-uninitialized]
+  483 |                         return ( s[ 1 ] = ( s1 ^ s0 ^ ( s1 >> 17 ) ^ ( s0 >> 26 ) ) ) + s0; // b, c
+      |                                                                                         ^~
+BBHash/BooPHF.h: In member function 'void boomphf::mphf<elem_t, Hasher_t>::pthread_processLevel(std::vector<_Tp>&, std::shared_ptr<_Yp>, std::shared_ptr<_Yp>, int) [with Iterator = __gnu_cxx::__normal_iterator<const long unsigned int*, std::vector<long unsigned int> >; elem_t = long unsigned int; Hasher_t = boomphf::SingleHashFunctor<long unsigned int>]':
+BBHash/BooPHF.h:1056:53: note: 'bbhash.std::array<long unsigned int, 2>::_M_elems[1]' was declared here
+ 1056 |                                         hash_pair_t bbhash;  int level;
+      |                                                     ^~~~~~
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -c -o obj/AlignerMain.o src/AlignerMain.cpp -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include -DVERSION="\"Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300\""
+In file included from src/AlignerMain.cpp:9:
+src/stream.hpp:58: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+   58 | #pragma omp critical (stream_out)
+src/stream.hpp:70: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+   70 | #pragma omp critical (stream_out)
+src/stream.hpp:153: warning: ignoring '#pragma omp parallel' [-Wunknown-pragmas]
+  153 | #pragma omp parallel shared(more_input, more_objects, objects, count, in, lambda, handle_count, raw_in, gzip_in, coded_in)
+src/stream.hpp:158: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  158 | #pragma omp critical (objects)
+src/stream.hpp:171: warning: ignoring '#pragma omp master' [-Wunknown-pragmas]
+  171 | #pragma omp master
+src/stream.hpp:186: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  186 | #pragma omp critical (objects)
+src/stream.hpp:196: warning: ignoring '#pragma omp critical' [-Wunknown-pragmas]
+  196 | #pragma omp critical (objects)
+/home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/bin/x86_64-conda-linux-gnu-c++ -o bin/GraphAligner obj/AlignerMain.o obj/GpuIndex.o obj/GpuMinimizer.o obj/Aligner.o obj/vg.pb.o obj/fastqloader.o obj/BigraphToDigraph.o obj/ThreadReadAssertion.o obj/AlignmentGraph.o obj/CommonUtils.o obj/GraphAlignerWrapper.o obj/GfaGraph.o obj/ReadCorrection.o obj/MinimizerSeeder.o obj/AlignmentSelection.o obj/EValue.o obj/MEMSeeder.o obj/DNAString.o obj/DiploidHeuristic.o MEMfinder/lib/memfinder.a -Wall -Wextra -std=c++17 -O3 -g -Iconcurrentqueue -IBBHash -Izstr/src -Iparallel-hashmap/parallel_hashmap/ `pkg-config --cflags protobuf` `pkg-config --cflags libsparsehash` -Wno-unused-parameter -IMEMfinder/src -I`jemalloc-config --includedir` -Icxxopts/include `pkg-config --cflags zlib`/bamtools  -I/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/include -Wl,-Bstatic -lm -lz `pkg-config --libs protobuf` -lsdsl -lbamtools -Wl,-Bdynamic -Wl,--as-needed -lpthread -pthread -static-libstdc++ -L`jemalloc-config --libdir` -Wl,-rpath,`jemalloc-config --libdir` -ljemalloc `jemalloc-config --libs` `pkg-config --libs libdivsufsort` `pkg-config --libs libdivsufsort64` /home/ubuntu/Masaüstü/moolut/.graphaligner-cuda-env/lib/libcudart_static.a -ldl -lrt -L/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/lib -Wl,-rpath,/home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/lib -lisal
+make: Leaving directory '/tmp/moolut-gpu-build.jo9Qw3XP'
+3c19cd8d6aeef706e75d6290cdb9f9217ed4dc7665da1ab2e8a0d220b70b05a9  GraphAligner.gpu
+1f4d703632861dcd968ad2fc0ef5adcbe3b01596387569062c7580d7741a83e7  source/Aligner.cpp
+3b54381837a7227425ea7b8a0a1050b863ab95df902db73875e94cfbab55bc6a  source/AlignmentGraph.cpp
+0e76ddca0917602c135c73ca630bd15f9fb4a816f5251bdaf7da16bf435b0ba3  source/AlignmentGraph.h
+0d41755cec2ba12463f3d0f6e487e65e79d5925d7f60a7fa86ae539dd8691ba5  source/BigraphToDigraph.cpp
+d7c26cf15079384e203f701e9080ca62e097aa81b4890b9daab90040e463436d  source/DNAString.h
+9645bdd88b2bdc98cf880ab0840fad72c522285c24f97289dea0781a6fcd6daf  source/GaGfaLoad.h
+c7b5dfa9278171b299eb758978c41fa41809f5b0efb972d8a7a0e46568d0130f  source/GaGraphBuild.h
+514a4adcb8a24ae1af50ec041132d820f2714bba3275b4d62688521694e677f7  source/GaIndexAlt.h
+02f869cf54dccb6939c495785e2534ae34f3660de207ed499ab645408597357f  source/GaIndexExtra.h
+2da203cbfc08b1ad53d8133e8e0f84476ce9107a1b0caea78a43503441922c7a  source/GaMinimizer.h
+f0c7ef5203cf12b77e38dcee812fa0bba21b14b5b9cd11aa6fcef42628b954a6  source/GaNvtx.h
+173b0af4f8780d9580602f42f0b552f0ac7c79c4a06817cad7ad540bae561844  source/GaTiming.h
+861a813e62588a900d60f20454ad28c1fa6f71f3aa9bcef39dc7ab759e8a23d9  source/GpuIndex.cu
+07686a0627a3c979287e3edf09f4a46451c1871f135cb0108819da4e9fb834c8  source/GpuIndex.h
+b94e8de26892a3d4c923b83d05e6d190d2d97895ae8d430a49da2b9ffd8cbe83  source/GpuMinimizer.cu
+69b75484b1c14ec3362580827de41781bf9bb126fbf00a319a3015540591fbe6  source/GpuMinimizer.h
+3ffe95c8125d090897e89aae356a40f6a71049e4d18b8b41bd3bb00fdad4996e  source/makefile
+ced1f5e1863d27d7e26dcdee2731323cbccf0b7965477ec3992e341cd60c30e5  source/MinimizerSeeder.cpp
+53f328b7f98c1cd2f1c09effbceeb10afcf3c854359874e3086610a7a9fd9ca8  scripts/build_gpu.sh
+1c488651f9caf0bea486aec51d7b1eaf8c0e0ea54a7a3f39ad75e6422dc55041  scripts/patch_gfaload.py
+f01102968acc62bb81c4b25754c6bdb34b935e7119b2a5b9b8474a9622fcc15e  scripts/patch_graphbuild.py
+319a848bfb5b8426bae527a03de549cb4ba148301d4ecd1976fcc1359e021e68  scripts/patch_indexextra.py
+631b68e3b518b4f9db96e7443426a3d915e0c666341fad52d7c5bb31057ed695  scripts/patch_minimizer.py
+25b9ad940008e86aebec9eb43bfe4c48de2973119ca64886ad18bba3261ac66d  patched-src.tar.gz
+b47a80a4750682033df4df10a1ecf70f4ad46cf21a8a52180219bf42a0c00bfa  BUILDINFO.txt
+	linux-vdso.so.1 (0x00007ffec4909000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007056bb02f000)
+	libjemalloc.so.2 => /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/libjemalloc.so.2 (0x00007056ba400000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007056ba719000)
+	libstdc++.so.6 => /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/libstdc++.so.6 (0x00007056ba21d000)
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007056bb02a000)
+	librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007056bb023000)
+	libisal.so.2 => /home/ubuntu/Masaüstü/moolut/benchmark/gpu/third_party/isa-l-2.30.0/lib/libisal.so.2 (0x00007056bafd1000)
+	libgcc_s.so.1 => /home/ubuntu/Masaüstü/moolut/.graphaligner-build-env/lib/libgcc_s.so.1 (0x00007056bafb2000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007056b9e00000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007056bb046000)

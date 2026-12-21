@@ -1,0 +1,17 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Starting chr22-384-all-t20-r03
+Finished chr22-384-all-t20-r03: 10.9 s, 2.35 GiB
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 51.4, 'generate_ms': 891.5, 'total_ms': 942.9}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=817 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=6745.5 idxb_full_sum=20 idxb_group_ms_sum=7993.0
+Starting chr22-1536-all-t20-r03
+Finished chr22-1536-all-t20-r03: 26.3 s, 2.34 GiB
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 20, 'records': 66391601, 'stream_ms': 50.0, 'generate_ms': 892.3, 'total_ms': 942.2}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=819 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=6874.0 idxb_full_sum=20 idxb_group_ms_sum=8112.9
+Starting full-339-p-physical-t08-r03
+Finished full-339-p-physical-t08-r03: 192.0 s, 29.94 GiB
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 8, 'records': 2195162877, 'stream_ms': 1124.6, 'generate_ms': 30197.9, 'total_ms': 31322.5}
+  index: verify_ok=0 gpuidx_batches_sum=8 gpuidx_device_used_peak_mib_max=10916 gpuidx_final_hash_keys_sum=8 gpuidx_full_sum=8 gpuidx_gpu_total_ms_sum=97035.7 idxb_full_sum=8 idxb_group_ms_sum=107834.9
+Starting full-339-all-t20-r03
+Finished full-339-all-t20-r03: 178.8 s, 32.92 GiB
+  minimizer: verify_ok=0 order_ok=0 {'mode': 'cpu', 'buckets': 20, 'records': 2195162877, 'stream_ms': 1048.4, 'generate_ms': 25545.3, 'total_ms': 26593.7}
+  index: verify_ok=0 gpuidx_batches_sum=20 gpuidx_device_used_peak_mib_max=5814 gpuidx_final_hash_keys_sum=0 gpuidx_full_sum=20 gpuidx_gpu_total_ms_sum=219390.2 idxb_full_sum=20 idxb_group_ms_sum=246892.7

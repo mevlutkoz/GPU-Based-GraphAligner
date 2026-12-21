@@ -1,0 +1,7 @@
+=== binaries runs/gpu-build-g8n/GraphAligner.gpu runs/gpu-build-g8n-native/GraphAligner.gpu output runs/gpu-verify/post-g8-tests/script-failpaths/matrix-badmatrix matrix runs/gpu-verify/post-g8-tests/script-failpaths/bad_matrix.json 2026-12-21T19:15:34+03:00
+=== rep 1 order: M7n M7 19:15:34
+pcie_check 19:15:35 h2d_best_gbps=24.11
+M7n r1 rc=1 seconds=0 19:15:35
+pcie_check 19:15:35 h2d_best_gbps=24.31
+M7 r1 rc=1 seconds=0 19:15:35
+=== done 19:15:35 failed: M7n/r1(rc=1) M7/r1(rc=1)

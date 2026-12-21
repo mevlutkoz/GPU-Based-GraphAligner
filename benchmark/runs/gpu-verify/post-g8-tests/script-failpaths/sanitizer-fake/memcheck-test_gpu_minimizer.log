@@ -1,0 +1,3 @@
+========= COMPUTE-SANITIZER
+FAILED (2 failures)
+========= Error: Target application terminated before first instrumented API call

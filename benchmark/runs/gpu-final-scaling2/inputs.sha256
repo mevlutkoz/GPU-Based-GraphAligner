@@ -1,0 +1,4 @@
+3c19cd8d6aeef706e75d6290cdb9f9217ed4dc7665da1ab2e8a0d220b70b05a9  runs/gpu-build-g8n/GraphAligner.gpu
+b66b1d8a9eb1889598da3a237586bf460a17c045e3f6c36e6cd850e7bcebff7a  runs/gpu-build-g8n-native/GraphAligner.gpu
+c19f736c32b5ae101ecb11dfa00449970114e056865cedea604fd45c12e45d7a  gpu/matrices/final_scaling.json
+399bcc65bb72d986434c2d3b6933fd2b45c1e68e1d01f589c3d7a9771a132846  gpu/run_final_matrix.sh

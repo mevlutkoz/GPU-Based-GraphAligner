@@ -1,0 +1,207 @@
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+GraphAligner Branch master commit 3c048f29519e9818640332dc5d93b721b4e8547b 2025-07-25 14:29:37 +0300
+Load graph from hprc-v2.0-mc-chm13.sv.gfa.gz
+GFALOADFAST file=hprc-v2.0-mc-chm13.sv.gfa.gz gzip=1 threads=20 encoders=18 bytes=4027036900 chunks=61 s_lines=1350064 l_lines=1987038 nodes=1350064 edges=3974076 inflate_ms=2749.7 parse_ms=1869.5 queue_wait_ms=1920.2 encode_tail_ms=0.0 move_ms=23.8 finish_ms=479.8 total_ms=4293.7
+GBUILD gg_load_gfa ms=4464.6
+Build alignment graph
+GBUILD gb_breakpoints ms=188.2
+GBUILDFAST threads=20 bigraph_nodes=2700128 intermediates=2700136 normal_dinodes=121229790 ambiguous_dinodes=87366 count_ms=60.3 size_ms=547.5 fill_ms=215.1 total_ms=839.0
+GBUILD gb_add_nodes ms=842.4
+GBUILD gb_add_edges ms=445.6
+GBUILD fin_asserts_pre ms=77.4
+GBUILD fin_renumber_ambiguous ms=982.0
+GBUILD fin_dinode_mapping ms=9.6
+GBUILD fin_component_order ms=257.3
+GBUILD fc_tips ms=507.9
+GBUILD fc_cycles ms=68.7
+GBUILD fc_bubbles_parallel ms=115.8
+GBUILD fc_bubbles_merge ms=59.0
+GBUILD fc_tip_merges ms=41.5
+GBUILD fc_approx_pos ms=115.5
+GBUILDCHAINS bubbles=494773 tip_chainers=899738 threads=20
+GBUILD fin_find_chains ms=1228.8
+GBUILD fin_sparsen_components ms=326.0
+GBUILD fin_replace_edges ms=675.7
+GBUILD fin_asserts_post ms=299.4
+GBUILD gb_finalize ms=3856.2
+GBUILD gg_build_from_gfa ms=5383.7
+GBUILD gg_get_graph_total ms=9916.4
+Build minimizer seeder from the graph
+INDEXEXTRA node_offsets threads=20 dinodes=121317156 keys=2700128 parallel_ms=195.5 total_ms=352.5
+GAINDEX mode=gpu verify=0 buckets=20
+==PROF== Connected to process 25461 (/home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-build-prof-g8n/GraphAligner.gpu)
+GPUIDX init device="NVIDIA GeForce RTX 3060" cc=8.6 total_mib=11909 used_mib_after_context=425 pipeline=full cache=1 upload=sync init_ms=494.073
+MINSTREAM nodes=2700128 positions=7670395074 invalid=8291210 slots=121317156 bytes=4921183064 build_ms=1056.7 zero_ms=250.3 zero=parallel
+GPUMIN chunks=33 chunk_records=67108837 records=2195162877 h2d_ms=495.0 count_ms=604.5 alloc_ms=0.9 plan_ms=226.1 gen_ms=1683.8 partition_ms=42.0 pack_ms=148.7 d2h_ms=74.0 merge_ms=1742.4 free_ms=95.3 total_ms=3379.5 h2d_bytes=4921183064 d2h_bytes=17286917840 device_used_peak_mib=8246 overlap=1 event_upload_ms=494.8 event_count_ms=599.3 event_gen_ms=277.5 event_partition_ms=163.6 event_pack_ms=185.2 event_d2h_ms=1561.0 gpu_window_ms=3254.7 gpu_busy_ms=3013.1 gpu_idle_ms=241.7 copy_compute_overlap_ms=268.3 process_peak_mib=7797.2 pinned_mib=1008.0 malloc_ms=214.0 retries=0 kernel=2 dest=1
+MINGEN mode=gpu buckets=20 records=2195162877 stream_ms=1056.7 generate_ms=3380.5 total_ms=4437.2
+GAINDEX prepare_slots=2
+==PROF== Profiling "unpackKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "unpackKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "unpackKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceRadixSortHistogramKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceRadixSortExclusiveSumKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceRadixSortOnesweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceRadixSortOnesweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceRadixSortOnesweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceRadixSortOnesweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "iotaKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceSelectSweepKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "popcountKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "levelTotalKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfInsertKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "andNotKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "mphfClassifyKernel": 0%....50%....100% - 40 passes
+==PROF== Profiling "DeviceCompactInitKernel": 0%....50%....100% - 40 passes
+==PROF== Trying to shutdown target application
+==WARNING== Failed to import the following source files:
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/crt/math_functions.hpp
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/crt/sm_70_rt.hpp
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_radix_sort_histogram.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_radix_sort_onesweep.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_reduce_by_key.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/agent_select_if.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/agent/single_pass_scan_operators.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_discontinuity.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_exchange.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_load.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_radix_rank.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_radix_sort.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_raking_layout.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/block_store.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/radix_rank_sort_operations.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/specializations/block_scan_raking.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/block/specializations/block_scan_warp_scans.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/detail/array_utils.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/detail/strong_load.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/detail/strong_store.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/detail/uninitialized_copy.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/device/dispatch/dispatch_radix_sort.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/device/dispatch/dispatch_reduce_by_key.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/device/dispatch/dispatch_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/device/dispatch/dispatch_select_if.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/iterator/cache_modified_input_iterator.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_load.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_operators.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_reduce.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/thread/thread_store.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/util_device.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/util_ptx.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/util_type.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/warp/specializations/warp_reduce_shfl.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/warp/specializations/warp_scan_shfl.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/warp/warp_reduce.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cub/warp/warp_scan.cuh
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cuda/__cmath/ceil_div.h
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cuda/__ptx/instructions/generated/get_sreg.h
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/cuda/std/__functional/operations.h
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/device_atomic_functions.hpp
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/sm_30_intrinsics.hpp
+==WARNING==  /home/ubuntu/Masa/303/274st/303/274/moolut/.graphaligner-cuda-env/targets/x86_64-linux/include/sm_32_atomic_functions.hpp
+==PROF== Report: /home/ubuntu/Masaüstü/moolut/benchmark/runs/gpu-profile/ncu-g8n-index/profile.ncu-rep
+ncu exit status 0 (non-zero expected after --kill) seconds=1539

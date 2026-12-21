@@ -1,0 +1,7 @@
+duration column unit: ns (converted to ms)
+id | kernel | dur_ms | mem% | dram% | sm% | occ% | theo% | regs | thr/warp | l2hit% | bankconf
+0 | void stripedKernel<15, 20, 0> | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | n/a | n/a | n/a | 0.0 | n/a | INVALID (no duration)
+
+per kernel (duration-weighted means over valid launches; n/a = no valid value)
+kernel | launches | invalid | total_ms | mem% | dram% | sm% | occ% | theo% | regs | thr/warp | l2hit% | bankconf
+void stripedKernel<15, 20, 0> | 1 | 1 | 0.00 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a

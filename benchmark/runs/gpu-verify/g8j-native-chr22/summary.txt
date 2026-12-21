@@ -1,0 +1,1 @@
+allverify run_rc=0 gaf_exact_rc=0 ok_lines=66 fail_lines=0 seconds=31 args=[--mode gpu --verify --minimizer-mode gpu --minimizer-verify --graphbuild-mode cpu --graphbuild-verify --gfaload-mode fast --gfaload-verify --indexextra-mode fast --indexextra-verify]

@@ -1,0 +1,4 @@
+bad matrix exit=1
+missing binary exit=2 binary missing: runs/gpu-verify/post-g8-tests/script-failpaths/nonexistent runs/gpu-build-g8n-native/GraphAligner.gpu
+fake sanitizer exit=1
+fake2 sanitizer exit=1

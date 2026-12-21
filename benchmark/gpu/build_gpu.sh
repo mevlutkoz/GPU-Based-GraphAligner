@@ -55,6 +55,15 @@ if [[ "${NO_JEMALLOC:-0}" == 1 ]]; then
     extra_make+=("JEMALLOCFLAGS=" "GA_EXTRA_CPPFLAGS=-DGA_NVTX -I$nvtx_include")
     nvcc_flags="$nvcc_flags -DGA_NVTX -I$nvtx_include"
 fi
+# G8 (G): optional extra host compiler flags for every C++ object (e.g. GA_CXX_EXTRA="-march=native -ffp-contract=off").
+# Recorded in BUILDINFO.txt (make_extra). Empty by default: the measured binaries use the upstream flags.
+if [[ -n "${GA_CXX_EXTRA:-}" ]]; then
+    if [[ "${NO_JEMALLOC:-0}" == 1 ]]; then
+        extra_make=("JEMALLOCFLAGS=" "GA_EXTRA_CPPFLAGS=-DGA_NVTX -I$nvtx_include $GA_CXX_EXTRA")
+    else
+        extra_make+=("GA_EXTRA_CPPFLAGS=$GA_CXX_EXTRA")
+    fi
+fi
 # G8 (F6): every object is compiled from the patched sources in the fresh staging directory. Before G8, AlignerMain.o was
 # taken from the upstream build (-o obj/AlignerMain.o); the patched headers only add a friend declaration and inline
 # accessors, so it was not stale in practice, but a clean build removes the question. The upstream objects stay
