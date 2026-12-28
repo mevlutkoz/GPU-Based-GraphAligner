@@ -185,6 +185,7 @@ All other options are those of [GraphAligner](https://github.com/maickrau/GraphA
 
 - **Give all reads in one run.** Graph and index are built again in every run, so ten small runs cost that time ten times.
 - **Use `-x vg` for the full speedup.** It is the only preset that was timed. Options the GPU code does not support (`-x dbg`, a bandwidth `-b` other than 10, `--tangle-effort`) still work, but alignment then runs on the CPU; with `-x dbg` minimizer generation does too.
+- **With `--tangle-effort` (`-C`) the original program itself is not repeatable:** in our test on chr22 with `-C 5000`, six runs of the original gave several different outputs (a few of 2,816 records). An exact comparison is therefore not meaningful with this option. `-x dbg` and `-b 15` gave outputs identical to the original (chr22 graph, 384 reads).
 - **Small jobs gain less.** With a small graph and few short reads there is little to accelerate. The GPU helps most with long reads on large graphs.
 - **Was the GPU used?** The program prints a line starting with `GPUDPHOST on_gpu=`; the number is the count of alignment jobs done on the GPU. `GPUDP not used:` gives the reason when it was not.
 - **Less GPU memory:** the program lowers the number of simultaneous GPU jobs by itself when they do not fit, and otherwise falls back to the CPU. To set it yourself: `GA_ALIGN_GPU=200 benchmark/graphaligner-gpu.sh ...`; `GA_ALIGN_GPU=0` aligns on the CPU only. Cards with less than 12 GB were not tested.
