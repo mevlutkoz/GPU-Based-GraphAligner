@@ -165,9 +165,9 @@ def new_sheets(wb, v, eq, n):
     for c, (lab, val) in enumerate((("Önce: orijinal program (sn)", a), ("Sonra: son sürüm (sn)", b), ("Hızlanma (kat)", a / b)), 2):
         ws.cell(row=4, column=c, value=lab).font = BOLD
         ws.cell(row=4, column=c).alignment = WRAP
-        x = ws.cell(row=5, column=c, value=f(val, 1))
-        x.font, x.fill, x.number_format = BIG, KEYFILL, "0.0"
-    ws.row_dimensions[4].height = 30
+        x = ws.cell(row=5, column=c, value=f(val, 1 if c == 4 else 2))
+        x.font, x.fill, x.number_format = BIG, KEYFILL, "0.0" if c == 4 else "0.00"
+    ws.row_dimensions[4].height = ws.row_dimensions[5].height = 32
     ws.cell(row=5, column=1, value="Bütün kromozomlardan rastgele 4.000 okuma, toplam süre").font = BOLD
     r = 7
     ws.cell(row=r, column=1, value="Toplam süre, üç girdi").font = H2

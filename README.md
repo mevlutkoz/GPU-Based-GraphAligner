@@ -133,7 +133,16 @@ python3 benchmark/compare_versions.py --workload chr22 --output compare-chr22
 Output on the test machine:
 
 ```
-@@CHR22@@
+chr22: 1536 reads, 20 threads, median of 1
+
+Stage           Original (s)   Final (s)   Speedup
+Load graph              0.63        0.22      2.9x
+Build graph             2.51        0.14     18.0x
+Build index             3.74        1.00      3.7x
+Align reads            21.11        7.86      2.7x
+TOTAL                  28.01        9.33      3.0x
+
+Output identical to the original: yes (13099 records, 2/2 files)
 ```
 
 ### 4. Full human graph
