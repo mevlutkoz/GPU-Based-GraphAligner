@@ -1,5 +1,7 @@
 # GraphAligner CPU benchmark raporu
 
+> Bu belge hizalama hızlandırılmadan önceki durumu (1. bölüm) anlatır. Güncel toplam sonuçlar: [`G9_FINAL_RAPOR.md`](G9_FINAL_RAPOR.md).
+
 4 Aralık 2026 güncellemesi. Bu çalışma, GraphAligner'ın CPU'da iş parçacığı sayısına göre ölçeklenmesini ve sürenin hangi aşamalarda harcandığını ölçer. Sonuçlar, aynı girdiler ve ayarlarla çalıştırılacak CUDA sürümü için performans ve çıktı referansıdır.
 
 Toplam **121 CPU zamanlama koşusu** arşivlendi: ana seri 29, chr22 doğrulama 6, tam grafik tekrarı 6, kontrollü 67, tam grafik ölçekleme tamamlaması 12 (cpu-full-gaps) ve GNU time çapraz kontrolü 1 (ilk 120'si `runs/cpu-*/trials.csv` satırı). Ek olarak A0 profili için 6 koşu (t8, t12, t20); hepsi birlikte 127. (G8 F4 düzeltmesi: önceki metin 127'yi yalnız zamanlama koşusu olarak veriyordu.) Tam grafikte 20 çalışanla üç tekrarın medyanı 350,36 saniye; 4 → 20 çalışan hızlanma 2,05×. 1.536 okumalık chr22 deneyinde hizalama en uzun aşamaydı. [Tam grafik ham ölçümleri](runs/cpu-full-postreboot/trials.csv) · [Chr22 ham ölçümleri](runs/cpu-postreboot/trials.csv) · [Kontrollü seri](runs/cpu-controlled/trials.csv) · [Tam grafik ölçekleme tamamlaması](runs/cpu-full-gaps/trials.csv)

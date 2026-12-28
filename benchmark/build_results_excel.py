@@ -295,7 +295,7 @@ def main():
     ws = wb.create_sheet("1. bölüm adım adım")
     ws["A1"] = "1. bölümde her adımın katkısı (tam grafik, 339 okuma; hizalama hızlandırılmadan önce)"
     ws["A1"].font = TITLE
-    ws["A2"] = "Her satır bir öncekinin üstüne bir adım ekliyor. Hepsi aynı programla (M7n aynı kaynağın -march=native derlemesi), ortam değişkeniyle seçilen kiplerle ölçüldü."
+    ws["A2"] = "M3–M7 sırayla birer adım ekler (M3, M1'in üstüne). M2 ayrı bir denemedir: GPU olmadan bütün CPU iyileştirmeleri. M7n, M7'nin -march=native derlemesidir. Bu sayfa 19–21 Aralık serilerinden; 'Özet' 28 Aralık serilerinden. Bu yüzden aynı ölçümün süreleri birkaç saniye farklı."
     ws["A2"].font = NOTE
     header(ws, 4, ["Kip", "Açıklama", "20 iş p. (sn)", "Hızlanma", "8 iş p. (sn)", "Hızlanma", "Tekrar (8 iş p.)"], [7, 58, 13, 11, 13, 11, 14])
     data = []
@@ -368,6 +368,7 @@ def main():
     ws = wb.create_sheet("1. bölüm ölçekleme")
     ws["A1"] = "1. bölümün sonundaki sürüm: iş parçacığı sayısına ve iş yüküne göre (hizalama hızlandırılmadan önce)"
     ws["A1"].font = TITLE
+    ws["A2"], ws["A2"].font = "Bu sayfa 19–21 Aralık serilerinden; 'Özet' 28 Aralık serilerinden. Bu yüzden aynı ölçümün süreleri birkaç saniye farklı.", NOTE
     header(ws, 3, ["İş yükü", "İş parçacığı", "1. bölüm sonu (sn)", "Orijinal (sn)", "Hızlanma", "Orijinalin kaynağı", "Not"], [30, 12, 14, 14, 11, 26, 60])
     data = []
     for w, t in (("full-339", 4), ("full-339", 8), ("full-339", 12), ("full-339", 16), ("full-339", 20), ("full-1536", 20)):
@@ -384,7 +385,7 @@ def main():
     for w, lab in (("chr22-384", "Yalnız chr22 grafiği + chr22'den 384 okuma"), ("chr22-1536", "Yalnız chr22 grafiği + chr22'den 1.536 okuma")):
         x, o = main_(w, 20, "M7"), main_(w, 20, "M1")
         data.append([lab, 20, f(x["wall_s_med"]), f(o["wall_s_med"]), f(x["speedup_vs_m1"]), "aynı seri", "Küçük grafik: indeks zaten kısa, hizalama baskın"])
-    data.append(["Tam grafik + bütün kromozomlardan " + f"{gman['reads']:,}".replace(",", ".") + " okuma", 20, f(gm7["wall_s_med"]), f(gm1["wall_s_med"]), f(gm7["speedup_vs_m1"]), "aynı seri", "Bütün kromozomlardan rastgele örnek"])
+    data.append(["Tam grafik + bütün kromozomlardan " + f"{gman['reads']:,}".replace(",", ".") + " okuma", 20, f(gm7["wall_s_med"]), f(gm1["wall_s_med"]), f(gm7["speedup_vs_m1"]), "aynı seri", "Bütün kromozomlardan rastgele örnek (2 tekrar)"])
     end = rows(ws, 4, data, bold_first=True)
     note(ws, end, "'CPU arşivi': orijinal programın farklı günde, aynı makinede ölçülen serisi (runs/cpu-full-postreboot, runs/cpu-full-gaps). Aynı seride ölçülen orijinalin arşive göre farkı: " + ", ".join(
         f"t{tt} %{tr((float(main_('full-339', tt, 'M1')['wall_s_med']) / arch[('full-339', tt)] - 1) * 100, 1)}" for tt in (8, 20)) + ".", 7)
@@ -407,7 +408,7 @@ def main():
         ["1. bölüm: ölçüme giren koşular", f"Son matris ve ölçekleme: {ok}/{len(runs_final)} koşu bütün kontrollerden geçti (reddedilenlerin çoğu ekran kartı PCIe bağlantısının düştüğü koşular, yeniden ölçüldü). Genom geneli örnek: {g_ok}/{len(gruns)}."],
         ["1. bölüm: aşama içi doğrulama", "Her GPU / hızlı yolun bir doğrulama anahtarı var; açıkken aynı iş orijinal yolla da yapılıp karşılaştırılıyor. Tam grafikte 66 kontrolün 66'sı OK."],
         ["GPU kod kontrolleri", "Birim testleri, compute-sanitizer (bellek, yarış, ilklendirme, senkronizasyon: 0 hata), boş kova testi, sentetik grafik testi, mutasyon testleri."],
-        ["Bağımsız kontrol", "Sayılar ve doğrulamalar ayrı bir inceleme tarafından ham dosyalardan yeniden hesaplandı."],
+        ["Yeniden hesap", "Sayılar ayrı betiklerle ham dosyalardan yeniden hesaplandı."],
     ]
     end = rows(ws, 4, data, bold_first=True)
     for rr in range(4, end):
@@ -421,7 +422,7 @@ def main():
     header(ws, 3, ["Terim", "Anlamı"], [30, 110])
     data = [[k, v] for k, v in MODE_TEXT.items()] + [
         ["İş parçacığı", "GraphAligner'a verilen -t değeri (makine: i7-12700F, 20 mantıksal çekirdek; GPU: RTX 3060 12 GB)."],
-        ["Süre", "Duvar saati (programın başından sonuna geçen gerçek süre); 3 tekrarın medyanı."],
+        ["Süre", "Duvar saati (programın başından sonuna geçen gerçek süre); 3 tekrarın medyanı (1. bölüm sayfalarında 2 tekrar olan satırlar belirtildi)."],
         ["Hızlanma", "Orijinal sürenin yeni süreye oranı."],
         ["İndeks", "Okumaları grafiğe tohumlamak için minimizer tablosunun kurulması (grafik başına bir kez)."],
         ["Hizalama (DP)", "Her okumanın grafikte dinamik programlamayla hizalanması (okuma sayısıyla büyür)."],

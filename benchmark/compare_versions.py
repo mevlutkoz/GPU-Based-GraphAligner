@@ -57,10 +57,13 @@ def main():
             text = log.read_text(errors="replace")
             if kind == "final" and not re.search(r"^GPUDPHOST on_gpu=[1-9]", text, re.M):
                 sys.exit(f"GPU alignment did not run, see {log}")
+            slow = re.search(r"^.*(?:(?:GPUIDX|GPUMIN|MINGEN) (?:fallback|degraded)|GAINDEX.*fallback=|GPUDP error).*$", text, re.M) if kind == "final" else None
+            if slow:
+                print(f"  WARNING: part of the GPU work fell back to a slower path, the time is not representative: {slow.group(0)[:160]}")
             print(f"  {r['wall_s']:.2f} s")
             results[kind].append(r)
             gafs.append((gaf, sorted(gaf.read_bytes().splitlines())))
-    same = [rows == gafs[0][1] for _, rows in gafs]
+    same = [bool(rows) and rows == gafs[0][1] for _, rows in gafs]
 
     med = lambda kind, f: statistics.median(f(r) for r in results[kind])
     lines = [(NAMES[p_], *(med(k, lambda r: r["phases"][p_]["wall_s"]) for k in results)) for p_ in PHASES]

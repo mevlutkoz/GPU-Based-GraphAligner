@@ -90,8 +90,8 @@ All commands run from the repository root.
 
 ### 1. Requirements
 
-- Linux x86-64, a CPU with AVX2, Python ≥ 3.10, git, [mamba](https://github.com/conda-forge/miniforge) (or replace `mamba` with `conda`). The compilers and the CUDA toolkit are installed into the project folder by the commands below.
-- An NVIDIA GPU with 12 GB of memory and a driver that supports CUDA 12.9. Only an RTX 3060 (driver 595) was tested. The build targets Ampere (`sm_86`); for another generation change `-arch=sm_86` in `benchmark/gpu/build_gpu.sh`.
+- Linux x86-64, a CPU with AVX2, Python ≥ 3.10, git, [mamba](https://github.com/conda-forge/miniforge) (with plain conda, use `conda env create --prefix "$PWD/.graphaligner-build-env" --file GraphAligner/CondaEnvironment_linux.yml` for the first environment and `conda create` for the second; not tested). The compilers and the CUDA toolkit are installed into the project folder by the commands below.
+- An NVIDIA GPU with 12 GB of memory and a driver that supports CUDA 12.9. Only an RTX 3060 (driver 595) was tested. The build targets the RTX 30 series (`sm_86`); for another generation see "Use it with your own data".
 - Memory: 48 GB of RAM for the full graph (peak 30.2 GiB); the chr22 test peaks at 6.4 GiB.
 
 ### 2. Build
@@ -161,19 +161,43 @@ python3 benchmark/compare_versions.py --workload reads339 --output compare-339
 
 `--reps 3` repeats the measurement and prints medians; `--threads N` sets the number of threads (default: all). Do not run other heavy programs at the same time. The GAF files and logs are written to the `--output` directory, which must not exist yet.
 
-### 5. Your own data
+If the comparison ever says NO, repeat it first: the original program itself is not fully deterministic. In one of our earlier CPU runs it placed 1 of 13,099 records on another path with the same score. `compare_gaf.py` shows which records differ.
+
+## Use it with your own data
+
+Install and build once (steps 1 and 2 above). Then use `benchmark/graphaligner-gpu.sh` in place of `GraphAligner`: it switches every accelerated path on and passes all options through.
 
 ```bash
-GA_INDEX_MODE=gpu GA_MINIMIZER_MODE=gpu GA_GRAPHBUILD_MODE=cpu \
-GA_GFALOAD_MODE=fast GA_INDEXEXTRA_MODE=fast \
-GA_ALIGN_MODE=fast GA_ALIGN_NODE=fast GA_ALIGN_GPU=448 \
-  benchmark/runs/gpu-build-local/GraphAligner.gpu \
-  -g graph.gfa -f reads.fa.gz -a output.gaf -x vg -t 20
+benchmark/graphaligner-gpu.sh -g graph.gfa.gz -f reads.fastq.gz -a output.gaf -x vg -t 20
 ```
 
-The command-line options are those of GraphAligner. **All accelerated paths are off by default:** without the `GA_*` variables the program runs the original code. `GA_ALIGN_GPU` is the number of jobs aligned on the GPU at the same time; 448 was used in all measurements. Only `-x vg` was measured.
+| Option | Meaning | Accepted |
+|---|---|---|
+| `-g` | the graph | `.gfa`, `.gfa.gz`, `.vg` (faster loading only for GFA) |
+| `-f` | the reads; several files: `-f a.fq.gz -f b.fq.gz` | `.fa`, `.fasta`, `.fq`, `.fastq`, each also `.gz`; `.bam`, `.sam` |
+| `-a` | the output file | `.gaf`, `.gam`, `.json` |
+| `-x` | preset: `vg` for variation / pangenome graphs, `dbg` for de Bruijn graphs | see below |
+| `-t` | number of threads | usually all threads of the CPU |
 
-To compare two outputs: `python3 benchmark/compare_gaf.py original.gaf output.gaf --require-exact`.
+All other options are those of [GraphAligner](https://github.com/maickrau/GraphAligner#parameters) (`benchmark/graphaligner-gpu.sh --help`).
+
+**Good to know**
+
+- **Give all reads in one run.** Graph and index are built again in every run, so ten small runs cost that time ten times.
+- **Use `-x vg` for the full speedup.** It is the only preset that was timed. Options the GPU code does not support (`-x dbg`, a bandwidth `-b` other than 10, `--tangle-effort`) still work, but alignment then runs on the CPU; with `-x dbg` minimizer generation does too.
+- **Small jobs gain less.** With a small graph and few short reads there is little to accelerate. The GPU helps most with long reads on large graphs.
+- **Was the GPU used?** The program prints a line starting with `GPUDPHOST on_gpu=`; the number is the count of alignment jobs done on the GPU. `GPUDP not used:` gives the reason when it was not.
+- **Less GPU memory:** the program lowers the number of simultaneous GPU jobs by itself when they do not fit, and otherwise falls back to the CPU. To set it yourself: `GA_ALIGN_GPU=200 benchmark/graphaligner-gpu.sh ...`; `GA_ALIGN_GPU=0` aligns on the CPU only. Cards with less than 12 GB were not tested.
+- **Check your own result** against the original program:
+
+```bash
+GraphAligner/bin/GraphAligner -g graph.gfa.gz -f reads.fastq.gz -a original.gaf -x vg -t 20
+python3 benchmark/compare_gaf.py original.gaf output.gaf --require-exact && echo identical
+```
+
+**Another NVIDIA GPU:** build with its architecture, for example RTX 40 series: `GA_CUDA_ARCH=sm_89` in front of the last build command. Only `sm_86` (RTX 30 series) was tested.
+
+**Another computer:** `-march=native` builds for the CPU of the machine that compiles. Build again on each machine instead of copying the program.
 
 ## What was measured
 
@@ -213,10 +237,10 @@ The CRAM is only needed to re-extract the read sets (`prepare_inputs.py`, `prepa
 ## Correctness
 
 - **Final version:** all 45 runs of the two final series (original, part 1, new CPU code, GPU; 3 inputs) produced the same records as the original program.
-- **Alignment on the GPU:** in separate verification runs the complete alignment tables of the GPU were compared with those of the CPU: 494.7 M nodes (4,000 reads), 38.0 M (chr22) and 35.4 M (339 reads), 0 differences. Of 22 deliberately broken versions the tests caught 19; the other 3 do not change the result according to code review.
+- **Alignment on the GPU:** in separate verification runs the complete alignment tables of the GPU were compared with those of the CPU: 494.7 M nodes (4,000 reads), 38.0 M (chr22) and 35.4 M (339 reads), 0 differences. Of 22 deliberately broken versions (tested on a build before the final one) the tests caught 19; the other 3 do not change the result according to code review.
 - **Part 1:** every accelerated path has a switch (`GA_*_VERIFY=1`) that also does the work the original way and compares; on the full graph 66 of 66 checks pass. Unit tests and compute-sanitizer: 0 errors.
 - **GPU errors:** with simulated CUDA errors the alignment jobs return to the CPU and the output is still identical (chr22 and 339 reads).
-- **Independent check:** all numbers were recomputed from the raw files in a separate review (`benchmark/runs/gpu-verify/*review*`).
+- **Recomputed:** the published numbers were recalculated from the raw files with separate scripts (`benchmark/runs/gpu-verify/*review*`).
 
 ## Limitations
 
@@ -254,6 +278,7 @@ The CRAM is only needed to re-extract the read sets (`prepare_inputs.py`, `prepa
 benchmark/
   compare_versions.py   runs the original and the final version and prints before/after
   compare_gaf.py        compares two outputs
+  graphaligner-gpu.sh   the accelerated program, for your own data
   *.py                  CPU runs, aggregation, Excel generation, input preparation
   inputs/               chr22 graph, reads, manifests (SHA-256)
   profile/              profiling of the original program

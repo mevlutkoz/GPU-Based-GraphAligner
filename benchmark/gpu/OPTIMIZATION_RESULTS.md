@@ -1,5 +1,7 @@
 # Optimizasyon sonuçları (G8)
 
+> Bu belge hizalama hızlandırılmadan önceki durumu (1. bölüm) anlatır. Güncel toplam sonuçlar: [`G9_FINAL_RAPOR.md`](../G9_FINAL_RAPOR.md).
+
 Her adım için: neden (profil kanıtı), ne yapıldı, ölçülen sonuç, doğrulama, karar. Değerlendirme serileri (assess)
 tam grafik full-339, t20, doğrulama kapalı, kipler/ikililer iç içe, 3 tekrar; medyan ve [min–max] verilir. Sayılar
 ilgili serinin `assess_summary.csv` dosyasından (bağımsız yeniden sayım: `runs/gpu-verify/g8hl-review/REVIEW.md`).

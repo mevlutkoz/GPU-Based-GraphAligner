@@ -43,7 +43,8 @@ export CPLUS_INCLUDE_PATH="$prefix/include:$prefix/include/bamtools"
 export LIBRARY_PATH="$prefix/lib"
 compiler="$prefix/bin/x86_64-conda-linux-gnu-c++"
 nvcc="$cuda/bin/nvcc"
-nvcc_flags="-O3 -std=c++17 -arch=sm_86 -lineinfo -ccbin $cuda/bin/x86_64-conda-linux-gnu-g++"
+# GA_CUDA_ARCH: GPU generation, e.g. sm_89 for RTX 40 (default: sm_86, RTX 30; the only one tested)
+nvcc_flags="-O3 -std=c++17 -arch=${GA_CUDA_ARCH:-sm_86} -lineinfo -ccbin $cuda/bin/x86_64-conda-linux-gnu-g++"
 git -C "$upstream" rev-parse HEAD
 git -C "$upstream" status --short
 "$compiler" --version | head -1

@@ -1,6 +1,6 @@
 # Yeniden üretim (G8 sonu)
 
-> **Son sürüm (G9, hizalama dahil):** derleme, tek komutluk önce/sonra karşılaştırması ve bütün ortam değişkenleri [README.md](../../README.md) "Try it yourself" bölümünde. Hizalama kodu için derleme `GA_CXX_EXTRA="-DNDEBUG -march=native -ffp-contract=off"` ister. Ek değişkenler: `GA_ALIGN_MODE=fast`, `GA_ALIGN_NODE=fast`, `GA_ALIGN_GPU=448` (varsayılan kapalı), `GA_ALIGN_VERIFY=1` (GPU tablolarını CPU ile karşılaştırır, yavaş). Aşağısı 1. bölümün belgesidir.
+> **Son sürüm (G9, hizalama dahil):** derleme, tek komutluk önce/sonra karşılaştırması ve kendi verisiyle kullanım [README.md](../../README.md) içinde; bütün ortam değişkenleri `benchmark/graphaligner-gpu.sh` içinde. Hizalama kodu için derleme `GA_CXX_EXTRA="-DNDEBUG -march=native -ffp-contract=off"` ister. Ek değişkenler: `GA_ALIGN_MODE=fast`, `GA_ALIGN_NODE=fast`, `GA_ALIGN_GPU=448` (varsayılan kapalı), `GA_ALIGN_VERIFY=1` (GPU tablolarını CPU ile karşılaştırır, yavaş). Aşağısı 1. bölümün belgesidir.
 
 Bütün komutlar depo kökünün altındaki `benchmark/` dizininden çalıştırılır. Upstream GraphAligner (`GraphAligner/`,
 commit 3c048f2) değiştirilmez; derleme betiği kaynağı geçici bir dizine kopyalayıp yamaları orada uygular.

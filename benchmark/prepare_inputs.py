@@ -21,8 +21,11 @@ SAMPLE_SALT = b"HG00096-graphaligner-benchmark-v1\0"
 
 
 def digest(path, algorithm="sha256"):
+    result = hashlib.new(algorithm)  # hashlib.file_digest needs Python 3.11
     with path.open("rb") as stream:
-        return hashlib.file_digest(stream, algorithm).hexdigest()
+        while block := stream.read(1 << 20):
+            result.update(block)
+    return result.hexdigest()
 
 
 def link_endpoints(line):
