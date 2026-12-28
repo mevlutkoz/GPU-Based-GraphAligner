@@ -1,0 +1,14 @@
+chr22-1536 control1 tie=0 wave=0 run_rc=0 gaf_rc=0 "exact_common_rows":13099,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0
+chr22-1536 control2 tie=0 wave=0 run_rc=0 gaf_rc=0 "exact_common_rows":13099,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0
+chr22-1536 lifo tie=1 wave=0 run_rc=0 gaf_rc=1 "exact_common_rows":13084,"reference_only_rows":15,"candidate_only_rows":15,"affected_read_ids":12
+chr22-1536 fifo tie=2 wave=0 run_rc=0 gaf_rc=1 "exact_common_rows":13074,"reference_only_rows":25,"candidate_only_rows":26,"affected_read_ids":11
+chr22-1536 nodeasc tie=3 wave=0 run_rc=0 gaf_rc=1 "exact_common_rows":13080,"reference_only_rows":19,"candidate_only_rows":19,"affected_read_ids":12
+chr22-1536 nodedesc tie=4 wave=0 run_rc=0 gaf_rc=1 "exact_common_rows":13067,"reference_only_rows":32,"candidate_only_rows":34,"affected_read_ids":15
+chr22-1536 wave1 tie=0 wave=1 run_rc=0 gaf_rc=1 "exact_common_rows":12907,"reference_only_rows":192,"candidate_only_rows":162,"affected_read_ids":79
+chr22-1536 wave2 tie=0 wave=2 run_rc=0 gaf_rc=1 "exact_common_rows":13007,"reference_only_rows":92,"candidate_only_rows":66,"affected_read_ids":33
+full-339 control1 tie=0 wave=0 run_rc=0 gaf_rc=0 "exact_common_rows":2647,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0
+full-339 lifo tie=1 wave=0 run_rc=0 gaf_rc=0 "exact_common_rows":2647,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0
+full-339 wave2 tie=0 wave=2 run_rc=0 gaf_rc=1 "exact_common_rows":2643,"reference_only_rows":4,"candidate_only_rows":8,"affected_read_ids":4
+genome-4000 control1 tie=0 wave=0 run_rc=0 gaf_rc=0 "exact_common_rows":47469,"reference_only_rows":0,"candidate_only_rows":0,"affected_read_ids":0
+genome-4000 lifo tie=1 wave=0 run_rc=0 gaf_rc=1 "exact_common_rows":47457,"reference_only_rows":12,"candidate_only_rows":13,"affected_read_ids":12
+genome-4000 wave2 tie=0 wave=2 run_rc=0 gaf_rc=1 "exact_common_rows":47365,"reference_only_rows":104,"candidate_only_rows":123,"affected_read_ids":76

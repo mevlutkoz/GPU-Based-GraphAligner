@@ -1,0 +1,29 @@
+start load 0.68 0.16 0.05 2/1091 5112 21:14:29
+chr22-1536 M7 r1 rc=0 pcie=24.48 21:14:56
+chr22-1536 cpu r1 rc=0 pcie=24.48 21:15:12
+chr22-1536 gpu r1 rc=0 pcie=24.28 21:15:22
+full-339 M7 r1 rc=0 pcie=24.31 21:16:02
+full-339 cpu r1 rc=0 pcie=24.44 21:16:34
+full-339 gpu r1 rc=0 pcie=24.29 21:17:04
+genome-4000 M7 r1 rc=0 pcie=24.29 21:20:59
+genome-4000 cpu r1 rc=0 pcie=24.32 21:23:54
+genome-4000 gpu r1 rc=0 pcie=24.03 21:25:37
+chr22-1536 gpu r2 rc=0 pcie=24.22 21:25:47
+chr22-1536 M7 r2 rc=0 pcie=24.16 21:26:12
+chr22-1536 cpu r2 rc=0 pcie=24.26 21:26:28
+full-339 gpu r2 rc=0 pcie=24.37 21:26:58
+full-339 M7 r2 rc=0 pcie=24.22 21:27:39
+full-339 cpu r2 rc=0 pcie=24.36 21:28:12
+genome-4000 gpu r2 rc=0 pcie=24.28 21:29:56
+genome-4000 M7 r2 rc=0 pcie=24.32 21:34:05
+genome-4000 cpu r2 rc=0 pcie=23.10 21:37:00
+chr22-1536 cpu r3 rc=0 pcie=24.19 21:37:15
+chr22-1536 gpu r3 rc=0 pcie=24.24 21:37:25
+chr22-1536 M7 r3 rc=0 pcie=24.25 21:37:50
+full-339 cpu r3 rc=0 pcie=24.21 21:38:23
+full-339 gpu r3 rc=0 pcie=23.93 21:38:53
+full-339 M7 r3 rc=0 pcie=24.25 21:39:34
+genome-4000 cpu r3 rc=0 pcie=24.33 21:42:30
+genome-4000 gpu r3 rc=0 pcie=24.28 21:44:14
+genome-4000 M7 r3 rc=0 pcie=24.17 21:48:24
+finished 21:48:24

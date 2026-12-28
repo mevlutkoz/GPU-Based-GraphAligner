@@ -1,0 +1,6 @@
+ALIGN mode=fast verify=0
+ALIGN queue=fast
+queue: 15097635 inserts, 9206758 pops, 0 differences
+ALIGN mode=fast verify=0
+ALIGN queue=fast
+queue: 15097635 inserts, 9206758 pops, 0 differences

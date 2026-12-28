@@ -1,0 +1,4 @@
+chr22-1536 node 0.8575 hit_cells 0.9657 c5 remaining 0.1719 c5 bound 5.82 read-time bound 3.71 remaining c5 worker-s 61 | rounds(max slices) 1372 median 69 mean 123 active-lane fraction in one full lockstep 0.090 | visits/job mean 40602 max 863705 | spec results at 80 B: 5.4 GB
+full-339 node 0.7713 hit_cells 0.9822 c5 remaining 0.2425 c5 bound 4.12 read-time bound 3.20 remaining c5 worker-s 90 | rounds(max slices) 1183 median 81 mean 142 active-lane fraction in one full lockstep 0.120 | visits/job mean 214235 max 1826153 | spec results at 80 B: 6.7 GB
+genome-4000 node 0.7618 hit_cells 0.9861 c5 remaining 0.2487 c5 bound 4.02 read-time bound 3.09 remaining c5 worker-s 997 | rounds(max slices) 1777 median 73 mean 123 active-lane fraction in one full lockstep 0.069 | visits/job mean 197171 max 3031106 | spec results at 80 B: 74.1 GB
+   wall bound vs M7: 90.7 s -> 2.68x

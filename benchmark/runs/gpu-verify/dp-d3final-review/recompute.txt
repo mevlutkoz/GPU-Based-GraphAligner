@@ -1,0 +1,100 @@
+## koşular
+chr22-1536-M7-r1 recs 13099 13099 farkli_satir 0 girdi_sha_ayni True bin 3c19cd8d ALIGN [] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.41 invol 97193 cpu_s 390.1 align_cpu 386.7 rssGiB 1.73 majflt 1
+chr22-1536-M7-r2 recs 13099 13099 farkli_satir 0 girdi_sha_ayni True bin 3c19cd8d ALIGN [] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 9.93 invol 16283 cpu_s 429.6 align_cpu 426.2 rssGiB 1.81 majflt 0
+chr22-1536-M7-r3 recs 13099 13099 farkli_satir 0 girdi_sha_ayni True bin 3c19cd8d ALIGN [] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 9.93 invol 16163 cpu_s 431.2 align_cpu 427.6 rssGiB 1.79 majflt 0
+chr22-1536-new-r1 recs 13099 13099 farkli_satir 0 girdi_sha_ayni True bin 247eb1e0 ALIGN ['ALIGN mode=fast verify=0', 'ALIGN node=fast', 'ALIGN node fallbacks=0'] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.13 invol 32128 cpu_s 226.7 align_cpu 223.4 rssGiB 1.72 majflt 0
+chr22-1536-new-r2 recs 13099 13099 farkli_satir 0 girdi_sha_ayni True bin 247eb1e0 ALIGN ['ALIGN mode=fast verify=0', 'ALIGN node=fast', 'ALIGN node fallbacks=0'] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 9.49 invol 12518 cpu_s 252.4 align_cpu 249.2 rssGiB 1.83 majflt 0
+chr22-1536-new-r3 recs 13099 13099 farkli_satir 0 girdi_sha_ayni True bin 247eb1e0 ALIGN ['ALIGN mode=fast verify=0', 'ALIGN node=fast', 'ALIGN node fallbacks=0'] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.00 invol 11634 cpu_s 249.9 align_cpu 246.6 rssGiB 1.82 majflt 0
+full-339-M7-r1 recs 2647 2647 farkli_satir 0 girdi_sha_ayni True bin 3c19cd8d ALIGN [] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.94 invol 19014 cpu_s 475.4 align_cpu 384.7 rssGiB 25.35 majflt 0
+full-339-M7-r2 recs 2647 2647 farkli_satir 0 girdi_sha_ayni True bin 3c19cd8d ALIGN [] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.90 invol 18505 cpu_s 506.9 align_cpu 415.5 rssGiB 25.13 majflt 0
+full-339-M7-r3 recs 2647 2647 farkli_satir 0 girdi_sha_ayni True bin 3c19cd8d ALIGN [] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.91 invol 19250 cpu_s 512.4 align_cpu 420.8 rssGiB 25.22 majflt 0
+full-339-new-r1 recs 2647 2647 farkli_satir 0 girdi_sha_ayni True bin 247eb1e0 ALIGN ['ALIGN mode=fast verify=0', 'ALIGN node=fast', 'ALIGN node fallbacks=0'] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.74 invol 17157 cpu_s 339.1 align_cpu 252.8 rssGiB 25.23 majflt 0
+full-339-new-r2 recs 2647 2647 farkli_satir 0 girdi_sha_ayni True bin 247eb1e0 ALIGN ['ALIGN mode=fast verify=0', 'ALIGN node=fast', 'ALIGN node fallbacks=0'] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 11.01 invol 14253 cpu_s 362.6 align_cpu 275.6 rssGiB 25.27 majflt 0
+full-339-new-r3 recs 2647 2647 farkli_satir 0 girdi_sha_ayni True bin 247eb1e0 ALIGN ['ALIGN mode=fast verify=0', 'ALIGN node=fast', 'ALIGN node fallbacks=0'] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.78 invol 16062 cpu_s 365.5 align_cpu 279.0 rssGiB 25.20 majflt 0
+genome-4000-M7-r1 recs 47469 47469 farkli_satir 0 girdi_sha_ayni True bin 3c19cd8d ALIGN [] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.60 invol 826653 cpu_s 4244.3 align_cpu 4153.2 rssGiB 25.28 majflt 0
+genome-4000-M7-r2 recs 47469 47469 farkli_satir 0 girdi_sha_ayni True bin 3c19cd8d ALIGN [] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.99 invol 190131 cpu_s 4561.5 align_cpu 4470.0 rssGiB 25.13 majflt 0
+genome-4000-new-r1 recs 47469 47469 farkli_satir 0 girdi_sha_ayni True bin 247eb1e0 ALIGN ['ALIGN mode=fast verify=0', 'ALIGN node=fast', 'ALIGN node fallbacks=0'] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 10.66 invol 257472 cpu_s 3174.4 align_cpu 3088.1 rssGiB 25.20 majflt 0
+genome-4000-new-r2 recs 47469 47469 farkli_satir 0 girdi_sha_ayni True bin 247eb1e0 ALIGN ['ALIGN mode=fast verify=0', 'ALIGN node=fast', 'ALIGN node fallbacks=0'] | idx kova 20 full 20 mode=gpu 20 fallback=none 20 batches=1 20 fb/oom/retry/regfail 0 0 0 0 degraded 0 mingen gpu H2D_GB/s 11.01 invol 153252 cpu_s 3213.4 align_cpu 3126.7 rssGiB 25.39 majflt 0
+## aşamalar: medyan (min-max), oran, eşli
+chr22-1536  load_graph       n=3    0.208 (0.201-0.209)    0.201 (0.193-0.205) oran 1.0315 esli 1.043 1.038 1.011 geo 1.031
+chr22-1536  build_graph      n=3    0.150 (0.146-0.151)    0.126 (0.124-0.128) oran 1.1898 esli 1.218 1.165 1.166 geo 1.183
+chr22-1536  minimizer_index  n=3    0.808 (0.778-0.808)    0.790 (0.777-0.798) oran 1.0221 esli 1.040 0.985 1.012 geo 1.012
+chr22-1536  alignment        n=3   22.557 (22.018-22.662)   13.140 (12.245-13.154) oran 1.7167 esli 1.798 1.717 1.723 geo 1.745
+chr22-1536  diger            n=3    0.171 (0.170-0.177)    0.072 (0.067-0.073) oran 2.3816 esli 2.650 2.377 2.348 geo 2.455
+chr22-1536  hizalama_disi    n=3    1.335 (1.304-1.338)    1.189 (1.161-1.205) oran 1.1234 esli 1.152 1.097 1.109 geo 1.119
+chr22-1536  wall             n=3   23.861 (23.355-23.997)   14.328 (13.406-14.358) oran 1.6653 esli 1.742 1.665 1.671 geo 1.693
+chr22-1536  align_cpu        n=3  426.170 (386.670-427.650)  246.600 (223.400-249.150) oran 1.7282 esli 1.731 1.710 1.734 geo 1.725
+full-339    load_graph       n=3    4.190 (4.179-4.198)    4.095 (4.071-4.155) oran 1.0231 esli 1.029 1.025 1.006 geo 1.020
+full-339    build_graph      n=3    3.466 (3.460-3.470)    2.993 (2.952-3.030) oran 1.1581 esli 1.158 1.175 1.142 geo 1.158
+full-339    minimizer_index  n=3    9.492 (9.454-9.503)    9.358 (9.340-9.451) oran 1.0143 esli 1.016 1.000 1.016 geo 1.011
+full-339    alignment        n=3   22.196 (20.664-22.472)   14.830 (13.738-14.976) oran 1.4967 esli 1.504 1.497 1.500 geo 1.500
+full-339    diger            n=3    0.327 (0.296-0.370)    0.200 (0.189-0.212) oran 1.6364 esli 1.562 1.636 1.745 geo 1.646
+full-339    hizalama_disi    n=3   17.449 (17.443-17.513)   16.699 (16.593-16.755) oran 1.0449 esli 1.051 1.045 1.045 geo 1.047
+full-339    wall             n=3   39.645 (38.108-39.984)   31.528 (30.331-31.731) oran 1.2574 esli 1.256 1.257 1.260 geo 1.258
+full-339    align_cpu        n=3  415.520 (384.690-420.830)  275.640 (252.850-278.990) oran 1.5075 esli 1.521 1.507 1.508 geo 1.512
+genome-4000 load_graph       n=2    4.211 (4.190-4.231)    4.150 (4.086-4.215) oran 1.0145 esli 1.004 1.025 geo 1.015
+genome-4000 build_graph      n=2    3.488 (3.485-3.492)    3.017 (2.955-3.079) oran 1.1562 esli 1.134 1.179 geo 1.156
+genome-4000 minimizer_index  n=2    9.498 (9.460-9.536)    9.761 (9.505-10.018) oran 0.9730 esli 0.952 0.995 geo 0.973
+genome-4000 alignment        n=2  223.428 (218.502-228.354)  159.754 (159.343-160.165) oran 1.3986 esli 1.371 1.426 geo 1.398
+genome-4000 diger            n=2    0.300 (0.279-0.321)    0.308 (0.306-0.310) oran 0.9743 esli 0.911 1.037 geo 0.972
+genome-4000 hizalama_disi    n=2   17.497 (17.456-17.538)   17.237 (16.856-17.618) oran 1.0151 esli 0.995 1.036 geo 1.015
+genome-4000 wall             n=2  240.925 (236.040-245.809)  176.991 (176.962-177.021) oran 1.3612 esli 1.334 1.389 geo 1.361
+genome-4000 align_cpu        n=2 4311.600 (4153.180-4470.020) 3107.405 (3088.110-3126.700) oran 1.3875 esli 1.345 1.430 geo 1.387
+## arşiv
+chr22-1536 M1 n 3 wall 28.55 ['28.55', '28.79', '27.68'] align 21.91 3c19cd8d 6.8.0-149-generic
+chr22-1536 M2 n 3 wall 23.50 ['24.24', '23.50', '23.48'] align 21.00 3c19cd8d 6.8.0-149-generic
+chr22-1536 M7 n 3 wall 22.60 ['22.38', '22.60', '23.11'] align 21.26 3c19cd8d 6.8.0-149-generic
+chr22-1536 M7n n 3 wall 21.37 ['21.49', '21.37', '20.89'] align 20.06 b66b1d8a 6.8.0-149-generic
+chr22-1536 M1/yeni 1.992 M1/M7(yeni seri) 1.196 M1/M7 arşiv 1.263 zincir 2.104 M7 kayması 1.056
+full-339 M1 n 3 wall 340.22 ['350.03', '340.22', '338.87'] align 20.95 3c19cd8d 6.8.0-149-generic
+full-339 M2 n 3 wall 108.93 ['109.39', '108.93', '108.29'] align 21.36 3c19cd8d 6.8.0-149-generic
+full-339 M7 n 3 wall 38.67 ['38.67', '38.89', '38.58'] align 21.29 3c19cd8d 6.8.0-149-generic
+full-339 M7n n 3 wall 37.73 ['37.80', '37.73', '37.45'] align 20.30 b66b1d8a 6.8.0-149-generic
+full-339 M1/yeni 10.791 M1/M7(yeni seri) 8.582 M1/M7 arşiv 8.798 zincir 11.063 M7 kayması 1.025
+genome-4000 M1 n 2 wall 548.12 ['552.20', '544.05'] align 222.06 3c19cd8d 6.8.0-149-generic
+genome-4000 M2 n 3 wall 314.54 ['309.83', '325.94', '314.54'] align 224.93 3c19cd8d 6.8.0-149-generic
+genome-4000 M7 n 2 wall 243.17 ['243.30', '243.05'] align 225.39 3c19cd8d 6.8.0-149-generic
+genome-4000 M1/yeni 3.097 M1/M7(yeni seri) 2.275 M1/M7 arşiv 2.254 zincir 3.068 M7 kayması 0.991
+## bayrak / kod (hizalama, eşli geo ve medyan oranı)
+chr22-1536 geo bayrak 1.195 avx2 1.377 dugum 1.124 carpim 1.850 dogrudan 1.745 | log pay: bayrak/zincir 29%  bayrak/dogrudan 32% | dogrudan/bayrak=kod 1.460
+chr22-1536 medyan bayrak 1.168 avx2 1.359 dugum 1.119 carpim 1.775 dogrudan 1.717 | log pay: bayrak/zincir 27%  bayrak/dogrudan 29% | dogrudan/bayrak=kod 1.469
+   bayrak eşli ['1.173', '1.246', '1.168']
+full-339 geo bayrak 1.143 avx2 1.235 dugum 1.043 carpim 1.472 dogrudan 1.500 | log pay: bayrak/zincir 35%  bayrak/dogrudan 33% | dogrudan/bayrak=kod 1.312
+full-339 medyan bayrak 1.144 avx2 1.233 dugum 1.036 carpim 1.461 dogrudan 1.497 | log pay: bayrak/zincir 35%  bayrak/dogrudan 33% | dogrudan/bayrak=kod 1.308
+   bayrak eşli ['1.164', '1.123', '1.144']
+genome-4000 geo bayrak 1.148 avx2 1.178 dugum 1.044 carpim 1.412 dogrudan 1.398 | log pay: bayrak/zincir 40%  bayrak/dogrudan 41% | dogrudan/bayrak=kod 1.218
+genome-4000 medyan bayrak 1.163 avx2 1.179 dugum 1.046 carpim 1.435 dogrudan 1.399 | log pay: bayrak/zincir 42%  bayrak/dogrudan 45% | dogrudan/bayrak=kod 1.202
+   bayrak eşli ['1.154', '1.117', '1.173']
+## d1 aşama medyanları (yalnız bayrak): M7 / ndn
+chr22-1536 {'load_graph': '1.041', 'build_graph': '1.189', 'minimizer_index': '0.964', 'alignment': '1.168', 'hizalama_disi': '1.025', 'wall': '1.159'} eşli duvar ['1.164', '1.232', '1.159']
+full-339 {'load_graph': '1.026', 'build_graph': '1.176', 'minimizer_index': '1.024', 'alignment': '1.144', 'hizalama_disi': '1.044', 'wall': '1.097'} eşli duvar ['1.111', '1.101', '1.097']
+genome-4000 {'load_graph': '1.040', 'build_graph': '1.183', 'minimizer_index': '0.990', 'alignment': '1.163', 'hizalama_disi': '1.037', 'wall': '1.155'} eşli duvar ['1.146', '1.111', '1.162']
+## CPU doluluğu (hizalama cpu / 20*duvar) ve yük duyarlılığı
+chr22-1536 M7 1 0.878 cpu/20 = 19.33 invol/sn 4161
+chr22-1536 M7 2 0.945 cpu/20 = 21.31 invol/sn 682
+chr22-1536 M7 3 0.944 cpu/20 = 21.38 invol/sn 674
+chr22-1536 new 1 0.912 cpu/20 = 11.17 invol/sn 2396
+chr22-1536 new 2 0.948 cpu/20 = 12.46 invol/sn 874
+chr22-1536 new 3 0.937 cpu/20 = 12.33 invol/sn 810
+full-339 M7 1 0.931 cpu/20 = 19.23 invol/sn 499
+full-339 M7 2 0.936 cpu/20 = 20.78 invol/sn 467
+full-339 M7 3 0.936 cpu/20 = 21.04 invol/sn 481
+full-339 new 1 0.920 cpu/20 = 12.64 invol/sn 566
+full-339 new 2 0.929 cpu/20 = 13.78 invol/sn 452
+full-339 new 3 0.931 cpu/20 = 13.95 invol/sn 506
+genome-4000 M7 1 0.950 cpu/20 = 207.66 invol/sn 3502
+genome-4000 M7 2 0.979 cpu/20 = 223.50 invol/sn 773
+genome-4000 new 1 0.969 cpu/20 = 154.41 invol/sn 1455
+genome-4000 new 2 0.976 cpu/20 = 156.34 invol/sn 866
+## günlük H2D (GPUMIN event_upload): arşiv
+chr22-1536-all-t20-r01 10.27
+chr22-1536-all-t20-r02 10.27
+chr22-1536-all-t20-r03 10.20
+chr22-384-all-t20-r01 10.34
+chr22-384-all-t20-r02 10.41
+chr22-384-all-t20-r03 10.07
+full-339-all-t20-r01 10.88
+full-339-all-t20-r02 10.89
+full-339-all-t20-r03 11.06
+genome-4000-all-t20-r01 10.83
+genome-4000-all-t20-r02 10.84

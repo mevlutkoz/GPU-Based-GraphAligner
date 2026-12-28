@@ -29,6 +29,12 @@ python3 -B "$gpu_dir/patch_minimizer.py" "$build"
 python3 -B "$gpu_dir/patch_graphbuild.py" "$build"
 python3 -B "$gpu_dir/patch_gfaload.py" "$build" "$gpu_dir/third_party/isa-l-2.30.0"
 python3 -B "$gpu_dir/patch_indexextra.py" "$build"
+python3 -B "$gpu_dir/patch_alignfast.py" "$build"
+python3 -B "$gpu_dir/patch_dpgpu.py" "$build"
+# G9 (D0): optional extra source step on the staged copy, e.g. GA_STAGE_HOOK=profile/instrument_d0.py. Empty for measured binaries.
+if [[ -n "${GA_STAGE_HOOK:-}" ]]; then
+    python3 -B "$gpu_dir/../$GA_STAGE_HOOK" "$build/src"
+fi
 printf 'GPU staging directory %s\n' "$build"
 
 export PATH="$prefix/bin:$PATH"
@@ -86,6 +92,7 @@ cp "$build/src/MinimizerSeeder.cpp" "$build/src/BigraphToDigraph.cpp" "$build/sr
     printf 'cxx_flags %s\n' "$(grep -m1 '^CPPFLAGS=' "$build/makefile")"
     printf 'no_jemalloc %s\n' "${NO_JEMALLOC:-0}"
     printf 'make_extra %s\n' "${extra_make[*]:-}"
+    printf 'stage_hook %s\n' "${GA_STAGE_HOOK:-}"
     printf 'host %s\n' "$(uname -r)"
     printf 'driver %s\n' "$(nvidia-smi --query-gpu=driver_version --format=csv,noheader 2>/dev/null | head -1)"
 } > "$output/BUILDINFO.txt"

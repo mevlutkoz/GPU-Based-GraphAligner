@@ -1,0 +1,42 @@
+d0 full-339 r1 rc=1 pcie=24.28 19:02:23
+d0 genome-4000 r1 rc=1 pcie=23.92 19:02:23
+counts chr22-1536 r1 rc=0 pcie=24.41 19:02:46
+counts full-339 r1 rc=0 pcie=24.22 19:03:26
+=== rep 1 order ndn M7 nd M7n
+ndn chr22-1536 r1 rc=0 pcie=24.27 19:03:46
+M7 chr22-1536 r1 rc=0 pcie=24.34 19:04:09
+nd chr22-1536 r1 rc=0 pcie=24.14 19:04:29
+M7n chr22-1536 r1 rc=0 pcie=24.31 19:04:51
+ndn full-339 r1 rc=0 pcie=24.13 19:05:27
+M7 full-339 r1 rc=0 pcie=24.25 19:06:07
+nd full-339 r1 rc=0 pcie=24.23 19:06:44
+M7n full-339 r1 rc=0 pcie=24.25 19:07:23
+ndn genome-4000 r1 rc=0 pcie=24.37 19:10:57
+M7 genome-4000 r1 rc=0 pcie=24.33 19:15:01
+nd genome-4000 r1 rc=0 pcie=24.31 19:18:43
+M7n genome-4000 r1 rc=0 pcie=24.29 19:22:43
+=== rep 2 order M7n nd ndn M7
+M7n chr22-1536 r2 rc=0 pcie=24.31 19:23:06
+nd chr22-1536 r2 rc=0 pcie=24.30 19:23:29
+ndn chr22-1536 r2 rc=0 pcie=24.34 19:23:50
+M7 chr22-1536 r2 rc=0 pcie=24.45 19:24:16
+M7n full-339 r2 rc=0 pcie=23.77 19:24:57
+nd full-339 r2 rc=0 pcie=24.25 19:25:35
+ndn full-339 r2 rc=0 pcie=23.94 19:26:14
+M7 full-339 r2 rc=0 pcie=24.16 19:26:56
+M7n genome-4000 r2 rc=0 pcie=24.03 19:30:54
+nd genome-4000 r2 rc=0 pcie=24.19 19:34:53
+ndn genome-4000 r2 rc=0 pcie=24.31 19:38:45
+M7 genome-4000 r2 rc=0 pcie=23.82 19:43:03
+=== rep 3 order ndn M7 nd M7n
+ndn chr22-1536 r3 rc=0 pcie=24.35 19:43:24
+M7 chr22-1536 r3 rc=0 pcie=24.18 19:43:49
+nd chr22-1536 r3 rc=0 pcie=24.35 19:44:13
+M7n chr22-1536 r3 rc=0 pcie=23.79 19:44:38
+ndn full-339 r3 rc=0 pcie=24.31 19:45:15
+M7 full-339 r3 rc=0 pcie=23.93 19:45:57
+nd full-339 r3 rc=0 pcie=24.29 19:46:35
+M7n full-339 r3 rc=0 pcie=24.23 19:47:14
+ndn genome-4000 r3 rc=0 pcie=24.31 19:50:46
+M7 genome-4000 r3 rc=0 pcie=24.18 19:54:52
+PCIe degraded (1.61), stopping

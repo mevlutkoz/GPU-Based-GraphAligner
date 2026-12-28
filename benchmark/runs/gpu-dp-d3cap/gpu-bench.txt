@@ -1,0 +1,24 @@
+== chr22-1536 subset 0
+xmode 0 nodes 2101248 differences 0 | median 64.14 ms (61.21-66.95) | 0.4809 ns/column | 32.8 M nodes/s
+xmode 1 nodes 2101248 differences 0 | median 64.88 ms (61.81-71.48) | 0.4865 ns/column | 32.4 M nodes/s
+negative control: 32 (expected 32)
+== chr22-1536 subset 1
+xmode 0 nodes 985184 differences 0 | median 36.06 ms (34.54-38.60) | 0.5730 ns/column | 27.3 M nodes/s
+xmode 1 nodes 985184 differences 0 | median 35.75 ms (34.77-37.54) | 0.5679 ns/column | 27.6 M nodes/s
+negative control: 32 (expected 32)
+== chr22-1536 subset 2
+xmode 0 nodes 1116064 differences 0 | median 8.84 ms (8.57-9.88) | 0.1255 ns/column | 126.3 M nodes/s
+xmode 1 nodes 1116064 differences 0 | median 8.81 ms (8.61-9.70) | 0.1252 ns/column | 126.6 M nodes/s
+negative control: 32 (expected 32)
+== full-339 subset 0
+xmode 0 nodes 2344256 differences 0 | median 60.12 ms (58.59-63.03) | 0.4035 ns/column | 39.0 M nodes/s
+xmode 1 nodes 2344256 differences 0 | median 62.24 ms (58.79-63.44) | 0.4177 ns/column | 37.7 M nodes/s
+negative control: 32 (expected 32)
+== full-339 subset 1
+xmode 0 nodes 713696 differences 0 | median 21.78 ms (21.40-22.86) | 0.4776 ns/column | 32.8 M nodes/s
+xmode 1 nodes 713696 differences 0 | median 20.96 ms (20.76-22.75) | 0.4595 ns/column | 34.1 M nodes/s
+negative control: 32 (expected 32)
+== full-339 subset 2
+xmode 0 nodes 1630560 differences 0 | median 13.68 ms (12.77-14.69) | 0.1323 ns/column | 119.2 M nodes/s
+xmode 1 nodes 1630560 differences 0 | median 13.23 ms (12.82-14.11) | 0.1280 ns/column | 123.2 M nodes/s
+negative control: 32 (expected 32)

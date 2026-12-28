@@ -1,0 +1,12 @@
+genome-4000: jobs 4000 visits 788683673 median 110798 max 3031106 | cluster-5 table share of read time 0.923
+  lanes 1024: best 46.8 s (cpu 46.8, gpu 46.7) jobs <= 791574 visits on the GPU: 3841 jobs, 77% of the work | 3.41x | everything on the GPU 127.7 s
+  lanes 2048: best 48.2 s (cpu 46.8, gpu 48.2) jobs <= 791574 visits on the GPU: 3841 jobs, 77% of the work | 3.32x | everything on the GPU 129.3 s
+  lanes 4000: best 48.4 s (cpu 46.8, gpu 48.4) jobs <= 791574 visits on the GPU: 3841 jobs, 77% of the work | 3.30x | everything on the GPU 129.6 s
+full-339: jobs 339 visits 72625712 median 121740 max 1826153 | cluster-5 table share of read time 0.928
+  lanes 1024: best 10.0 s (cpu 9.8, gpu 10.0) jobs <= 274379 visits on the GPU: 258 jobs, 36% of the work | 1.49x | everything on the GPU 63.3 s
+  lanes 2048: best 10.0 s (cpu 9.8, gpu 10.0) jobs <= 274379 visits on the GPU: 258 jobs, 36% of the work | 1.49x | everything on the GPU 63.3 s
+  lanes 4000: best 10.0 s (cpu 9.8, gpu 10.0) jobs <= 274379 visits on the GPU: 258 jobs, 36% of the work | 1.49x | everything on the GPU 63.3 s
+chr22-1536: jobs 1536 visits 62365413 median 19979 max 863705 | cluster-5 table share of read time 0.888
+  lanes 1024: best 6.3 s (cpu 5.7, gpu 6.3) jobs <= 148744 visits on the GPU: 1444 jobs, 64% of the work | 2.10x | everything on the GPU 30.9 s
+  lanes 2048: best 6.3 s (cpu 5.7, gpu 6.3) jobs <= 148744 visits on the GPU: 1444 jobs, 64% of the work | 2.10x | everything on the GPU 30.9 s
+  lanes 4000: best 6.3 s (cpu 5.7, gpu 6.3) jobs <= 148744 visits on the GPU: 1444 jobs, 64% of the work | 2.10x | everything on the GPU 30.9 s

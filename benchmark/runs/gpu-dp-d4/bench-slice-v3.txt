@@ -1,0 +1,49 @@
+## synthetic 1, recomputed
+jobs 60 x 8 | lanes 256, 9.0 MiB per lane
+check  done 480 failed 0 wrong slices 0 of 9760 | visits 760368 hits 0.2924, computed 1.531 per visit, waves/slice 5.71 | 265.7 ms, 3 kernels (longest 114 ms) | 2.86 M visits/s | start 2% waves 14% replay 81% order 3%
+       jobs done 480, slots full 0, edges full 0, order table full 0, no status 0 | most slots 417 of 16384, edges 875 of 32768 | reused results all right
+rc=0
+## synthetic 2, recomputed
+jobs 60 x 8 | lanes 256, 9.0 MiB per lane
+check  done 480 failed 0 wrong slices 0 of 9528 | visits 666432 hits 0.2992, computed 1.467 per visit, waves/slice 5.05 | 177.1 ms, 2 kernels (longest 103 ms) | 3.76 M visits/s | start 2% waves 13% replay 81% order 4%
+       jobs done 480, slots full 0, edges full 0, order table full 0, no status 0 | most slots 432 of 16384, edges 940 of 32768 | reused results all right
+rc=0
+## synthetic 3, recomputed
+jobs 60 x 8 | lanes 256, 9.0 MiB per lane
+check  done 480 failed 0 wrong slices 0 of 10640 | visits 777592 hits 0.2856, computed 1.746 per visit, waves/slice 5.90 | 539.0 ms, 5 kernels (longest 118 ms) | 1.44 M visits/s | start 2% waves 18% replay 77% order 3%
+       jobs done 480, slots full 0, edges full 0, order table full 0, no status 0 | most slots 563 of 16384, edges 1316 of 32768 | reused results all right
+rc=0
+## chr22, 48 shorter jobs x 40, 896 lanes
+jobs 48 x 40 | lanes 896, 9.0 MiB per lane
+check  done 48 failed 0 wrong slices 0 of 3893 | visits 707641 hits 0.9383, computed 1.132 per visit, waves/slice 2.81 | 6547.0 ms, 28 kernels (longest 355 ms) | 0.11 M visits/s | start 2% waves 7% replay 90% order 2%
+       jobs done 48, slots full 0, edges full 0, order table full 0, no status 0 | most slots 4955 of 16384, edges 4994 of 32768 | reused results all right
+timing done 1920 failed 0 wrong slices 0 of 155720 | visits 28305640 hits 0.9383, computed 1.132 per visit, waves/slice 2.81 | 2821.6 ms, 12 kernels (longest 395 ms) | 10.03 M visits/s | start 9% waves 38% replay 47% order 5%
+       all lanes busy: 764 ms, 10903393 visits, 14.26 M visits/s
+       jobs done 1920, slots full 0, edges full 0, order table full 0, no status 0 | most slots 4955 of 16384, edges 4994 of 32768
+timing done 1920 failed 0 wrong slices 0 of 155720 | visits 28305640 hits 0.9383, computed 1.132 per visit, waves/slice 2.81 | 2853.6 ms, 12 kernels (longest 394 ms) | 9.92 M visits/s | start 9% waves 38% replay 47% order 5%
+       all lanes busy: 762 ms, 11032164 visits, 14.48 M visits/s
+       jobs done 1920, slots full 0, edges full 0, order table full 0, no status 0 | most slots 4955 of 16384, edges 4994 of 32768
+timing done 1920 failed 0 wrong slices 0 of 155720 | visits 28305640 hits 0.9383, computed 1.132 per visit, waves/slice 2.81 | 2697.0 ms, 12 kernels (longest 396 ms) | 10.50 M visits/s | start 9% waves 38% replay 47% order 5%
+       all lanes busy: 762 ms, 10978139 visits, 14.41 M visits/s
+       jobs done 1920, slots full 0, edges full 0, order table full 0, no status 0 | most slots 4955 of 16384, edges 4994 of 32768
+rc=0
+## genome, 37 shorter jobs x 32, 448 lanes
+jobs 37 x 32 | lanes 448, 9.0 MiB per lane
+check  done 37 failed 0 wrong slices 0 of 2006 | visits 2875777 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 20749.4 ms, 74 kernels (longest 486 ms) | 0.14 M visits/s | start 2% waves 6% replay 89% order 3%
+       jobs done 37, slots full 0, edges full 0, order table full 0, no status 0 | most slots 8962 of 16384, edges 11452 of 32768 | reused results all right
+timing done 1184 failed 0 wrong slices 0 of 64192 | visits 92024864 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 9727.2 ms, 45 kernels (longest 291 ms) | 9.46 M visits/s | start 13% waves 29% replay 53% order 5%
+       all lanes busy: 5785 ms, 68637983 visits, 11.87 M visits/s
+       jobs done 1184, slots full 0, edges full 0, order table full 0, no status 0 | most slots 8962 of 16384, edges 11452 of 32768
+timing done 1184 failed 0 wrong slices 0 of 64192 | visits 92024864 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 9440.0 ms, 44 kernels (longest 296 ms) | 9.75 M visits/s | start 13% waves 29% replay 53% order 5%
+       all lanes busy: 5740 ms, 68835531 visits, 11.99 M visits/s
+       jobs done 1184, slots full 0, edges full 0, order table full 0, no status 0 | most slots 8962 of 16384, edges 11452 of 32768
+timing done 1184 failed 0 wrong slices 0 of 64192 | visits 92024864 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 9586.3 ms, 45 kernels (longest 305 ms) | 9.60 M visits/s | start 13% waves 29% replay 53% order 5%
+       all lanes busy: 5724 ms, 68759271 visits, 12.01 M visits/s
+       jobs done 1184, slots full 0, edges full 0, order table full 0, no status 0 | most slots 8962 of 16384, edges 11452 of 32768
+rc=0
+## full-339, 60 shorter jobs x 8, 448 lanes, compared
+jobs 60 x 8 | lanes 448, 9.0 MiB per lane
+check  done 480 failed 0 wrong slices 0 of 37136 | visits 52602896 hits 0.9713, computed 1.178 per visit, waves/slice 3.92 | 7309.1 ms, 42 kernels (longest 299 ms) | 7.20 M visits/s | start 11% waves 27% replay 46% order 16%
+       all lanes busy: 1353 ms, 14142931 visits, 10.45 M visits/s
+       jobs done 480, slots full 0, edges full 0, order table full 0, no status 0 | most slots 9053 of 16384, edges 11250 of 32768 | reused results not recomputed
+rc=0

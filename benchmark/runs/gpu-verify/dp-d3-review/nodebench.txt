@@ -1,0 +1,22 @@
+== chr22-1536
+ALIGN mode=fast verify=0
+T= 1 upstream kod           ns/sutun ort 45.16 (45.16-45.16) fark 0
+T= 1 upstream+hizli kanca   ns/sutun ort 20.41 (20.41-20.41) fark 0
+T= 1 GaDpNode<2,wide>       ns/sutun ort 18.28 (18.28-18.28) fark 0
+T=12 upstream kod           ns/sutun ort 54.94 (48.33-68.15) fark 0
+T=12 upstream+hizli kanca   ns/sutun ort 25.73 (21.97-33.33) fark 0
+T=12 GaDpNode<2,wide>       ns/sutun ort 23.07 (19.73-29.77) fark 0
+T=20 upstream kod           ns/sutun ort 72.92 (71.20-78.09) fark 0
+T=20 upstream+hizli kanca   ns/sutun ort 42.56 (41.89-44.00) fark 0
+T=20 GaDpNode<2,wide>       ns/sutun ort 40.46 (40.13-40.93) fark 0
+== full-339
+ALIGN mode=fast verify=0
+T= 1 upstream kod           ns/sutun ort 35.65 (35.65-35.65) fark 0
+T= 1 upstream+hizli kanca   ns/sutun ort 17.64 (17.64-17.64) fark 0
+T= 1 GaDpNode<2,wide>       ns/sutun ort 16.27 (16.27-16.27) fark 0
+T=12 upstream kod           ns/sutun ort 43.48 (37.95-54.81) fark 0
+T=12 upstream+hizli kanca   ns/sutun ort 22.18 (18.92-28.71) fark 0
+T=12 GaDpNode<2,wide>       ns/sutun ort 20.50 (17.51-26.52) fark 0
+T=20 upstream kod           ns/sutun ort 58.16 (56.89-62.75) fark 0
+T=20 upstream+hizli kanca   ns/sutun ort 39.96 (39.79-40.29) fark 0
+T=20 GaDpNode<2,wide>       ns/sutun ort 36.98 (36.56-37.24) fark 0

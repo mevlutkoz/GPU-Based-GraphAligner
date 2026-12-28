@@ -1,0 +1,1 @@
+D0 full-339 and genome-4000 profiles ran with the PCIe link at Gen1 (~1.6 GB/s, 4th occurrence, 26 Dec ~19:54). Only the alignment stage (CPU) is used from them; index and wall times of these runs are not valid.

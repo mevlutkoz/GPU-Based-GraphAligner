@@ -1,0 +1,9 @@
+rounds 40000+10000 ops 141177021 tied pops 39007451 max heap 3342 | wrong rounds stride1 0 stride32 0
+m1_lastchild.h: rounds 3000+750 ops 1597951 tied pops 247595 max heap 3337 | wrong rounds stride1 2046 stride32 515
+m2_lastchild_parity.h: rounds 3000+750 ops 1597951 tied pops 247595 max heap 3337 | wrong rounds stride1 2046 stride32 515
+m3_child_tie.h: rounds 3000+750 ops 91399 tied pops 6994 max heap 87 | wrong rounds stride1 1706 stride32 431
+m4_sift_tie.h: rounds 3000+750 ops 58786 tied pops 3287 max heap 56 | wrong rounds stride1 2157 stride32 519
+m5_bound.h: rounds 3000+750 ops 459756 tied pops 64697 max heap 2120 | wrong rounds stride1 2048 stride32 523
+m6_early_stop.h: rounds 3000+750 ops 623875 tied pops 186234 max heap 2809 | wrong rounds stride1 1782 stride32 441
+m7_component.h: rounds 3000+750 ops 5050274 tied pops 1527293 max heap 3272 | wrong rounds stride1 1200 stride32 307
+m8_sign.h: rounds 3000+750 ops 6796849 tied pops 1993461 max heap 3176 | wrong rounds stride1 834 stride32 236

@@ -1,0 +1,22 @@
+ALIGN mode=fast verify=0
+ALIGN node=fast
+cost 294 score 100 accepted 1 maxX 610906 want 610906 OK minScore OK own.minScore 77
+cost 294 score 1000000 accepted 1 maxX -293359694 want -293359694 OK minScore OK own.minScore 77
+cost 294 score 2684353 accepted 1 maxX -788559476 want -788559476 OK minScore OK own.minScore 77
+cost 294 score 5000000 accepted 1 maxX -1469359694 want -1469359694 OK minScore OK own.minScore 77
+cost 294 score 5368709 accepted 1 maxX -1577760140 want -1577760140 OK minScore OK own.minScore 77
+cost 294 score 7400000 accepted 1 maxX 2120007602 want -2174959694 OVERFLOW minScore OK own.minScore 77
+cost 294 score 100000000 accepted 1 maxX 665411378 want -29399359694 OVERFLOW minScore OK own.minScore 77
+cost 294 score 1073741624 accepted 1 maxX -2146784542 want -315679397150 OVERFLOW minScore OK own.minScore 77
+cost 294 score 1073741824 accepted 0 maxX 0 want -315679455950 fallback minScore - own.minScore 77
+cost 400 score 100 accepted 1 maxX 600300 want 600300 OK minScore OK own.minScore 77
+cost 400 score 1000000 accepted 1 maxX -399359700 want -399359700 OK minScore OK own.minScore 77
+cost 400 score 2684353 accepted 1 maxX -1073100900 want -1073100900 OK minScore OK own.minScore 77
+cost 400 score 5000000 accepted 1 maxX -1999359700 want -1999359700 OK minScore OK own.minScore 77
+cost 400 score 5368709 accepted 1 maxX -2146843300 want -2146843300 OK minScore OK own.minScore 77
+cost 400 score 7400000 accepted 1 maxX 1335607596 want -2959359700 OVERFLOW minScore OK own.minScore 77
+cost 400 score 100000000 accepted 1 maxX -1344654036 want -39999359700 OVERFLOW minScore OK own.minScore 77
+cost 400 score 1073741624 accepted 1 maxX 720300 want -429496009300 OVERFLOW minScore OK own.minScore 77
+cost 400 score 1073741824 accepted 0 maxX 0 want -429496089300 fallback minScore - own.minScore 77
+own=INT64_MAX exists accepted 1 start.end 100
+incoming=INT64_MAX accepted 1 start.end 2147483647

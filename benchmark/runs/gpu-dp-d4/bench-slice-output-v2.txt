@@ -1,0 +1,12 @@
+## synthetic 3, output buffer of 2000 records
+jobs 60 x 4 | lanes 256, 9.0 MiB per lane
+check  done 240 failed 0 wrong slices 0 of 5320 | visits 388796 hits 0.2856, computed 1.746 per visit, waves/slice 5.90 | 1941.1 ms, 106 kernels (longest 65 ms) | 0.20 M visits/s | start 2% waves 25% replay 69% order 4%
+       jobs done 240, slots full 0, edges full 0, order table full 0, no status 0 | most slots 563 of 16384, edges 1316 of 32768 | reused results not recomputed
+       output: 5320 slices, 210428 records, fullest buffer 100%, wrong or repeated slices on the host 0
+rc=0
+## chr22, 64 jobs x 8, 448 lanes, output compared
+jobs 64 x 8 | lanes 448, 9.0 MiB per lane
+check  done 512 failed 0 wrong slices 0 of 63904 | visits 22783016 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 11115.1 ms, 71 kernels (longest 413 ms) | 2.05 M visits/s | start 9% waves 36% replay 41% order 14%
+       jobs done 512, slots full 0, edges full 0, order table full 0, no status 0 | most slots 6304 of 16384, edges 5818 of 32768 | reused results not recomputed
+       output: 63904 slices, 22372064 records, fullest buffer 27%, wrong or repeated slices on the host 0
+rc=0

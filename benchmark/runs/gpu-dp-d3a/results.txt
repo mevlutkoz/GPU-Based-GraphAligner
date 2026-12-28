@@ -1,0 +1,6 @@
+chr22-1536 r1 run_rc=0 gaf_rc=0
+full-339 r1 run_rc=0 gaf_rc=0
+genome-4000 r1 run_rc=0 gaf_rc=0
+chr22-1536 r2 run_rc=0 gaf_rc=0
+full-339 r2 run_rc=0 gaf_rc=0
+genome-4000 r2 run_rc=0 gaf_rc=0

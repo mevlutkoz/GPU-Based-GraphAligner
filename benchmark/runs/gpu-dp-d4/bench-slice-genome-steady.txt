@@ -1,0 +1,18 @@
+jobs 37 x 32 | lanes 448, 9.0 MiB per lane
+check  done 37 failed 0 wrong slices 0 of 2006 | visits 2875777 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 3103.0 ms, 23 kernels (longest 190 ms) | 0.93 M visits/s | start 12% waves 28% replay 45% order 16%
+timing done 1184 failed 0 wrong slices 0 of 64192 | visits 92024864 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 9803.6 ms, 46 kernels (longest 293 ms) | 9.39 M visits/s | start 13% waves 29% replay 54% order 5%
+       all lanes busy: 5749 ms, 68064634 visits, 11.84 M visits/s
+timing done 1184 failed 0 wrong slices 0 of 64192 | visits 92024864 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 9571.7 ms, 44 kernels (longest 298 ms) | 9.61 M visits/s | start 13% waves 29% replay 54% order 5%
+       all lanes busy: 5728 ms, 68488521 visits, 11.96 M visits/s
+timing done 1184 failed 0 wrong slices 0 of 64192 | visits 92024864 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 9520.3 ms, 44 kernels (longest 295 ms) | 9.67 M visits/s | start 13% waves 29% replay 54% order 5%
+       all lanes busy: 5788 ms, 68599217 visits, 11.85 M visits/s
+rc=0
+jobs 37 x 40 | lanes 768, 9.0 MiB per lane
+check  done 37 failed 0 wrong slices 0 of 2006 | visits 2875777 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 3054.7 ms, 23 kernels (longest 185 ms) | 0.94 M visits/s | start 12% waves 28% replay 45% order 16%
+timing done 1480 failed 0 wrong slices 0 of 80240 | visits 115031080 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 9848.2 ms, 35 kernels (longest 382 ms) | 11.68 M visits/s | start 12% waves 28% replay 54% order 5%
+       all lanes busy: 4376 ms, 64153865 visits, 14.66 M visits/s
+timing done 1480 failed 0 wrong slices 0 of 80240 | visits 115031080 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 9867.5 ms, 36 kernels (longest 389 ms) | 11.66 M visits/s | start 12% waves 28% replay 54% order 5%
+       all lanes busy: 4380 ms, 64413288 visits, 14.71 M visits/s
+timing done 1480 failed 0 wrong slices 0 of 80240 | visits 115031080 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 9900.2 ms, 36 kernels (longest 395 ms) | 11.62 M visits/s | start 12% waves 28% replay 54% order 5%
+       all lanes busy: 4437 ms, 64333969 visits, 14.50 M visits/s
+rc=0

@@ -1,0 +1,36 @@
+## full-339, 79 jobs (largest 5 left out) x 6, 448 lanes, full comparison
+jobs 79 x 6 | lanes 448, 9.0 MiB per lane
+rc=124
+## genome job3360 (ambiguous nodes)
+jobs 1 x 4 | lanes 32, 9.0 MiB per lane
+check  done 4 failed 0 wrong slices 0 of 308 | visits 547400 hits 0.9672, computed 1.285 per visit, waves/slice 5.03 | 9110.5 ms, 54 kernels (longest 332 ms) | 0.06 M visits/s | start 2% waves 6% replay 90% order 3%
+       jobs done 4, slots full 0, edges full 0, order table full 0, no status 0 | most slots 5890 of 16384, edges 7342 of 32768 | reused results all right
+rc=0
+## genome, 37 shorter jobs x 32, 448 lanes
+jobs 37 x 32 | lanes 448, 9.0 MiB per lane
+check  done 37 failed 0 wrong slices 0 of 2006 | visits 2875777 hits 0.9743, computed 1.381 per visit, waves/slice 6.07 | 20732.3 ms, 74 kernels (longest 499 ms) | 0.14 M visits/s | start 2% waves 7% replay 88% order 3%
+       jobs done 37, slots full 0, edges full 0, order table full 0, no status 0 | most slots 8962 of 16384, edges 11452 of 32768 | reused results all right
+timing done 1184 failed 0 wrong slices 0 of 64192 | visits 92024864 hits 0.9743, computed 1.381 per visit, waves/slice 6.07 | 10080.2 ms, 45 kernels (longest 303 ms) | 9.13 M visits/s | start 12% waves 32% replay 51% order 5%
+       all lanes busy: 5880 ms, 66684074 visits, 11.34 M visits/s
+       jobs done 1184, slots full 0, edges full 0, order table full 0, no status 0 | most slots 8962 of 16384, edges 11452 of 32768
+timing done 1184 failed 0 wrong slices 0 of 64192 | visits 92024864 hits 0.9743, computed 1.381 per visit, waves/slice 6.07 | 10066.1 ms, 46 kernels (longest 297 ms) | 9.14 M visits/s | start 12% waves 32% replay 51% order 5%
+       all lanes busy: 5871 ms, 66460035 visits, 11.32 M visits/s
+       jobs done 1184, slots full 0, edges full 0, order table full 0, no status 0 | most slots 8962 of 16384, edges 11452 of 32768
+timing done 1184 failed 0 wrong slices 0 of 64192 | visits 92024864 hits 0.9743, computed 1.381 per visit, waves/slice 6.07 | 9946.4 ms, 44 kernels (longest 306 ms) | 9.25 M visits/s | start 12% waves 32% replay 51% order 5%
+       all lanes busy: 5944 ms, 66595785 visits, 11.20 M visits/s
+       jobs done 1184, slots full 0, edges full 0, order table full 0, no status 0 | most slots 8962 of 16384, edges 11452 of 32768
+rc=0
+## chr22, 48 shorter jobs x 40, 896 lanes
+jobs 48 x 40 | lanes 896, 9.0 MiB per lane
+check  done 48 failed 0 wrong slices 0 of 3893 | visits 707641 hits 0.9383, computed 1.285 per visit, waves/slice 3.63 | 6571.4 ms, 28 kernels (longest 361 ms) | 0.11 M visits/s | start 2% waves 7% replay 89% order 2%
+       jobs done 48, slots full 0, edges full 0, order table full 0, no status 0 | most slots 4955 of 16384, edges 4994 of 32768 | reused results all right
+timing done 1920 failed 0 wrong slices 0 of 155720 | visits 28305640 hits 0.9383, computed 1.285 per visit, waves/slice 3.63 | 2942.2 ms, 12 kernels (longest 431 ms) | 9.62 M visits/s | start 9% waves 41% replay 45% order 5%
+       all lanes busy: 1186 ms, 15705958 visits, 13.24 M visits/s
+       jobs done 1920, slots full 0, edges full 0, order table full 0, no status 0 | most slots 4955 of 16384, edges 4994 of 32768
+timing done 1920 failed 0 wrong slices 0 of 155720 | visits 28305640 hits 0.9383, computed 1.285 per visit, waves/slice 3.63 | 2939.9 ms, 12 kernels (longest 421 ms) | 9.63 M visits/s | start 9% waves 41% replay 45% order 5%
+       all lanes busy: 1183 ms, 15768971 visits, 13.33 M visits/s
+       jobs done 1920, slots full 0, edges full 0, order table full 0, no status 0 | most slots 4955 of 16384, edges 4994 of 32768
+timing done 1920 failed 0 wrong slices 0 of 155720 | visits 28305640 hits 0.9383, computed 1.285 per visit, waves/slice 3.63 | 2936.4 ms, 12 kernels (longest 424 ms) | 9.64 M visits/s | start 9% waves 41% replay 45% order 5%
+       all lanes busy: 1189 ms, 15592139 visits, 13.11 M visits/s
+       jobs done 1920, slots full 0, edges full 0, order table full 0, no status 0 | most slots 4955 of 16384, edges 4994 of 32768
+rc=0

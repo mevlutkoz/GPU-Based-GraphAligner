@@ -1,0 +1,31 @@
+base gaf diff vs M1: 0 fwd table diff vs control: 0 order diff 0 position diff 0
+   visits 62365413 hito 0.964719 hitm 0.964970 wrong 0
+   c5fwd {'first': 61976567, 'revisit': 388846, 'hitFirst': 60165096, 'hitRevisit': 0, 'revisitCells': 22789345, 'pureChecked': 62365413, 'pureWrong': 0, 'used': 0, 'slices': 189224, 'nonempty': 188958, 'orderCutSlices': 74422, 'orderCuts': 2754158, 'revisitSlices': 64306, 'cleanSlices': 90548, 'cleanVisits': 2790387}
+   all {'first': 64894410, 'revisit': 581601, 'hitFirst': 60165096, 'hitRevisit': 0, 'revisitCells': 32053531, 'pureChecked': 65476011, 'pureWrong': 0, 'used': 0, 'slices': 6222815, 'nonempty': 1060568, 'orderCutSlices': 81679, 'orderCuts': 2767787, 'revisitSlices': 114946, 'cleanSlices': 909810, 'cleanVisits': 5047727}
+use gaf diff vs M1: 0 fwd table diff vs control: 0 order diff 0 position diff 0
+   visits 62365413 hito 0.964719 hitm 0.964970 wrong 0
+   c5fwd {'first': 61976567, 'revisit': 388846, 'hitFirst': 60165096, 'hitRevisit': 0, 'revisitCells': 22789345, 'pureChecked': 0, 'pureWrong': 0, 'used': 60165096, 'slices': 189224, 'nonempty': 188958, 'orderCutSlices': 74422, 'orderCuts': 2754158, 'revisitSlices': 64306, 'cleanSlices': 90548, 'cleanVisits': 2790387}
+   all {'first': 64894410, 'revisit': 581601, 'hitFirst': 60165096, 'hitRevisit': 0, 'revisitCells': 32053531, 'pureChecked': 0, 'pureWrong': 0, 'used': 60165096, 'slices': 6222815, 'nonempty': 1060568, 'orderCutSlices': 81679, 'orderCuts': 2767787, 'revisitSlices': 114946, 'cleanSlices': 909810, 'cleanVisits': 5047727}
+wave gaf diff vs M1: 43 fwd table diff vs control: 6094 order diff 6555 position diff 3561
+   vs author's wave2: table diff 0 nodeset diff 0 jobs 7680
+   gaf diff vs author's wave2: 24
+mut1 gaf diff vs M1: 0 fwd table diff vs control: 0 order diff 0 position diff 0
+   visits 62365413 hito 0.964779 hitm 0.964983 wrong 2600
+mut2 gaf diff vs M1: 0 fwd table diff vs control: 0 order diff 0 position diff 0
+   visits 62365413 hito 0.964724 hitm 0.964972 wrong 353
+mut3 gaf diff vs M1: 0 fwd table diff vs control: 0 order diff 0 position diff 0
+   visits 62365413 hito 0.964719 hitm 0.964970 wrong 0
+mut4 gaf diff vs M1: 0 fwd table diff vs control: 0 order diff 0 position diff 0
+   visits 62365413 hito 0.964845 hitm 0.965097 wrong 1214
+mut5 gaf diff vs M1: 0 fwd table diff vs control: 0 order diff 0 position diff 0
+   visits 62365413 hito 0.804189 hitm 0.804277 wrong 16699516
+mut6 gaf diff vs M1: 0 fwd table diff vs control: 0 order diff 0 position diff 0
+   visits 62365413 hito 0.761238 hitm 0.761399 wrong 60366171
+mut7 gaf diff vs M1: 0 fwd table diff vs control: 0 order diff 0 position diff 0
+   visits 62365413 hito 0.964719 hitm 0.964970 wrong 59472
+control vs D0 chr22-1536 jobs 27494 different 0 spec s0: 0
+control vs D0 full-339 jobs 7414 different 0 spec s0: 0
+control vs D0 genome-4000 jobs 109909 different 0 spec s0: 0
+chr22-1536 c5 table share of read time 0.8817 all tables 0.9140 c5 node 0.8575 scan 0.0123 c5 worker-s 354.7 read worker-s 402.3 ns/visit node 4877 other 810 node records GB 5.0
+full-339 c5 table share of read time 0.9069 all tables 0.9136 c5 node 0.7713 scan 0.0347 c5 worker-s 372.7 read worker-s 411.0 ns/visit node 3958 other 1174 node records GB 5.8
+genome-4000 c5 table share of read time 0.9007 all tables 0.9126 c5 node 0.7618 scan 0.0412 c5 worker-s 4010.0 read worker-s 4452.3 ns/visit node 3874 other 1211 node records GB 62.8

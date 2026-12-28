@@ -1,0 +1,14 @@
+mutant | inceleme testi | inceleme testi GA_ALIGN_VERIFY=1 | yazarin test_align_fast | yazarin test_dp_node (cikis kodlari)
+none | 0 | 0  | 0 | 0
+early_ge | 1 | 134 FAIL masks | 1 | 0
+guard_up | 1 | 134 FAIL masks | 1 | 0
+guard_down | 1 | 134 FAIL masks | 1 | 0
+half_base | 1 | 134 FAIL masks | 1 | 1
+base_word | 1 | 134 FAIL masks | 1 | 1
+ge_zero | 1 | 134 FAIL masks | 1 | 1
+x_mid | 1 | 134 FAIL xscore | 1 | 1
+x_row | 1 | 134 FAIL xscore | 1 | 1
+x_ramp | 1 | 134 FAIL xscore | 1 | 1
+x_keep | 1 | 134 FAIL xscore | 1 | 1
+wrap_neg | 1 | 134 FAIL masks | 1 | 0
+cost_limit | 1 | 134 FAIL xscore | 0 | 0

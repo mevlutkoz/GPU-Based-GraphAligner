@@ -1,0 +1,46 @@
+{
+ "full-339": {
+  "graph": "full_graph",
+  "reads": "pilot_reads",
+  "repetitions": 2,
+  "configurations": [
+   [
+    "all",
+    12,
+    "0-19"
+   ],
+   [
+    "all",
+    16,
+    "0-19"
+   ],
+   [
+    "all",
+    20,
+    "0-19"
+   ]
+  ]
+ },
+ "genome-4000": {
+  "graph": "full_graph",
+  "reads": "genome_reads_4000",
+  "repetitions": 2,
+  "configurations": [
+   [
+    "all",
+    12,
+    "0-19"
+   ],
+   [
+    "all",
+    16,
+    "0-19"
+   ],
+   [
+    "all",
+    20,
+    "0-19"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+gfaload_mode,gfaload_verify_ok,gpu_fallback,graphbuild_mode,graphbuild_verify_ok,indexextra_mode,indexextra_verify_ok,minimizer_generate_ms,minimizer_index_s,minimizer_mode,minimizer_verify_ok,mode,peak_rss_kib,sorted_path_cigar_sha256,trial,verify,verify_ok,wall_s
+original,0,0,original,0,original,0,,27.966495018000046,original,0,original,971532,41a990ef818117130dccb25f5bca64bd5290eb4459e3423524c5c0d3ef7fb633,chr22-384-p0-t01-r01,0,0,89.39199907199998

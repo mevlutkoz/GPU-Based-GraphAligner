@@ -1,0 +1,13 @@
+slices 3993 | pops 6082413 | inserts 6825735 | capacity per lane 12661, table 32768
+host 1 thread: wrong slices 0 | 48.5 ns per pop
+lanes   512 contiguous  wrong slices 0 | 768.8 ms (764.5-770.6) | 15.8 M pops/s
+lanes   512 interleaved wrong slices 0 | 968.8 ms (968.5-972.7) | 12.6 M pops/s
+lanes  1024 contiguous  wrong slices 0 | 425.7 ms (421.8-426.5) | 28.6 M pops/s
+lanes  1024 interleaved wrong slices 0 | 540.8 ms (533.4-541.9) | 22.5 M pops/s
+lanes  2048 contiguous  wrong slices 0 | 282.2 ms (280.1-288.0) | 43.1 M pops/s
+lanes  2048 interleaved wrong slices 0 | 333.1 ms (328.4-338.9) | 36.5 M pops/s
+lanes  4096 contiguous  wrong slices 0 | 223.0 ms (220.2-228.1) | 54.6 M pops/s
+lanes  4096 interleaved wrong slices 0 | 240.4 ms (237.6-244.5) | 50.6 M pops/s
+lanes  8192 contiguous  wrong slices 0 | 224.4 ms (222.5-229.6) | 54.2 M pops/s
+lanes  8192 interleaved wrong slices 0 | 224.9 ms (220.7-227.0) | 54.1 M pops/s
+negative control: changed pop reported

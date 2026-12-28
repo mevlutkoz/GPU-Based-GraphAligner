@@ -1,5 +1,7 @@
 # GraphAligner, G8 final raporu (18–20 Aralık 2026)
 
+> Bu rapor 1. bölümü (indeks, grafik kurma, yükleme) anlatır. Hizalama daha sonra hızlandırıldı; güncel toplam sonuçlar: [`G9_FINAL_RAPOR.md`](G9_FINAL_RAPOR.md).
+
 Her sayının kaynağı köşeli parantez içinde verilmiştir. Kısaltmalar:
 - **[FM]** son matris `runs/gpu-final-summary.csv` (koşu başına `runs/gpu-final-runs.csv`), bağımsız yeniden hesabı `runs/gpu-verify/final-numbers-review/REVIEW.md`;
 - **[AS:x]** değerlendirme serisi `runs/gpu-assess-x/assess_summary.csv`;

@@ -1,0 +1,42 @@
+== chr22-1536
+cpu 0
+T= 1 upstream kod           ns/sutun ort 45.40 (45.40-45.40) fark 0
+T= 1 upstream+hizli kanca   ns/sutun ort 20.72 (20.72-20.72) fark 0
+T= 1 GaDpNode<2,wide>       ns/sutun ort 18.62 (18.62-18.62) fark 0
+cpu 0,2,4,6,8,10,12,14
+T= 8 upstream kod           ns/sutun ort 48.09 (48.06-48.18) fark 0
+T= 8 upstream+hizli kanca   ns/sutun ort 21.96 (21.96-21.97) fark 0
+T= 8 GaDpNode<2,wide>       ns/sutun ort 19.73 (19.73-19.75) fark 0
+cpu 0-15
+T=16 upstream kod           ns/sutun ort 70.85 (70.75-71.23) fark 0
+T=16 upstream+hizli kanca   ns/sutun ort 37.13 (37.12-37.25) fark 0
+T=16 GaDpNode<2,wide>       ns/sutun ort 33.51 (33.50-33.65) fark 0
+cpu 0,1
+T= 2 upstream kod           ns/sutun ort 66.61 (66.61-66.61) fark 0
+T= 2 upstream+hizli kanca   ns/sutun ort 35.02 (35.02-35.02) fark 0
+T= 2 GaDpNode<2,wide>       ns/sutun ort 31.54 (31.54-31.54) fark 0
+cpu 16-19
+T= 4 upstream kod           ns/sutun ort 84.21 (83.72-85.70) fark 0
+T= 4 upstream+hizli kanca   ns/sutun ort 45.45 (45.41-45.53) fark 0
+T= 4 GaDpNode<2,wide>       ns/sutun ort 41.06 (41.04-41.10) fark 0
+== full-339
+cpu 0
+T= 1 upstream kod           ns/sutun ort 36.40 (36.40-36.40) fark 0
+T= 1 upstream+hizli kanca   ns/sutun ort 17.92 (17.92-17.92) fark 0
+T= 1 GaDpNode<2,wide>       ns/sutun ort 16.52 (16.52-16.52) fark 0
+cpu 0,2,4,6,8,10,12,14
+T= 8 upstream kod           ns/sutun ort 37.73 (37.62-38.32) fark 0
+T= 8 upstream+hizli kanca   ns/sutun ort 18.92 (18.91-18.93) fark 0
+T= 8 GaDpNode<2,wide>       ns/sutun ort 17.52 (17.52-17.54) fark 0
+cpu 0-15
+T=16 upstream kod           ns/sutun ort 56.75 (56.71-56.95) fark 0
+T=16 upstream+hizli kanca   ns/sutun ort 32.67 (32.65-32.77) fark 0
+T=16 GaDpNode<2,wide>       ns/sutun ort 30.30 (30.16-30.38) fark 0
+cpu 0,1
+T= 2 upstream kod           ns/sutun ort 53.47 (53.47-53.47) fark 0
+T= 2 upstream+hizli kanca   ns/sutun ort 30.80 (30.79-30.80) fark 0
+T= 2 GaDpNode<2,wide>       ns/sutun ort 28.34 (28.34-28.34) fark 0
+cpu 16-19
+T= 4 upstream kod           ns/sutun ort 68.32 (67.69-69.77) fark 0
+T= 4 upstream+hizli kanca   ns/sutun ort 39.99 (39.86-40.08) fark 0
+T= 4 GaDpNode<2,wide>       ns/sutun ort 37.22 (37.17-37.28) fark 0

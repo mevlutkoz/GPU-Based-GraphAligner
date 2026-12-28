@@ -1,0 +1,16 @@
+chr22-1536 M7 r1 gaf_exact=True expected_mode=True
+chr22-1536 M7 r2 gaf_exact=True expected_mode=True
+chr22-1536 M7 r3 gaf_exact=True expected_mode=True
+chr22-1536 new r1 gaf_exact=True expected_mode=True
+chr22-1536 new r2 gaf_exact=True expected_mode=True
+chr22-1536 new r3 gaf_exact=True expected_mode=True
+full-339 M7 r1 gaf_exact=True expected_mode=True
+full-339 M7 r2 gaf_exact=True expected_mode=True
+full-339 M7 r3 gaf_exact=True expected_mode=True
+full-339 new r1 gaf_exact=True expected_mode=True
+full-339 new r2 gaf_exact=True expected_mode=True
+full-339 new r3 gaf_exact=True expected_mode=True
+genome-4000 M7 r1 gaf_exact=True expected_mode=True
+genome-4000 M7 r2 gaf_exact=True expected_mode=True
+genome-4000 new r1 gaf_exact=True expected_mode=True
+genome-4000 new r2 gaf_exact=True expected_mode=True

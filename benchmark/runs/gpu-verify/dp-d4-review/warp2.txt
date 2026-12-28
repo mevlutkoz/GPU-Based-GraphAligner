@@ -1,0 +1,26 @@
+node calculation only (threads)    lanes 14336 | pops   0.00 M/s (0.00-0.00) | per lane       0 /s | nodes  41.42 M/s | wrong 0 | longest kernel 0.21 s
+-- 4 lanes: 4.26 MiB per lane
+warp/lane L0 queue                 lanes     4 | pops   1.94 M/s (1.91-1.96) | per lane  484498 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 all payload           lanes     4 | pops   0.78 M/s (0.77-0.79) | per lane  194269 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 + waves               lanes     4 | pops   0.33 M/s (0.33-0.33) | per lane   83149 /s | nodes   0.42 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 + 8 waves             lanes     4 | pops   0.33 M/s (0.32-0.33) | per lane   81438 /s | nodes   0.42 M/s | wrong 0 | longest kernel 0.22 s
+-- 28 lanes: 4.26 MiB per lane
+warp/lane L0 queue                 lanes    28 | pops  12.91 M/s (12.64-12.94) | per lane  460911 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 all payload           lanes    28 | pops   5.02 M/s (4.94-5.02) | per lane  179111 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 + waves               lanes    28 | pops   1.96 M/s (1.93-2.02) | per lane   69932 /s | nodes   2.58 M/s | wrong 0 | longest kernel 0.24 s
+warp/lane L4 + 8 waves             lanes    28 | pops   1.99 M/s (1.93-2.00) | per lane   70966 /s | nodes   2.62 M/s | wrong 0 | longest kernel 0.24 s
+-- 112 lanes: 4.26 MiB per lane
+warp/lane L0 queue                 lanes   112 | pops  47.64 M/s (47.40-48.38) | per lane  425334 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 all payload           lanes   112 | pops  18.69 M/s (18.42-18.73) | per lane  166886 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 + waves               lanes   112 | pops   6.88 M/s (6.85-7.07) | per lane   61421 /s | nodes   9.13 M/s | wrong 0 | longest kernel 0.26 s
+warp/lane L4 + 8 waves             lanes   112 | pops   7.05 M/s (6.72-7.08) | per lane   62919 /s | nodes   9.34 M/s | wrong 0 | longest kernel 0.26 s
+-- 224 lanes: 4.26 MiB per lane
+warp/lane L0 queue                 lanes   224 | pops  82.94 M/s (80.66-82.97) | per lane  370253 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 all payload           lanes   224 | pops  33.40 M/s (32.82-33.83) | per lane  149115 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 + waves               lanes   224 | pops  11.65 M/s (11.45-11.83) | per lane   51998 /s | nodes  15.77 M/s | wrong 0 | longest kernel 0.26 s
+warp/lane L4 + 8 waves             lanes   224 | pops  11.51 M/s (11.00-11.73) | per lane   51394 /s | nodes  15.57 M/s | wrong 0 | longest kernel 0.27 s
+-- 448 lanes: 4.26 MiB per lane
+warp/lane L0 queue                 lanes   448 | pops 134.32 M/s (131.83-134.60) | per lane  299819 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 all payload           lanes   448 | pops  52.54 M/s (51.84-52.66) | per lane  117280 /s | nodes   0.00 M/s | wrong 0 | longest kernel 0.21 s
+warp/lane L4 + waves               lanes   448 | pops  15.02 M/s (14.79-15.53) | per lane   33524 /s | nodes  21.51 M/s | wrong 0 | longest kernel 0.28 s
+warp/lane L4 + 8 waves             lanes   448 | pops  15.15 M/s (14.82-15.65) | per lane   33816 /s | nodes  21.66 M/s | wrong 0 | longest kernel 0.27 s

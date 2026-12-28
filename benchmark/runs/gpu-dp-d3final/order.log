@@ -1,0 +1,18 @@
+start load 0.73 0.27 0.10 3/1037 4512 10:55:18
+chr22-1536 M7 r1 rc=0 pcie=23.90 10:55:46
+chr22-1536 new r1 rc=0 pcie=24.09 10:56:00
+full-339 M7 r1 rc=0 pcie=24.31 10:56:39
+full-339 new r1 rc=0 pcie=24.15 10:57:10
+genome-4000 M7 r1 rc=0 pcie=24.29 11:01:08
+genome-4000 new r1 rc=0 pcie=23.88 11:04:06
+chr22-1536 new r2 rc=0 pcie=24.04 11:04:21
+chr22-1536 M7 r2 rc=0 pcie=24.20 11:04:46
+full-339 new r2 rc=0 pcie=24.27 11:05:18
+full-339 M7 r2 rc=0 pcie=24.27 11:05:59
+genome-4000 new r2 rc=0 pcie=24.29 11:08:57
+genome-4000 M7 r2 rc=0 pcie=24.12 11:13:04
+chr22-1536 M7 r3 rc=0 pcie=24.36 11:13:29
+chr22-1536 new r3 rc=0 pcie=24.23 11:13:44
+full-339 M7 r3 rc=0 pcie=24.33 11:14:25
+full-339 new r3 rc=0 pcie=24.10 11:14:58
+PCIe degraded (2.98), stopping

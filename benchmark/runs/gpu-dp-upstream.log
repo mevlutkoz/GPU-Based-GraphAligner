@@ -1,0 +1,20 @@
+start load 0.98 6.94 11.50 2/1072 41673 21:54:13
+chr22-1536 upstream r1 rc=0 pcie=-/- 21:54:40
+chr22-1536 gpu r1 rc=0 pcie=24.39/24.30 21:54:51
+full-339 upstream r1 rc=0 pcie=-/- 22:00:35
+full-339 gpu r1 rc=0 pcie=24.20/23.94 22:01:05
+genome-4000 upstream r1 rc=0 pcie=-/- 22:10:07
+genome-4000 gpu r1 rc=0 pcie=24.12/23.83 22:11:50
+chr22-1536 gpu r2 rc=0 pcie=24.09/23.96 22:12:00
+chr22-1536 upstream r2 rc=0 pcie=-/- 22:12:30
+full-339 gpu r2 rc=0 pcie=24.10/24.08 22:13:00
+full-339 upstream r2 rc=0 pcie=-/- 22:18:50
+genome-4000 gpu r2 rc=0 pcie=24.18/23.98 22:20:33
+genome-4000 upstream r2 rc=0 pcie=-/- 22:29:35
+chr22-1536 upstream r3 rc=0 pcie=-/- 22:30:04
+chr22-1536 gpu r3 rc=0 pcie=24.22/24.00 22:30:14
+full-339 upstream r3 rc=0 pcie=-/- 22:36:03
+full-339 gpu r3 rc=0 pcie=24.19/24.27 22:36:33
+genome-4000 upstream r3 rc=0 pcie=-/- 22:45:38
+genome-4000 gpu r3 rc=0 pcie=24.16/24.04 22:47:23
+finished 22:47:23

@@ -1,0 +1,1 @@
+First D0 build: job and read rows used two streams on one file (template-local statics), TSV corrupt. Fixed in D0Profile.h; not used.

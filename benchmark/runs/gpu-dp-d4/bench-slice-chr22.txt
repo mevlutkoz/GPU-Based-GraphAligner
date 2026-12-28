@@ -1,0 +1,18 @@
+jobs 64 x 4 | lanes 224, 9.0 MiB per lane
+check  done 64 failed 0 wrong slices 0 of 7988 | visits 2847877 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 6746.9 ms, 60 kernels (longest 168 ms) | 0.42 M visits/s | start 9% waves 36% replay 40% order 14%
+timing done 256 failed 0 wrong slices 0 of 31952 | visits 11391508 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 6886.0 ms, 57 kernels (longest 173 ms) | 1.65 M visits/s | start 10% waves 40% replay 46% order 4%
+timing done 256 failed 0 wrong slices 0 of 31952 | visits 11391508 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 6771.9 ms, 57 kernels (longest 169 ms) | 1.68 M visits/s | start 10% waves 40% replay 46% order 4%
+timing done 256 failed 0 wrong slices 0 of 31952 | visits 11391508 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 6605.9 ms, 56 kernels (longest 170 ms) | 1.72 M visits/s | start 10% waves 40% replay 46% order 4%
+rc=0
+jobs 64 x 8 | lanes 448, 9.0 MiB per lane
+check  done 64 failed 0 wrong slices 0 of 7988 | visits 2847877 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 6691.4 ms, 58 kernels (longest 172 ms) | 0.43 M visits/s | start 9% waves 37% replay 40% order 14%
+timing done 512 failed 0 wrong slices 0 of 63904 | visits 22783016 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 7715.6 ms, 59 kernels (longest 237 ms) | 2.95 M visits/s | start 10% waves 39% replay 46% order 5%
+timing done 512 failed 0 wrong slices 0 of 63904 | visits 22783016 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 7956.6 ms, 60 kernels (longest 246 ms) | 2.86 M visits/s | start 10% waves 39% replay 46% order 5%
+timing done 512 failed 0 wrong slices 0 of 63904 | visits 22783016 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 8878.2 ms, 67 kernels (longest 233 ms) | 2.57 M visits/s | start 10% waves 39% replay 46% order 5%
+rc=0
+jobs 64 x 8 | lanes 672, 9.0 MiB per lane
+check  done 64 failed 0 wrong slices 0 of 7988 | visits 2847877 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 6687.7 ms, 60 kernels (longest 167 ms) | 0.43 M visits/s | start 9% waves 37% replay 40% order 14%
+timing done 512 failed 0 wrong slices 0 of 63904 | visits 22783016 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 7988.4 ms, 60 kernels (longest 240 ms) | 2.85 M visits/s | start 10% waves 39% replay 46% order 5%
+timing done 512 failed 0 wrong slices 0 of 63904 | visits 22783016 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 7663.5 ms, 59 kernels (longest 243 ms) | 2.97 M visits/s | start 10% waves 39% replay 46% order 5%
+timing done 512 failed 0 wrong slices 0 of 63904 | visits 22783016 hits 0.9514, computed 1.117 per visit, waves/slice 2.93 | 8136.1 ms, 63 kernels (longest 240 ms) | 2.80 M visits/s | start 10% waves 39% replay 46% order 5%
+rc=0

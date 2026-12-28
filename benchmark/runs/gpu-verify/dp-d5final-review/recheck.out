@@ -1,0 +1,129 @@
+## file hashes
+runs/gpu-build-g8n/GraphAligner.gpu 3c19cd8d6aee OK
+runs/gpu-build-g9-dpgpu5/GraphAligner.gpu c9e3e90609ee OK
+gpu/matrices/dp_d1.json 8d11610e6eb1 OK
+gpu/run_gpu.py 6db3fb369516 OK
+gpu/run_dp_d5final.sh bad7057efc7a OK
+
+## runs
+dirs 27
+input hprc-chm13-chr22.gfa.gz ef595cd7e493 OK
+input HG00096-chr22-1536.fa.gz 93236a8b6ae6 OK
+input hprc-v2.0-mc-chm13.sv.gfa.gz 550ee634e1ae OK
+input HG00096.chr22-20000001-20100000.fa.gz 5c811194e22d OK
+input HG00096-genome-4000.fa.gz afe9ac4f0c13 OK
+chr22-1536 M7 1 21:14:34 wall=22.38 fs=22.38 align=21.01 idx=0.83 cpu_s=390 align_cpu=387 rss=1.8 inv=330427 vol=5797 h2d=8.6 OK []
+chr22-1536 cpu 1 21:14:57 wall=14.27 fs=14.27 align=13.05 idx=0.81 cpu_s=233 align_cpu=230 rss=1.8 inv=451055 vol=4017 h2d=9.9 OK []
+chr22-1536 gpu 1 21:15:13 wall=8.96 fs=8.96 align=7.75 idx=0.78 cpu_s=126 align_cpu=123 rss=6.4 inv=18620 vol=8060 h2d=10.3 OK []
+    GPUDP jobs=1090 failed=0 slices=105807 visits=38133268 hits=36357341 waves=310398 records=37481455 kernels=47 busy_lanes=0.183 kernel_ms=7377.6 longest_kernel_ms=264.8 copy_ms=225.2 max_slots=6504 max_edges=7361 | GPUDPHOST on_gpu=1090 returned=0 gpu_busy=68 too_small=26145 too_long=143 unsupported=0 long_reads=141 long_to_gpu=0 min_seeds=100
+full-339 M7 1 21:15:23 wall=38.35 fs=38.35 align=20.75 idx=9.46 cpu_s=477 align_cpu=385 rss=25.1 inv=69289 vol=17546 h2d=11.0 OK []
+full-339 cpu 1 21:16:03 wall=30.83 fs=30.83 align=14.15 idx=9.30 cpu_s=349 align_cpu=262 rss=25.2 inv=55295 vol=16375 h2d=11.0 OK []
+full-339 gpu 1 21:16:35 wall=28.21 fs=28.21 align=11.53 idx=9.29 cpu_s=261 align_cpu=174 rss=25.0 inv=36916 vol=18403 h2d=10.9 OK []
+    GPUDP jobs=283 failed=0 slices=22905 visits=34028856 hits=33002312 waves=88085 records=33474005 kernels=49 busy_lanes=0.146 kernel_ms=7814.8 longest_kernel_ms=220.0 copy_ms=202.8 max_slots=9604 max_edges=11432 | GPUDPHOST on_gpu=283 returned=0 gpu_busy=0 too_small=6838 too_long=28 unsupported=0 long_reads=40 long_to_gpu=0 min_seeds=1000 min
+genome-4000 M7 1 21:17:05 wall=233.87 fs=233.87 align=216.22 idx=9.43 cpu_s=4292 align_cpu=4200 rss=25.1 inv=668361 vol=60712 h2d=10.6 OK []
+genome-4000 cpu 1 21:21:01 wall=172.48 fs=172.48 align=155.57 idx=9.34 cpu_s=3113 align_cpu=3026 rss=25.4 inv=511971 vol=47055 h2d=11.0 OK []
+genome-4000 gpu 1 21:23:55 wall=101.80 fs=101.80 align=84.97 idx=9.31 cpu_s=1715 align_cpu=1628 rss=29.4 inv=251831 vol=40121 h2d=10.9 OK []
+    GPUDP jobs=3259 failed=0 slices=291426 visits=469691732 hits=458185541 waves=1073895 records=463085641 kernels=419 busy_lanes=0.196 kernel_ms=78098.9 longest_kernel_ms=306.1 copy_ms=2785.7 max_slots=14015 max_edges=16667 | GPUDPHOST on_gpu=3259 returned=0 gpu_busy=434 too_small=104855 too_long=295 unsupported=0 long_reads=304 long_to_gpu=49 min_seeds=
+chr22-1536 gpu 2 21:25:38 wall=8.78 fs=8.78 align=7.53 idx=0.82 cpu_s=131 align_cpu=128 rss=6.2 inv=19373 vol=8788 h2d=10.3 OK []
+    GPUDP jobs=1100 failed=0 slices=105994 visits=38192414 hits=36400282 waves=311084 records=37532577 kernels=46 busy_lanes=0.192 kernel_ms=7090.7 longest_kernel_ms=341.0 copy_ms=238.9 max_slots=6504 max_edges=7361 | GPUDPHOST on_gpu=1100 returned=0 gpu_busy=57 too_small=26142 too_long=143 unsupported=0 long_reads=141 long_to_gpu=0 min_seeds=100
+chr22-1536 M7 2 21:25:48 wall=24.44 fs=24.44 align=23.07 idx=0.82 cpu_s=438 align_cpu=435 rss=1.8 inv=84458 vol=6219 h2d=10.3 OK []
+chr22-1536 cpu 2 21:26:14 wall=14.63 fs=14.63 align=13.42 idx=0.81 cpu_s=254 align_cpu=251 rss=1.8 inv=36542 vol=3990 h2d=10.2 OK []
+full-339 gpu 2 21:26:30 wall=28.21 fs=28.21 align=11.35 idx=9.43 cpu_s=271 align_cpu=184 rss=25.3 inv=39990 vol=18306 h2d=11.0 OK []
+    GPUDP jobs=281 failed=0 slices=22412 visits=33285809 hits=32282936 waves=86313 records=32748164 kernels=43 busy_lanes=0.157 kernel_ms=6873.2 longest_kernel_ms=227.9 copy_ms=197.0 max_slots=9604 max_edges=11432 | GPUDPHOST on_gpu=281 returned=0 gpu_busy=0 too_small=6828 too_long=28 unsupported=0 long_reads=40 long_to_gpu=0 min_seeds=1000 min
+full-339 M7 2 21:26:59 wall=39.72 fs=39.72 align=22.01 idx=9.54 cpu_s=502 align_cpu=411 rss=25.1 inv=73626 vol=17618 h2d=10.7 OK []
+full-339 cpu 2 21:27:41 wall=31.20 fs=31.20 align=14.50 idx=9.27 cpu_s=356 align_cpu=268 rss=25.2 inv=52985 vol=16330 h2d=10.9 OK []
+genome-4000 gpu 2 21:28:14 wall=102.16 fs=102.16 align=85.28 idx=9.46 cpu_s=1712 align_cpu=1625 rss=30.1 inv=243488 vol=40386 h2d=11.0 OK []
+    GPUDP jobs=3305 failed=0 slices=295172 visits=474412105 hits=462818872 waves=1086456 records=467838889 kernels=424 busy_lanes=0.198 kernel_ms=78369.6 longest_kernel_ms=318.9 copy_ms=2769.8 max_slots=14015 max_edges=16667 | GPUDPHOST on_gpu=3305 returned=0 gpu_busy=392 too_small=105317 too_long=295 unsupported=0 long_reads=304 long_to_gpu=49 min_seeds=
+genome-4000 M7 2 21:29:57 wall=247.11 fs=247.11 align=229.15 idx=9.70 cpu_s=4561 align_cpu=4468 rss=25.1 inv=378203 vol=62550 h2d=10.7 OK []
+genome-4000 cpu 2 21:34:06 wall=173.01 fs=173.01 align=156.09 idx=9.43 cpu_s=3128 align_cpu=3041 rss=25.1 inv=271211 vol=46736 h2d=10.9 OK []
+chr22-1536 cpu 3 21:37:01 wall=14.38 fs=14.38 align=13.19 idx=0.80 cpu_s=251 align_cpu=248 rss=1.8 inv=20949 vol=3957 h2d=8.6 OK []
+chr22-1536 gpu 3 21:37:16 wall=8.47 fs=8.47 align=7.25 idx=0.78 cpu_s=131 align_cpu=127 rss=6.4 inv=14192 vol=7682 h2d=9.6 OK []
+    GPUDP jobs=1073 failed=0 slices=105415 visits=38071732 hits=36283666 waves=309359 records=37418781 kernels=43 busy_lanes=0.199 kernel_ms=6850.0 longest_kernel_ms=283.5 copy_ms=230.3 max_slots=6504 max_edges=7361 | GPUDPHOST on_gpu=1073 returned=0 gpu_busy=85 too_small=26133 too_long=141 unsupported=0 long_reads=141 long_to_gpu=0 min_seeds=100
+chr22-1536 M7 3 21:37:26 wall=23.93 fs=23.93 align=22.65 idx=0.76 cpu_s=431 align_cpu=428 rss=1.8 inv=38376 vol=5934 h2d=10.1 OK []
+full-339 cpu 3 21:37:51 wall=31.32 fs=31.32 align=14.72 idx=9.25 cpu_s=359 align_cpu=272 rss=25.2 inv=30718 vol=15928 h2d=10.8 OK []
+full-339 gpu 3 21:38:24 wall=28.51 fs=28.51 align=11.75 idx=9.35 cpu_s=263 align_cpu=175 rss=25.4 inv=28149 vol=18243 h2d=10.8 OK []
+    GPUDP jobs=283 failed=0 slices=22905 visits=34028856 hits=33002312 waves=88085 records=33474005 kernels=51 busy_lanes=0.148 kernel_ms=7771.3 longest_kernel_ms=202.6 copy_ms=199.5 max_slots=9604 max_edges=11432 | GPUDPHOST on_gpu=283 returned=0 gpu_busy=0 too_small=6836 too_long=28 unsupported=0 long_reads=40 long_to_gpu=0 min_seeds=1000 min
+full-339 M7 3 21:38:54 wall=40.30 fs=40.30 align=22.59 idx=9.58 cpu_s=511 align_cpu=420 rss=25.0 inv=39145 vol=17260 h2d=10.9 OK []
+genome-4000 cpu 3 21:39:36 wall=173.58 fs=173.58 align=156.77 idx=9.31 cpu_s=3144 align_cpu=3057 rss=25.0 inv=262527 vol=46694 h2d=10.9 OK []
+genome-4000 gpu 3 21:42:31 wall=102.89 fs=102.89 align=86.13 idx=9.30 cpu_s=1735 align_cpu=1648 rss=29.8 inv=158348 vol=40395 h2d=10.9 OK []
+    GPUDP jobs=3229 failed=0 slices=287585 visits=461407679 hits=450081170 waves=1058761 records=454965236 kernels=431 busy_lanes=0.190 kernel_ms=80103.0 longest_kernel_ms=334.7 copy_ms=2739.3 max_slots=14015 max_edges=16667 | GPUDPHOST on_gpu=3229 returned=0 gpu_busy=460 too_small=105577 too_long=304 unsupported=0 long_reads=313 long_to_gpu=40 min_seeds=
+genome-4000 M7 3 21:44:16 wall=247.80 fs=247.80 align=230.00 idx=9.62 cpu_s=4579 align_cpu=4488 rss=25.6 inv=383696 vol=62258 h2d=10.9 OK []
+bad 0 distinct env per variant {'M7': 1, 'cpu': 1, 'gpu': 1}
+
+## order.log interval minus wall
+chr22-1536 M7 1 27 4.6; chr22-1536 cpu 1 16 1.7; chr22-1536 gpu 1 10 1.0; full-339 M7 1 40 1.7; full-339 cpu 1 32 1.2; full-339 gpu 1 30 1.8; genome-4000 M7 1 235 1.1; genome-4000 cpu 1 175 2.5; genome-4000 gpu 1 103 1.2; chr22-1536 gpu 2 10 1.2; chr22-1536 M7 2 25 0.6; chr22-1536 cpu 2 16 1.4; full-339 gpu 2 30 1.8; full-339 M7 2 41 1.3; full-339 cpu 2 33 1.8; genome-4000 gpu 2 104 1.8; genome-4000 M7 2 249 1.9; genome-4000 cpu 2 175 2.0; chr22-1536 cpu 3 15 0.6; chr22-1536 gpu 3 10 1.5; chr22-1536 M7 3 25 1.1; full-339 cpu 3 33 1.7; full-339 gpu 3 30 1.5; full-339 M7 3 41 0.7; genome-4000 cpu 3 176 2.4; genome-4000 gpu 3 104 1.1; genome-4000 M7 3 250 2.2; 
+
+## medians
+chr22-1536 align M7 22.65 (21.01-23.07) [21.01, 23.07, 22.65]
+chr22-1536 align cpu 13.19 (13.05-13.42) [13.05, 13.42, 13.19]
+chr22-1536 align gpu 7.53 (7.25-7.75) [7.75, 7.53, 7.25]
+    M7/cpu 1.717 paired [1.609, 1.719, 1.717] extremes 1.565-1.767 drop r1: 1.718
+    cpu/gpu 1.752 paired [1.683, 1.783, 1.82] extremes 1.683-1.852 drop r1: 1.801
+    M7/gpu 3.008 paired [2.709, 3.064, 3.125] extremes 2.709-3.183 drop r1: 3.094
+chr22-1536 wall M7 23.93 (22.38-24.44) [22.38, 24.44, 23.93]
+chr22-1536 wall cpu 14.38 (14.27-14.63) [14.27, 14.63, 14.38]
+chr22-1536 wall gpu 8.78 (8.47-8.96) [8.96, 8.78, 8.47]
+    M7/cpu 1.664 paired [1.568, 1.671, 1.664] extremes 1.530-1.712 drop r1: 1.667
+    cpu/gpu 1.638 paired [1.592, 1.666, 1.698] extremes 1.592-1.726 drop r1: 1.681
+    M7/gpu 2.725 paired [2.497, 2.783, 2.824] extremes 2.497-2.884 drop r1: 2.803
+full-339 align M7 22.01 (20.75-22.59) [20.75, 22.01, 22.59]
+full-339 align cpu 14.50 (14.15-14.72) [14.15, 14.5, 14.72]
+full-339 align gpu 11.53 (11.35-11.75) [11.53, 11.35, 11.75]
+    M7/cpu 1.518 paired [1.467, 1.518, 1.534] extremes 1.410-1.597 drop r1: 1.526
+    cpu/gpu 1.258 paired [1.227, 1.278, 1.253] extremes 1.204-1.298 drop r1: 1.265
+    M7/gpu 1.909 paired [1.8, 1.94, 1.922] extremes 1.766-1.991 drop r1: 1.931
+full-339 wall M7 39.72 (38.35-40.30) [38.35, 39.72, 40.3]
+full-339 wall cpu 31.20 (30.83-31.32) [30.83, 31.2, 31.32]
+full-339 wall gpu 28.21 (28.21-28.51) [28.21, 28.21, 28.51]
+    M7/cpu 1.273 paired [1.244, 1.273, 1.287] extremes 1.224-1.307 drop r1: 1.280
+    cpu/gpu 1.106 paired [1.093, 1.106, 1.099] extremes 1.081-1.110 drop r1: 1.102
+    M7/gpu 1.408 paired [1.359, 1.408, 1.414] extremes 1.345-1.429 drop r1: 1.411
+genome-4000 align M7 229.15 (216.22-230.00) [216.22, 229.15, 230.0]
+genome-4000 align cpu 156.09 (155.57-156.77) [155.57, 156.09, 156.77]
+genome-4000 align gpu 85.28 (84.97-86.13) [84.97, 85.28, 86.13]
+    M7/cpu 1.468 paired [1.39, 1.468, 1.467] extremes 1.379-1.478 drop r1: 1.468
+    cpu/gpu 1.830 paired [1.831, 1.83, 1.82] extremes 1.806-1.845 drop r1: 1.825
+    M7/gpu 2.687 paired [2.545, 2.687, 2.67] extremes 2.510-2.707 drop r1: 2.679
+genome-4000 wall M7 247.11 (233.87-247.80) [233.87, 247.11, 247.8]
+genome-4000 wall cpu 173.01 (172.48-173.58) [172.48, 173.01, 173.58]
+genome-4000 wall gpu 102.16 (101.80-102.89) [101.8, 102.16, 102.89]
+    M7/cpu 1.428 paired [1.356, 1.428, 1.428] extremes 1.347-1.437 drop r1: 1.428
+    cpu/gpu 1.694 paired [1.694, 1.694, 1.687] extremes 1.676-1.705 drop r1: 1.690
+    M7/gpu 2.419 paired [2.297, 2.419, 2.408] extremes 2.273-2.434 drop r1: 2.414
+
+## GAF
+chr22-1536 M1 refs 3 {('688fe899e1886f0c', 13099)}
+   upstream binary runs/cpu-postreboot/chr22-1536-all-t20-r01 688fe899e1886f0c 8340038130fa
+   upstream binary runs/cpu-postreboot/chr22-1536-all-t20-r02 688fe899e1886f0c 8340038130fa
+   upstream binary runs/cpu-postreboot/chr22-1536-all-t20-r03 688fe899e1886f0c 8340038130fa
+   upstream binary runs/cpu-baseline/chr22-1536-all-t20-r01 2c7ad9a7a2f42ac0 8340038130fa
+   upstream binary runs/cpu-baseline/chr22-1536-all-t20-r02 688fe899e1886f0c 8340038130fa
+   upstream binary runs/cpu-baseline/chr22-1536-p-physical-t04-r01 688fe899e1886f0c 8340038130fa
+   upstream binary runs/cpu-baseline/chr22-1536-p-physical-t04-r02 688fe899e1886f0c 8340038130fa
+   upstream binary runs/cpu-baseline/chr22-1536-p-physical-t08-r01 688fe899e1886f0c 8340038130fa
+   upstream binary runs/cpu-baseline/chr22-1536-p-physical-t08-r02 688fe899e1886f0c 8340038130fa
+   series {('688fe899e1886f0c', 13099)} equal 9
+   inputs same as M1 True True
+   recorded hashes match files True
+full-339 M1 refs 3 {('6ed2aaff9745fdb5', 2647)}
+   upstream binary runs/cpu-full-postreboot/full-339-all-t20-r01 6ed2aaff9745fdb5 8340038130fa
+   upstream binary runs/cpu-full-postreboot/full-339-all-t20-r02 6ed2aaff9745fdb5 8340038130fa
+   upstream binary runs/cpu-full-postreboot/full-339-all-t20-r03 6ed2aaff9745fdb5 8340038130fa
+   upstream binary runs/cpu-baseline/full-339-all-t20-r01 6ed2aaff9745fdb5 8340038130fa
+   upstream binary runs/cpu-baseline/full-339-p-physical-t08-r01 6ed2aaff9745fdb5 8340038130fa
+   series {('6ed2aaff9745fdb5', 2647)} equal 9
+   inputs same as M1 True True
+   recorded hashes match files True
+genome-4000 M1 refs 2 {('0fbad941400b5b49', 47469)}
+   series {('0fbad941400b5b49', 47469)} equal 9
+   inputs same as M1 True True
+   recorded hashes match files True
+equal 27 / 27
+
+## original -> gpu (cross-series)
+chr22-1536 align M1 [21.91, 22.19, 21.23] med 21.91; M7 old [21.05, 21.26, 21.78] med 21.26 new 22.65 drift +6.5%; M1/gpu 2.91 extremes 2.74-3.06; chained via M7 3.10
+chr22-1536 wall M1 [28.55, 28.79, 27.68] med 28.55; M7 old [22.38, 22.6, 23.11] med 22.60 new 23.93 drift +5.9%; M1/gpu 3.25 extremes 3.09-3.40; chained via M7 3.44
+full-339 align M1 [21.05, 20.95, 20.93] med 20.95; M7 old [21.13, 21.29, 21.31] med 21.29 new 22.01 drift +3.4%; M1/gpu 1.82 extremes 1.78-1.85; chained via M7 1.88
+full-339 wall M1 [350.03, 340.22, 338.87] med 340.22; M7 old [38.67, 38.89, 38.58] med 38.67 new 39.72 drift +2.7%; M1/gpu 12.06 extremes 11.89-12.41; chained via M7 12.39
+genome-4000 align M1 [225.26, 218.85] med 222.06; M7 old [225.75, 225.02] med 225.39 new 229.15 drift +1.7%; M1/gpu 2.60 extremes 2.54-2.65; chained via M7 2.65
+genome-4000 wall M1 [552.2, 544.05] med 548.12; M7 old [243.3, 243.05] med 243.17 new 247.11 drift +1.6%; M1/gpu 5.37 extremes 5.29-5.42; chained via M7 5.45

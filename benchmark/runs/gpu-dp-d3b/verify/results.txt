@@ -1,0 +1,2 @@
+chr22-1536 fast r1 run_rc=0 gaf_rc=0 fast_lines=1 21:14:51
+full-339 fast r1 run_rc=0 gaf_rc=0 fast_lines=1 21:16:02

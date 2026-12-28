@@ -1,0 +1,17 @@
+jobs 1 x 1 | lanes 32, 9.0 MiB per lane
+check  done 0 failed 1 wrong slices 0 of 58 | visits 100699 hits 0.9718, computed 1.184 per visit, waves/slice 3.47 | 1090.5 ms, 11 kernels (longest 152 ms) | 0.09 M visits/s | start 11% waves 33% replay 41% order 16%
+job3360 rc=1
+jobs 37 x 10 | lanes 448, 9.0 MiB per lane
+check  done 37 failed 0 wrong slices 0 of 2006 | visits 2875777 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 2979.5 ms, 23 kernels (longest 170 ms) | 0.97 M visits/s | start 12% waves 28% replay 45% order 16%
+timing done 370 failed 0 wrong slices 0 of 20060 | visits 28757770 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 4159.9 ms, 26 kernels (longest 222 ms) | 6.91 M visits/s | start 12% waves 30% replay 53% order 5%
+timing done 370 failed 0 wrong slices 0 of 20060 | visits 28757770 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 4123.3 ms, 26 kernels (longest 225 ms) | 6.97 M visits/s | start 13% waves 30% replay 53% order 5%
+timing done 370 failed 0 wrong slices 0 of 20060 | visits 28757770 hits 0.9743, computed 1.205 per visit, waves/slice 3.76 | 3999.3 ms, 26 kernels (longest 223 ms) | 7.19 M visits/s | start 12% waves 29% replay 53% order 5%
+short 37: rc=0
+cudaMalloc(&p, n * sizeof(T)): out of memory
+short 37: rc=2
+jobs 47 x 6 | lanes 448, 9.0 MiB per lane
+check  done 47 failed 0 wrong slices 0 of 3627 | visits 5796222 hits 0.9762, computed 1.200 per visit, waves/slice 3.80 | 7679.8 ms, 61 kernels (longest 187 ms) | 0.75 M visits/s | start 12% waves 28% replay 44% order 16%
+timing done 282 failed 0 wrong slices 0 of 21762 | visits 34777332 hits 0.9762, computed 1.200 per visit, waves/slice 3.80 | 8611.2 ms, 61 kernels (longest 193 ms) | 4.04 M visits/s | start 13% waves 30% replay 52% order 5%
+timing done 282 failed 0 wrong slices 0 of 21762 | visits 34777332 hits 0.9762, computed 1.200 per visit, waves/slice 3.80 | 8940.1 ms, 64 kernels (longest 203 ms) | 3.89 M visits/s | start 13% waves 30% replay 52% order 5%
+timing done 282 failed 0 wrong slices 0 of 21762 | visits 34777332 hits 0.9762, computed 1.200 per visit, waves/slice 3.80 | 9120.7 ms, 65 kernels (longest 198 ms) | 3.81 M visits/s | start 13% waves 30% replay 52% order 5%
+47 (largest 2 left out): rc=0

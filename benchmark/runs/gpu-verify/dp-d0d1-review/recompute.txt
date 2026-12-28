@@ -1,0 +1,39 @@
+== t1
+a0 reads 384 field counts {27}
+1 reads 384 value diffs 0 sum visits 17151415
+2 reads 384 value diffs 0 sum visits 17151415
+== A0 self t20
+1536 1536 {'clusters': 0, 'slices': 0, 'visits': 310, 'revisits': 302, 'cells': 321}
+== D0
+chr22-1536 reads 1536 jobs 27494 table/read 0.9140 cells 4.155e+09 c5 cells 0.9546 n=1536 nodes/slice 327.5 maxnodes 7016 maxDP 5.34 node share 0.8416 scan 0.0216 rest 0.1158
+   empty slices 5162247/6222815  xdrop 5183958  tied/pops 0.474 c5 tied 0.490  smax 29647 x -37342..7754562 unfinished 0 slices!=n 0 dirs Counter({1: 19814, 0: 7680})
+   c5 per-job mean nodes/slice p10/50/90 17 301 729 max slice cells 456468 bwd slice share 0.848 cells share 0.0261 c5 longest/total table 0.0145 total/20 18.4 s
+   counts build: xiter/xcall 6.555 xcalls/cells 1.0291 mergecalls/cells 0.481 slices 6222815 smax 29647 xmin -37342 xmax 7754562
+   timing vs counts run, reads differing {'fwd': 0, 'slices': 0, 'visits': 0, 'revisits': 0, 'cells': 0} total cells 4155248232 4155248232
+full-339 reads 339 jobs 7414 table/read 0.9136 cells 4.644e+09 c5 cells 0.9943 n=339 nodes/slice 1502.7 maxnodes 9882 maxDP 9.82 node share 0.7678 scan 0.0371 rest 0.1759
+   empty slices 1470759/1659594  xdrop 1476275  tied/pops 0.581 c5 tied 0.584  smax 25819 x -30290..6840702 unfinished 0 slices!=n 0 dirs Counter({1: 5719, 0: 1695})
+   c5 per-job mean nodes/slice p10/50/90 1153 1506 1786 max slice cells 632438 bwd slice share 0.855 cells share 0.0034 c5 longest/total table 0.0262 total/20 18.8 s
+   counts build: xiter/xcall 6.768 xcalls/cells 1.0039 mergecalls/cells 0.313 slices 1659594 smax 25819 xmin -30290 xmax 6840702
+   timing vs counts run, reads differing {'fwd': 0, 'slices': 0, 'visits': 0, 'revisits': 0, 'cells': 0} total cells 4643896644 4643896644
+genome-4000 reads 4000 jobs 109909 table/read 0.9126 cells 5.077e+10 c5 cells 0.9891 n=4000 nodes/slice 1592.8 maxnodes 14015 maxDP 16.06 node share 0.7561 scan 0.0450 rest 0.1781
+   empty slices 26056836/28704016  xdrop 26139792  tied/pops 0.579 c5 tied 0.585  smax 38745 x -33832..7424960 unfinished 0 slices!=n 0 dirs Counter({1: 89909, 0: 20000})
+   c5 per-job mean nodes/slice p10/50/90 338 1674 2421 max slice cells 900064 bwd slice share 0.914 cells share 0.0069 c5 longest/total table 0.0040 total/20 203.2 s
+== D1
+chr22-1536 M7 n 3 med 22.57 {1: 20.83, 2: 24.17, 3: 22.57} wall {1: 22.1, 2: 25.5, 3: 23.9} invol {1: 10877, 2: 39312, 3: 22506}
+chr22-1536 M7n n 3 med 21.11 {1: 19.69, 2: 21.11, 3: 22.51} wall {1: 21.0, 2: 22.5, 3: 23.8} invol {1: 10655, 2: 15043, 3: 34309}
+chr22-1536 nd n 3 med 20.86 {1: 18.91, 2: 20.86, 3: 22.06} wall {1: 20.2, 2: 22.2, 3: 23.4} invol {1: 10452, 2: 16981, 3: 31308}
+chr22-1536 ndn n 3 med 19.32 {1: 17.76, 2: 19.39, 3: 19.32} wall {1: 19.0, 2: 20.7, 3: 20.6} invol {1: 9388, 2: 21324, 3: 25817}
+  ratio med/med 1.168 paired M7/ndn {1: 1.173, 2: 1.246, 3: 1.168} paired nd/ndn {1: 1.065, 2: 1.076, 3: 1.142} M7/M7n {1: 1.058, 2: 1.145, 3: 1.003} M7/nd {1: 1.102, 2: 1.159, 3: 1.023}
+full-339 M7 n 3 med 22.30 {1: 21.25, 2: 22.59, 3: 22.3} wall {1: 38.7, 2: 41.1, 3: 40.0} invol {1: 11311, 2: 34356, 3: 16495}
+full-339 M7n n 3 med 20.88 {1: 20.27, 2: 21.36, 3: 20.88} wall {1: 38.0, 2: 39.0, 3: 38.3} invol {1: 15576, 2: 26665, 3: 11906}
+full-339 nd n 3 med 20.11 {1: 19.18, 2: 20.49, 3: 20.11} wall {1: 35.7, 2: 37.4, 3: 36.9} invol {1: 13549, 2: 25233, 3: 14961}
+full-339 ndn n 3 med 19.50 {1: 18.26, 2: 20.12, 3: 19.5} wall {1: 34.9, 2: 37.3, 3: 36.5} invol {1: 10361, 2: 42328, 3: 33715}
+  ratio med/med 1.144 paired M7/ndn {1: 1.164, 2: 1.123, 3: 1.144} paired nd/ndn {1: 1.05, 2: 1.019, 3: 1.031} M7/M7n {1: 1.048, 2: 1.058, 3: 1.068} M7/nd {1: 1.108, 2: 1.102, 3: 1.109}
+genome-4000 M7 n 3 med 227.21 {1: 225.41, 2: 237.62, 3: 227.21} wall {1: 242.9, 2: 256.2, 3: 244.8} invol {1: 126640, 2: 293243, 3: 183156}
+missing M7n genome-4000 3
+genome-4000 M7n n 2 med 219.76 {1: 220.6, 2: 218.92} wall {1: 238.0, 2: 236.8} invol {1: 176857, 2: 289630}
+missing nd genome-4000 3
+genome-4000 nd n 2 med 211.99 {1: 204.05, 2: 219.92} wall {1: 220.9, 2: 237.4} invol {1: 150906, 2: 404386}
+genome-4000 ndn n 3 med 195.32 {1: 195.32, 2: 212.72, 3: 193.68} wall {1: 211.9, 2: 230.6, 3: 210.6} invol {1: 156577, 2: 401387, 3: 101071}
+  ratio med/med 1.163 paired M7/ndn {1: 1.154, 2: 1.117, 3: 1.173} paired nd/ndn {1: 1.045, 2: 1.034} M7/M7n {1: 1.022, 2: 1.085} M7/nd {1: 1.105, 2: 1.08}
+runs 34 gaf sorted-line equal 34

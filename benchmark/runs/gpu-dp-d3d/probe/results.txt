@@ -1,0 +1,8 @@
+chr22-1536 upstream r1 run_rc=0 gaf_rc=0 fast_lines=0 23:32:27
+chr22-1536 fast r1 run_rc=0 gaf_rc=0 fast_lines=1 23:32:42
+full-339 upstream r1 run_rc=0 gaf_rc=0 fast_lines=0 23:33:44
+full-339 fast r1 run_rc=0 gaf_rc=0 fast_lines=1 23:34:45
+chr22-1536 fast r2 run_rc=0 gaf_rc=0 fast_lines=1 23:35:01
+chr22-1536 upstream r2 run_rc=0 gaf_rc=0 fast_lines=0 23:35:18
+full-339 fast r2 run_rc=0 gaf_rc=0 fast_lines=1 23:36:18
+full-339 upstream r2 run_rc=0 gaf_rc=0 fast_lines=0 23:37:20

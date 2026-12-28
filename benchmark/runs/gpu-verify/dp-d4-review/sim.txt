@@ -1,0 +1,15 @@
+chr22-1536: table share 0.888 (upstream mode) -> 0.830 (fast) | CPU 5.72 M visits/s | table bytes 5.5 GB
+  warp     448 optimistic  card  16.0 M/s | alignment    4.6 s (GPU 82% of work) 2.85x fast, 4.88x M7 | wall    5.8 s 2.47x, 4.11x M7
+  warp     448 pessimistic card   9.0 M/s | alignment    6.8 s (GPU 64% of work) 1.93x fast, 3.31x M7 | wall    8.0 s 1.79x, 2.98x M7
+  thread  1024 optimistic  card  10.0 M/s | alignment    7.7 s (GPU 52% of work) 1.70x fast, 2.93x M7 | wall    8.9 s 1.61x, 2.68x M7
+  thread  1024 pessimistic card   5.5 M/s | alignment    8.9 s (GPU 43% of work) 1.48x fast, 2.54x M7 | wall   10.1 s 1.42x, 2.37x M7
+full-339: table share 0.928 (upstream mode) -> 0.908 (fast) | CPU 5.39 M visits/s | table bytes 6.4 GB
+  warp     448 optimistic  card  17.4 M/s | alignment    7.0 s (GPU 60% of work) 2.11x fast, 3.16x M7 | wall   23.7 s 1.33x, 1.67x M7
+  warp     448 pessimistic card   9.5 M/s | alignment    9.0 s (GPU 48% of work) 1.65x fast, 2.47x M7 | wall   25.7 s 1.23x, 1.54x M7
+  thread  1024 optimistic  card   4.8 M/s | alignment   11.5 s (GPU 25% of work) 1.28x fast, 1.92x M7 | wall   28.2 s 1.12x, 1.40x M7
+  thread  1024 pessimistic card   3.1 M/s | alignment   12.4 s (GPU 21% of work) 1.20x fast, 1.79x M7 | wall   29.1 s 1.08x, 1.36x M7
+genome-4000: table share 0.923 (upstream mode) -> 0.907 (fast) | CPU 5.44 M visits/s | table bytes 69.0 GB
+  warp     448 optimistic  card  18.4 M/s | alignment   41.0 s (GPU 85% of work) 3.90x fast, 5.45x M7 | wall   58.2 s 3.04x, 4.14x M7
+  warp     448 pessimistic card  10.2 M/s | alignment   61.5 s (GPU 76% of work) 2.60x fast, 3.63x M7 | wall   78.7 s 2.25x, 3.06x M7
+  thread  1024 optimistic  card  10.0 M/s | alignment   63.5 s (GPU 69% of work) 2.52x fast, 3.52x M7 | wall   80.7 s 2.19x, 2.99x M7
+  thread  1024 pessimistic card   5.5 M/s | alignment   86.2 s (GPU 58% of work) 1.85x fast, 2.59x M7 | wall  103.4 s 1.71x, 2.33x M7

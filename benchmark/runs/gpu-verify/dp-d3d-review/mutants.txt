@@ -1,0 +1,21 @@
+chr22-1536 verify=1 mut=0 rc=0 gaf_diff_rows=0/13099 |       1 ALIGNVERIFY OK masks=68423074 xscores=108323430 nodes=65476011;      1 REVIEW mut=0 node_done=65476011 fallback own=0 prev=0 extra=0 edge=0 offcost=0 none_edge=0 none_state=0 max_score=29647;
+chr22-1536 verify=1 mut=1 rc=1 gaf_diff_rows=13099/13099 |       1 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=2 rc=1 gaf_diff_rows=13099/13099 |       4 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=3 rc=1 gaf_diff_rows=13099/13099 |       1 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=4 rc=1 gaf_diff_rows=13099/13099 |       3 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=5 rc=1 gaf_diff_rows=13099/13099 |       2 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=6 rc=1 gaf_diff_rows=13099/13099 |       1 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=7 rc=1 gaf_diff_rows=13099/13099 |       1 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=8 rc=1 gaf_diff_rows=13099/13099 |       2 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=9 rc=1 gaf_diff_rows=13099/13099 |       1 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=10 rc=1 gaf_diff_rows=13099/13099 |       1 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=11 rc=1 gaf_diff_rows=13099/13099 |       4 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=12 rc=1 gaf_diff_rows=13099/13099 |       1 ALIGNVERIFY FAIL node;
+chr22-1536 verify=1 mut=13 rc=1 gaf_diff_rows=13099/13099 |       1 ALIGNVERIFY FAIL node;
+chr22-1536 verify=0 mut=1 rc=1 gaf_diff_rows=13099/13099 | 
+chr22-1536 verify=0 mut=7 rc=1 gaf_diff_rows=13099/13099 | 
+chr22-1536 verify=0 mut=9 rc=1 gaf_diff_rows=13099/13099 | 
+chr22-1536 verify=0 mut=10 rc=0 gaf_diff_rows=0/13099 |       1 REVIEW mut=10 node_done=65476011 fallback own=0 prev=0 extra=0 edge=0 offcost=0 none_edge=0 none_state=0 max_score=29647;
+chr22-1536 verify=0 mut=13 rc=0 gaf_diff_rows=22/13099 |       1 REVIEW mut=13 node_done=65467202 fallback own=0 prev=0 extra=0 edge=0 offcost=0 none_edge=0 none_state=0 max_score=29647;
+full-339 verify=1 mut=0 rc=0 gaf_diff_rows=0/2647 |       1 ALIGNVERIFY OK masks=46097903 xscores=14899353 nodes=73045993;      1 REVIEW mut=0 node_done=73045993 fallback own=0 prev=0 extra=0 edge=0 offcost=0 none_edge=0 none_state=0 max_score=25805;
+genome-4000 verify=1 mut=0 rc=0 gaf_diff_rows=0/47469 |       1 ALIGNVERIFY OK masks=426976258 xscores=264631056 nodes=797756699;      1 REVIEW mut=0 node_done=797756699 fallback own=0 prev=0 extra=0 edge=0 offcost=0 none_edge=0 none_state=0 max_score=38729;

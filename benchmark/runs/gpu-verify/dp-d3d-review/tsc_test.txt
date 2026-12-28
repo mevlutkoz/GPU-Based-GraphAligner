@@ -1,0 +1,3 @@
+7 laps: 37.7 ns/visit, section0 5.4 ns
+7 laps: 38.1 ns/visit, section0 5.4 ns
+7 laps: 37.6 ns/visit, section0 5.4 ns

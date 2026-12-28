@@ -1,0 +1,43 @@
+chr22-1536 control1 gaf_reads 0 same_span_score 0 | fwd table diff 0 of 7680 c5 0 of 1536 c5 nodeset 0 jobcount diff 0
+   c5 slices 189224 empty 266 maxslices 1372 slices/job 123.2 nodes/slice 327.5 visits/slice 329.6 visits/node 1.006 waves 1.00 maxw 1 regions 196.2 largest 4.3 scc 0.5408 cells/visit 63.60 ns/visit(table) 5856 node_share 0.832 nodes/visits 0.993765
+chr22-1536 control2 gaf_reads 0 same_span_score 0 | fwd table diff 0 of 7680 c5 0 of 1536 c5 nodeset 0 jobcount diff 0
+   c5 slices 189224 empty 266 maxslices 1372 slices/job 123.2 nodes/slice 327.5 visits/slice 329.6 visits/node 1.006 waves 1.00 maxw 1 regions 196.2 largest 4.3 scc 0.5408 cells/visit 63.60 ns/visit(table) 5955 node_share 0.833 nodes/visits 0.993765
+chr22-1536 lifo gaf_reads 12 same_span_score 7 | fwd table diff 1957 of 7680 c5 1429 of 1536 c5 nodeset 1384 jobcount diff 3708
+   c5 slices 189224 empty 266 maxslices 1372 slices/job 123.2 nodes/slice 327.5 visits/slice 329.6 visits/node 1.006 waves 1.00 maxw 1 regions 196.2 largest 4.3 scc 0.5408 cells/visit 63.60 ns/visit(table) 6028 node_share 0.831 nodes/visits 0.993694
+chr22-1536 fifo gaf_reads 11 same_span_score 8 | fwd table diff 1545 of 7680 c5 1373 of 1536 c5 nodeset 1285 jobcount diff 1964
+   c5 slices 189224 empty 266 maxslices 1372 slices/job 123.2 nodes/slice 327.5 visits/slice 329.5 visits/node 1.006 waves 1.00 maxw 1 regions 196.2 largest 4.3 scc 0.5407 cells/visit 63.60 ns/visit(table) 5999 node_share 0.831 nodes/visits 0.993921
+chr22-1536 nodeasc gaf_reads 12 same_span_score 9 | fwd table diff 1790 of 7680 c5 1428 of 1536 c5 nodeset 1389 jobcount diff 3566
+   c5 slices 189224 empty 266 maxslices 1372 slices/job 123.2 nodes/slice 327.5 visits/slice 329.1 visits/node 1.005 waves 1.00 maxw 1 regions 196.2 largest 4.3 scc 0.5401 cells/visit 63.60 ns/visit(table) 6076 node_share 0.832 nodes/visits 0.995332
+chr22-1536 nodedesc gaf_reads 15 same_span_score 9 | fwd table diff 1884 of 7680 c5 1435 of 1536 c5 nodeset 1380 jobcount diff 2411
+   c5 slices 189224 empty 266 maxslices 1372 slices/job 123.2 nodes/slice 327.5 visits/slice 330.1 visits/node 1.008 waves 1.00 maxw 1 regions 196.2 largest 4.3 scc 0.5415 cells/visit 63.60 ns/visit(table) 6134 node_share 0.833 nodes/visits 0.992305
+chr22-1536 wave1 gaf_reads 79 same_span_score 16 | fwd table diff 6715 of 7680 c5 1536 of 1536 c5 nodeset 1536 jobcount diff 7672
+   c5 slices 189224 empty 269 maxslices 1372 slices/job 123.2 nodes/slice 416.7 visits/slice 439.8 visits/node 1.056 waves 2.97 maxw 25 regions 0.0 largest 0.0 scc 0.5457 cells/visit 63.52 ns/visit(table) 5316 node_share 0.837 nodes/visits 0.947373
+chr22-1536 wave2 gaf_reads 33 same_span_score 11 | fwd table diff 6094 of 7680 c5 1536 of 1536 c5 nodeset 1535 jobcount diff 7671
+   c5 slices 189224 empty 269 maxslices 1372 slices/job 123.2 nodes/slice 332.7 visits/slice 353.3 visits/node 1.062 waves 2.86 maxw 25 regions 0.0 largest 0.0 scc 0.5461 cells/visit 63.50 ns/visit(table) 6063 node_share 0.846 nodes/visits 0.941692
+full-339 control1 gaf_reads 0 same_span_score 0 | fwd table diff 0 of 1695 c5 0 of 339 c5 nodeset 0 jobcount diff 0
+   c5 slices 48036 empty 0 maxslices 1183 slices/job 141.7 nodes/slice 1502.7 visits/slice 1511.9 visits/node 1.006 waves 1.00 maxw 1 regions 691.7 largest 9.7 scc 0.7870 cells/visit 63.58 ns/visit(table) 5330 node_share 0.750 nodes/visits 0.993886
+full-339 lifo gaf_reads 0 same_span_score 0 | fwd table diff 396 of 1695 c5 338 of 339 c5 nodeset 335 jobcount diff 728
+   c5 slices 48036 empty 0 maxslices 1183 slices/job 141.7 nodes/slice 1502.7 visits/slice 1512.4 visits/node 1.006 waves 1.00 maxw 1 regions 691.7 largest 9.7 scc 0.7871 cells/visit 63.58 ns/visit(table) 5414 node_share 0.747 nodes/visits 0.993603
+full-339 wave2 gaf_reads 4 same_span_score 2 | fwd table diff 1159 of 1695 c5 339 of 339 c5 nodeset 339 jobcount diff 1692
+   c5 slices 48036 empty 0 maxslices 1183 slices/job 141.7 nodes/slice 1506.7 visits/slice 1703.9 visits/node 1.131 waves 3.84 maxw 46 regions 0.0 largest 0.0 scc 0.7836 cells/visit 63.48 ns/visit(table) 5097 node_share 0.752 nodes/visits 0.884245
+genome-4000 control1 gaf_reads 0 same_span_score 0 | fwd table diff 0 of 20000 c5 0 of 4000 c5 nodeset 0 jobcount diff 0
+   c5 slices 492500 empty 15 maxslices 1777 slices/job 123.1 nodes/slice 1592.8 visits/slice 1601.4 visits/node 1.005 waves 1.00 maxw 1 regions 690.2 largest 7.5 scc 0.8161 cells/visit 63.67 ns/visit(table) 5416 node_share 0.734 nodes/visits 0.994619
+genome-4000 lifo gaf_reads 12 same_span_score 10 | fwd table diff 4693 of 20000 c5 3885 of 4000 c5 nodeset 3848 jobcount diff 8457
+   c5 slices 492500 empty 15 maxslices 1777 slices/job 123.1 nodes/slice 1592.9 visits/slice 1601.8 visits/node 1.006 waves 1.00 maxw 1 regions 690.2 largest 7.5 scc 0.8161 cells/visit 63.67 ns/visit(table) 8695 node_share 0.728 nodes/visits 0.994395
+genome-4000 wave2 gaf_reads 76 same_span_score 24 | fwd table diff 13869 of 20000 c5 4000 of 4000 c5 nodeset 4000 jobcount diff 19920
+   c5 slices 492500 empty 15 maxslices 1777 slices/job 123.1 nodes/slice 1591.6 visits/slice 1842.4 visits/node 1.158 waves 3.62 maxw 103 regions 0.0 largest 0.0 scc 0.8152 cells/visit 63.63 ns/visit(table) 5228 node_share 0.745 nodes/visits 0.863865
+spec chr22-1536 0 1536 hito 0.964719 hitm 0.964970 hitc 0.965652 wrong 0 misses 2184682 extra 0.0746 waves/slice 2.91 nodes 61976567 revisits 388846 hitm/nodes 0.971024 calcs 67096603
+   gaf equal True
+spec chr22-1536 5 1536 hito 0.974860 hitm 0.975122 hitc 0.975752 wrong 0 misses 1551530 extra 0.1485 waves/slice 3.06 nodes 61976567 revisits 388846 hitm/nodes 0.981240 calcs 71727000
+   gaf equal True
+spec chr22-1536 10 1536 hito 0.979376 hitm 0.979643 hitc 0.980258 wrong 0 misses 1269600 extra 0.2190 waves/slice 3.15 nodes 61976567 revisits 388846 hitm/nodes 0.985789 calcs 76135052
+   gaf equal True
+spec full-339 0 339 hito 0.981151 hitm 0.981563 hitc 0.982187 wrong 0 misses 1339027 extra 0.1445 waves/slice 3.91 nodes 72181695 revisits 444017 hitm/nodes 0.987601 calcs 83256935
+   gaf equal True
+spec genome-4000 0 4000 hito 0.985293 hitm 0.985509 hitc 0.986123 wrong 0 misses 11428469 extra 0.1738 waves/slice 3.67 nodes 784439832 revisits 4243841 hitm/nodes 0.990841 calcs 926485230
+   gaf equal True
+runs/gpu-dp-d0/tsv/chr22-1536-counts.tsv
+runs/gpu-dp-d0/tsv/chr22-1536.tsv
+runs/gpu-dp-d0/tsv/full-339.tsv
+runs/gpu-dp-d0/tsv/full-339-counts.tsv
+runs/gpu-dp-d0/tsv/genome-4000.tsv
